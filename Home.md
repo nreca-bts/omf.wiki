@@ -6,7 +6,7 @@ System Requirements:  The OMF is compatible with Chrome and Safari, there are no
 
 Here is the log-in page of the OMF at www.omf.coop
 
-Picture 1
+![Picture 1](https://raw.github.com/dpinney/omf/master/OMF_ScreenGrabs/Picture_1.jpg)
 
 To gain access please email David Pinney at david.pinney@nreca.coop.
 
