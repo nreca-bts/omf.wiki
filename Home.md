@@ -5,6 +5,8 @@ This walkthrough is designed to help a first time user navigate the Open Modelin
 
 System Requirements:  The OMF is compatible with Chrome and Safari, there are no computing requirements as the model is run off-site.
 
+This is the log-in screen to the OMF:
+
 ![Picture 1](https://raw.github.com/wiki/dpinney/omf/images/Picture_1.jpg)
 
 On the bottom left of the screen there are three links: Documentation, Discussion, and Development.
