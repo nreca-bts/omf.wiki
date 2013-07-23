@@ -126,7 +126,7 @@ The Feeder model is an object based system that is made to be easily visualized.
 
 ![Picture 13](https://raw.github.com/wiki/dpinney/omf/images/Picture_13.jpg)
 
-Clicking the green edit button lets the user change existing attributes of the object, or add their own. For an in-depth explanation of each attribute found in the Grid Editor objects, use the GridLabD documentation [found here] http://sourceforge.net/apps/mediawiki/gridlab-d/index.php?title=Power_Flow_User_Guide
+Clicking the green edit button lets the user change existing attributes of the object, or add their own. For an in-depth explanation of each attribute found in the Grid Editor objects, use the GridLabD documentation [found here](http://sourceforge.net/apps/mediawiki/gridlab-d/index.php?title=Power_Flow_User_Guide)
 
 Once you are satisfied with the feeder configuration be sure to save it, and then it will be ready for use in an analysis.
 
