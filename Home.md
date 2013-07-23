@@ -1,6 +1,4 @@
-#The Open Modeling Framework Walkthrough
-
-## Introduction
+## An Open Modeling Framework Walkthrough
 
 This walkthrough is designed to help a first time user navigate the [Open Modeling Framework (OMF)](https://www.omf.coop/) designed by the [Cooperative Research Network](http://www.nreca.coop/programs/CRN/Pages/default.aspx).
 
