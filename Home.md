@@ -1,11 +1,5 @@
 ## Open Modeling Framework Documentation
 
-[Walkthrough](https://github.com/dpinney/omf/wiki#walkthrough)
+[Walkthrough](https://github.com/dpinney/omf/wiki/Walkthrough)
 
-[CVR Example Video](https://github.com/dpinney/omf/wiki#cvr-example-video)
-
-[Additional Resources](https://github.com/dpinney/omf/wiki#forum)
-
-
-
-
+[Additional Resources](https://github.com/dpinney/omf/wiki/Additional-Resources)
