@@ -1,6 +1,6 @@
 ## Open Modeling Framework Documentation
 
-Walkthrough
+[Walkthrough](https://github.com/dpinney/omf/wiki#walkthrough)
 CVR Example Video
 Forum
 
