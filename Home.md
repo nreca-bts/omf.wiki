@@ -79,7 +79,7 @@ Clicking the green edit button lets the user change existing attributes of the o
 
 For this analysis we want to model the impact of 50% solar penetration on the feeder.  To add this go back to the **Edit** drop-down menu, type in 50 for the **Solar at Meters** option and hit **go**.  It will take a few minutes to add the solar to the feeder.
 
-##Picture 15
+![Picture 15](https://raw.github.com/wiki/dpinney/omf/images/Picture_15.jpg)
 Once you are satisfied with the feeder configuration be sure to **Rename** the feeder and then **save** it again with a new name.  The feeders are now ready for use in our analysis.
 
 
@@ -130,7 +130,8 @@ The final step is to run the analysis and wait for the results to process. Once 
 ![Picture 10](https://raw.github.com/wiki/dpinney/omf/images/Picture_10.jpg)
 
 The reports page displays the reports in the order they were added to the analysis:
-**Picture 16**
+![Picture 16](https://raw.github.com/wiki/dpinney/omf/images/Picture_16.jpg)
+
  Most of the reports are graphs displaying selected variables over the time frame of the analysis. To zoom into a particular report, click and drag the mouse across the time span of interest. Positioning your mouse over any of the graphs will provide the exact value for that variable on that day. Variables may also be turned on or off by clicking their name at the top of the report. 
 The **Cost-Benefit Analysis** (Monetization Report) is dynamic and can be re-calculated with new values for the input parameters. 
 The **Model Runtime Statistics** show results from the profiler such as how long each object ran for, the simulation rate, and other stats.
