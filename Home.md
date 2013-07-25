@@ -11,7 +11,7 @@
 
 ##CVR Example Video
 
-A [video example](https://raw.github.com/wiki/dpinney/omf/Videos/OMF%20Tech%20Preview%202.mp4) of a CVR analysis in the OMF is available.
+A [video example](https://raw.github.com/wiki/dpinney/omf/Videos/OMF_Preview.mp4) of a CVR analysis in the OMF is available.
 
 ##Forum
 
