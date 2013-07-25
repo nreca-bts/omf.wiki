@@ -1,8 +1,8 @@
 ## Open Modeling Framework Documentation
 
-### Walkthrough
-### CVR Example Video
-### Forum
+Walkthrough
+CVR Example Video
+Forum
 
 ## Walkthrough
 This walkthrough is designed to help a first time user navigate the [Open Modeling Framework (OMF)](https://www.omf.coop/) designed by the [Cooperative Research Network](http://www.nreca.coop/programs/CRN/Pages/default.aspx).
