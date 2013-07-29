@@ -3,5 +3,6 @@ The OMF is a tool for simulating power systems behavior in order to provide a co
 
 # Resources
 * [Walkthrough](https://github.com/dpinney/omf/wiki/Walkthrough)
-* [OMF Forum](https://groups.google.com/forum/?fromgroups#!forum/open-modeling-framework)
-* [Additional Resources](https://github.com/dpinney/omf/wiki/Additional-Resources)
+* **Feeder Objects** - the GridLabD powerflow documentation guide for feeder objects mentioned in the walkthrough.
+* CVR Example Video. A video example of a CVR analysis via the OMF.
+* **Forum** If you have any further questions or comments please post them to the OMF forum.
