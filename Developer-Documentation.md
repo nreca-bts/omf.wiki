@@ -7,9 +7,9 @@ Git pull the latest source. Run run.sh (on Linux) or runForeground.bat (on Windo
 ## Library Overview
 **/omf/calibration/** - Code for calibrating load models on feeders to SCADA data.
 
-**/omf/data/** - All the OMF data used for testing. Feeders, users, weather, saved model results, etc., etc. In the omf.coop production system, this data is kept on a database.
+**/omf/data/** - All the OMF data used for testing. Feeders, users, weather, saved model results, etc., etc. In the omf.coop production system, this data is kept on a database. Each data objects is a json file.
 
-**/omf/reports/** - Each pair of files X.py and X.html defines a different report. Reports ingest model output data and turn it into charts and graphs.
+**/omf/reports/** - Each report takes model output data and turn it into charts and graphs. The html files are templates for rendering via the matching .py.
 
 **/omf/running/** - Directory for writing temporary files that processes need. When we run Gridlab, for example, each run gets its own directory in here. After the execution is complete, if there are no errors, we persist the results we need to disk/database and then delete the working directory.
 
@@ -35,6 +35,6 @@ Git pull the latest source. Run run.sh (on Linux) or runForeground.bat (on Windo
 
 **storage.py** - An abstraction layer for storing results. Can persist data disk or to a database depending on which class you use.
 
-**User.py** - Functions for creating/deleting/authenticating users on omf.coop.
+**sser.py** - Functions for creating/deleting/authenticating users on omf.coop.
 
 **work.py** - Code for sending jobs to the queue so they can be picked up by servers in our production cluster at omf.coop. Also has a mode for running all jobs locally for testing during development.
