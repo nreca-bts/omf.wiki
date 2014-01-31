@@ -1,5 +1,6 @@
-### Prerequisites
-Python 2.7, and all the python library versions listed in [requirements.txt](https://github.com/dpinney/omf/blob/master/requirements.txt).
+## Installing a Copy of the OMF Python Libraries and Web Interface
+
+Prerequisites include Python 2.7, and all the python library versions listed in [requirements.txt](https://github.com/dpinney/omf/blob/master/requirements.txt).
 
 ### Windows Installation Instructions
 1. Install the [32-bit version of Python 2.7](http://www.python.org/getit/).
