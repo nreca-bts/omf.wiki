@@ -11,7 +11,7 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 
 ### Linux Installation Instructions
 
-1. Bring up one Debian Wheezy bare bones install (i.e. no X).
+1. Start a machine with the Debian Wheezy bare bones install. The following might also work for other distributions.
 2. ``apt-get install git ssh ntp ntpdate libxerces-c28 libcppunit-1.12-1.``
 4. ``git clone https://github.com/dpinney/omf.git``
 3. In the source directory, ``pip install -r requirements.txt``
