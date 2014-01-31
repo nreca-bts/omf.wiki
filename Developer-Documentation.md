@@ -1,8 +1,14 @@
 ### Prerequisites
-Python 2.7, and all the python library versions listed in [requirements.txt](https://github.com/dpinney/omf/blob/master/requirements.txt). These can be installed via the [pip python package manager](http://www.pip-installer.org/en/latest/).
+Python 2.7, and all the python library versions listed in [requirements.txt](https://github.com/dpinney/omf/blob/master/requirements.txt).
 
-### Installation Instructions
-Git pull the latest source. Run run.sh (on Linux) or runForeground.bat (on Windows) to start the web server.
+### Windows Installation Instructions
+1. Install the [32-bit version of Python 2.7](http://www.python.org/getit/).
+2. Install [pip python package manager](http://www.pip-installer.org/en/latest/).
+3. ``pip install -r requirements.txt``
+4. Download and unpack the [source archive](https://github.com/dpinney/omf/zipball/master).
+5. Execute runForeground.bat, which will start the server at localhost:5001.
+
+### Linux Installation Instructions
 
 ## Library Overview
 **/omf/calibration/** - Code for calibrating load models on feeders to SCADA data.
