@@ -10,6 +10,12 @@ Python 2.7, and all the python library versions listed in [requirements.txt](htt
 
 ### Linux Installation Instructions
 
+1. Bring up one Debian Wheezy bare bones install (i.e. no X).
+2. ``apt-get install git ssh ntp ntpdate libxerces-c28 libcppunit-1.12-1.``
+3. ``pip install -r requirements.txt``
+4. ``git clone https://github.com/dpinney/omf.git``
+5. Execute run.sh, which will start the testing server at localhost:5001.
+
 ## Library Overview
 **/omf/calibration/** - Code for calibrating load models on feeders to SCADA data.
 
