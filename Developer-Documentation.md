@@ -38,16 +38,16 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 
 **/omf/uploads/** - User uploads stored here until they get put into the database.
 
-**analysis.py** - A little bit of glue code to orchestrate the study, report and solver modules.
+**/omf/analysis.py** - A little bit of glue code to orchestrate the study, report and solver modules.
 
-**feeder.py** - Code for creating in-memory representations of feeders. Heavily influenced by Gridlab GLM format. Can manipulate feeder objects, graph them, etc.
+**/omf/feeder.py** - Code for creating in-memory representations of feeders. Heavily influenced by Gridlab GLM format. Can manipulate feeder objects, graph them, etc.
 
-**milToGridlab.py** - Converts a pair of Milsoft Windmil .seq and .std files into a feeder object.
+**/omf/milToGridlab.py** - Converts a pair of Milsoft Windmil .seq and .std files into a feeder object.
 
-**omf.py** - The web server code. Each function maps a url (e.g. omf.coop/listAnalayses) to python code that generates the result.
+**/omf/omf.py** - The web server code. Each function maps a url (e.g. omf.coop/listAnalayses) to python code that generates the result.
 
-**storage.py** - An abstraction layer for storing results. Can persist data disk or to a database depending on which class you use.
+**/omf/storage.py** - An abstraction layer for storing results. Can persist data disk or to a database depending on which class you use.
 
-**sser.py** - Functions for creating/deleting/authenticating users on omf.coop.
+**/omf/user.py** - Functions for creating/deleting/authenticating users on omf.coop.
 
-**work.py** - Code for sending jobs to the queue so they can be picked up by servers in our production cluster at omf.coop. Also has a mode for running all jobs locally for testing during development.
+**/omf/work.py** - Code for sending jobs to the queue so they can be picked up by servers in our production cluster at omf.coop. Also has a mode for running all jobs locally for testing during development.
