@@ -1,4 +1,4 @@
-## Installing a Copy of the OMF Python Libraries and Web Interface
+## Getting Started
 
 Prerequisites include Python 2.7, and all the python library versions listed in [requirements.txt](https://github.com/dpinney/omf/blob/master/requirements.txt).
 
