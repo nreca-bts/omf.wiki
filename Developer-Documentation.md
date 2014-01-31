@@ -5,16 +5,16 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 ### Windows Installation Instructions
 1. Install the [32-bit version of Python 2.7](http://www.python.org/getit/).
 2. Install [pip python package manager](http://www.pip-installer.org/en/latest/).
-3. ``pip install -r requirements.txt``
-4. Download and unpack the [source archive](https://github.com/dpinney/omf/zipball/master).
+3. Download and unpack the [source archive](https://github.com/dpinney/omf/zipball/master).
+4. In the source directory, ``pip install -r requirements.txt``
 5. Execute runForeground.bat, which will start the server at localhost:5001.
 
 ### Linux Installation Instructions
 
 1. Bring up one Debian Wheezy bare bones install (i.e. no X).
 2. ``apt-get install git ssh ntp ntpdate libxerces-c28 libcppunit-1.12-1.``
-3. ``pip install -r requirements.txt``
 4. ``git clone https://github.com/dpinney/omf.git``
+3. In the source directory, ``pip install -r requirements.txt``
 5. Execute run.sh, which will start the testing server at localhost:5001.
 
 ## Library Overview
