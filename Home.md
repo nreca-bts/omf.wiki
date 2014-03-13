@@ -1,4 +1,4 @@
-![Screenshot 1](https://raw.github.com/wiki/dpinney/omf/images/screenshot1.jpg)
+![Screenshot 1](https://raw.github.com/wiki/dpinney/omf/images/screenshot1.jpg)![Screenshot 2](https://raw.github.com/wiki/dpinney/omf/images/screenshot2.jpg)
 
 # Introduction
 The OMF is a tool for simulating power systems behavior in order to provide a cost benefit analysis of potential technologies.
