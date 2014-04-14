@@ -1,4 +1,3 @@
-THE OPEN MODELING FRAMEWORK STRATEGY
 David Pinney, dwp0@nreca.coop, 20 March 2013
 
 # INTRODUCTION
