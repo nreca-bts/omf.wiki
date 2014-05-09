@@ -6,7 +6,7 @@ For example, the OMF can be used to model how the addition of 15% solar generati
 # Resources
 * [**Walkthrough of a Solar Analysis**](https://github.com/dpinney/omf/wiki/Walkthrough)
 * [**Slide Demo of the Project**](https://github.com/dpinney/omf/wiki/Slide-Demo)
-* [**Strategy Paper on the OMF**](https://raw.githubusercontent.com/wiki/dpinney/omf/images/Open Modeling Framework Overview.docx)
+* [**Strategy Paper on the OMF**](https://raw.github.com/wiki/dpinney/omf/images/Open Modeling Framework Overview.docx)
 * [**Developer Documentation**](https://github.com/dpinney/omf/wiki/Developer-Documentation)
 * **Feeder Objects** - the [GridLabD powerflow documentation guide](http://sourceforge.net/apps/mediawiki/gridlab-d/index.php?title=Power_Flow_User_Guide) for feeder objects mentioned in the walkthrough.
 * **CVR Example Video** - a [video example](https://raw.github.com/wiki/dpinney/omf/Videos/OMF_Preview.mp4) of a CVR analysis.
