@@ -11,9 +11,11 @@ For example, the OMF can be used to model how the addition of 15% solar generati
 * **CVR Example Video** - a [video example](https://raw.github.com/wiki/dpinney/omf/Videos/OMF_Preview.mp4) of a CVR analysis.
 * **Forum** - If you have any further questions or comments please post them to the [OMF forum](https://groups.google.com/forum/?fromgroups#!forum/open-modeling-framework).
 
-# Grid Editor Screenshot
+## Example Screenshots
+
+Grid Editor
 ![Screenshot 1](https://raw.github.com/wiki/dpinney/omf/images/screenshot1.jpg)
 
-# Example Solar Analysis Screenshot
+Solar Analysis
 ![Screenshot 2](https://raw.github.com/wiki/dpinney/omf/images/screenshot2.JPG)
 
