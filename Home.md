@@ -15,5 +15,5 @@ For example, the OMF can be used to model how the addition of 15% solar generati
 ![Screenshot 1](https://raw.github.com/wiki/dpinney/omf/images/screenshot1.jpg)
 
 # Example Solar Analysis Screenshot
-![Screenshot 2](https://raw.github.com/wiki/dpinney/omf/images/screenshot2.jpg)
+![Screenshot 2](https://raw.github.com/wiki/dpinney/omf/images/screenshot2.JPG)
 
