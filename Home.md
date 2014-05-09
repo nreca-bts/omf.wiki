@@ -13,9 +13,8 @@ For example, the OMF can be used to model how the addition of 15% solar generati
 
 ## Example Screenshots
 
-Grid Editor
 ![Screenshot 1](https://raw.github.com/wiki/dpinney/omf/images/screenshot1.jpg)
+#### Grid Editor
 
-Solar Analysis
 ![Screenshot 2](https://raw.github.com/wiki/dpinney/omf/images/screenshot2.JPG)
-
+#### Solar Analysis
