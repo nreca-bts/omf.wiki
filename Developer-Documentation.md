@@ -7,7 +7,7 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 2. Install [pip python package manager](http://www.pip-installer.org/en/latest/).
 3. Download and unpack the [source archive](https://github.com/dpinney/omf/zipball/master).
 4. In the source directory, ``pip install -r requirements.txt``
-5. Execute runForeground.bat, which will start the server at localhost:5001.
+5. Execute ``python web.py``, which will start the server at localhost:5001.
 
 ### Linux Installation Instructions
 
@@ -15,7 +15,7 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 2. ``apt-get install git ssh ntp ntpdate libxerces-c28 libcppunit-1.12-1.``
 4. ``git clone https://github.com/dpinney/omf.git``
 3. In the source directory, ``pip install -r requirements.txt``
-5. Execute run.sh, which will start the testing server at localhost:5001.
+5. Execute ``python web.py``, which will start the testing server at localhost:5001.
 
 ## Library Overview
 **/omf/calibration/** - Code for calibrating load models on feeders to SCADA data.
