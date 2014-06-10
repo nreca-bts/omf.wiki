@@ -10,14 +10,14 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 5. In the source directory, ``pip install -r requirements.txt``
 6. Execute ``python web.py``, which will start the server at localhost:5001.
 
-### Linux Installation Instructions
+### Linux (64-bit only) Installation Instructions
 
 1. Start a machine with the Debian Wheezy bare bones install. The following might also work for other distributions.
 2. ``apt-get install git ssh ntp ntpdate libxerces-c28 libcppunit-1.12-1.``
 3. Install [Gridlab-D version 3.0](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/) and  [NREL SAM](https://sam.nrel.gov/content/downloads).
 4. ``git clone https://github.com/dpinney/omf.git``
 5. In the source directory, ``pip install -r requirements.txt``
-6. Execute ``python web.py``, which will start the testing server at localhost:5001.
+6. Execute ``python web.py``, which will start the testing server at localhost:5000.
 
 ## Library Overview
 **/omf/calibration/** - Code for calibrating load models on feeders to SCADA data.
