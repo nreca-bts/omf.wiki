@@ -106,7 +106,7 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
     Using /usr/lib/python2.7
     Finished processing dependencies for omf==0.1
     ```
-    If there is any errors, please refer to FAQ.
+    If there is any errors, please refer to [FAQ](https://github.com/dpinney/omf/wiki/FAQ).
 
 5. Test OMF.
     ```bash
