@@ -3,21 +3,144 @@
 Prerequisites include Python 2.7, and all the python library versions listed in [requirements.txt](https://github.com/dpinney/omf/blob/master/requirements.txt).
 
 ### Windows Installation Instructions
-1. Install the [32-bit version of Python 2.7](http://www.python.org/getit/).
+1. Install the Python.
+
+    You need have [Python](https://www.python.org/downloads/) installed in your machine, and both 32-bit are 64-bit are suitable. And you'd better have your Python environment added in the system environment variables.
+    
+    ```bash
+    C:\Users\CRN\Downloads>python
+    Python 2.7.6 (default, Nov 10 2013, 19:24:18) [MSC v.1500 32 bit (Intel)] on win32
+    Type "help", "copyright", "credits" or "license" for more information.
+    >>>
+    ```
+    Notice the machine is running 32-bit Python version, keep the same architechture in the following installation.
+
 2. Install [pip python package manager](http://www.pip-installer.org/en/latest/).
-3. Install [Gridlab-D version 3.0](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/), the [MS VCPP Library](http://www.microsoft.com/en-us/download/details.aspx?id=30679#) and  [NREL SAM](https://sam.nrel.gov/content/downloads).
-4. Download and unpack the [source archive](https://github.com/dpinney/omf/zipball/master).
-5. In the source directory, ``pip install -r requirements.txt``
-6. Execute ``python web.py``, which will start the server at localhost:5001.
+    
+    Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py) file, put it into a folder you prefer.
+
+    ```bash
+    C:\Users\CRN\Downloads>python get-pip.py
+    Downloading/unpacking pip
+    Downloading/unpacking setuptools
+    Installing collected packages: pip, setuptools
+    Successfully installed pip setuptools
+    Cleaning up...
+    ```
+
+3. Install matplotlib and numpy
+
+    Since both of the packages need compiler in Windows, couples of problems will happen if using `pip` to install them. It is suggested to install [matplotlib](http://matplotlib.org/downloads.html) and [numpy](http://sourceforge.net/projects/numpy/files/) separately from Windows executable installation files. Pick the version compatible to your Python version, and install them as usual. 
+
+4. Install Gridlab-D and NREL SAM
+
+    Pick a suitable version of [Gridlab-D version 3.0](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/) and [NREL SAM](https://sam.nrel.gov/content/downloads). 
+
+5. Install Visual C++ Redistributable packages, 
+    The [Visual C++ Redistributable packages](http://www.microsoft.com/en-us/download/details.aspx?id=30679#) is for C++ based Gridlab-D and NREL SAM. If you are running a 32-bit Python and Gridlab-D, choose **vcredist_x86.exe** to install.
+
+6. Install OMF
+    
+    Get the [omf-0.1.zip](https://github.com/dpinney/omf/raw/master/distribution/omf-0.1.zip) file, unzip it, locate into omf-0.1 directory.
+    ```
+    C:\Users\CRN\Downloads\omf-0.1\omf-0.1>python setup.py develop
+    ...
+    Using c:\python27\lib\site-packages
+    Finished processing dependencies for omf==0.1
+    ```
+    It is required to install it in a **develop mode**.
+    Test of installation:
+    ```bash
+    C:\Users\CRN\Downloads>python
+    Python 2.7.6 (default, Nov 10 2013, 19:24:18) [MSC v.1500 32 bit (Intel)] on win
+    32
+    Type "help", "copyright", "credits" or "license" for more information.
+    >>> import omf
+    >>>
+    ```
+
+7. Run OMF
+    ```bash
+    C:\Users\CRN\Downloads\omf-0.1\omf-0.1\omf>python web.py
+     * Running on http://127.0.0.1:5000/
+     * Restarting with reloader
+    ```
+    OK, congratulations, you have omf deployed in your machine. Goto a Chrome web browser enter the url: http://127.0.0.1:5000/, you will get the login page.
 
 ### Linux (64-bit only) Installation Instructions
 
-1. Start a machine with the Debian Wheezy bare bones install. The following might also work for other distributions.
-2. ``apt-get install git ssh ntp ntpdate libxerces-c28 libcppunit-1.12-1.``
-3. Install [Gridlab-D version 3.0](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/) and  [NREL SAM](https://sam.nrel.gov/content/downloads).
-4. ``git clone https://github.com/dpinney/omf.git``
-5. In the source directory, ``pip install -r requirements.txt``
-6. Execute ``python web.py``, which will start the testing server at localhost:5000.
+1. Check the version of python
+    ```bash
+    crn@debian:~$ python 
+    Python 2.7.3 (default, Mar 13 2014, 11:03:55) 
+    [GCC 4.7.2] on linux2
+    Type "help", "copyright", "credits" or "license" for more information.
+    >>> import struct
+    >>> print struct.calcsize("P") * 8
+    64
+    ```
+
+2. Install pip
+    ```bash
+    crn@debian:~$ sudo python get-pip.py 
+    [sudo] password for crn: 
+    Downloading/unpacking pip
+      Downloading pip-1.5.6-py2.py3-none-any.whl (1.0MB): 1.0MB downloaded
+    Downloading/unpacking setuptools
+      Downloading setuptools-4.0.1-py2.py3-none-any.whl (549kB): 549kB downloaded
+    Installing collected packages: pip, setuptools
+    Successfully installed pip setuptools
+    Cleaning up...
+    ```
+
+3. Download ZIP file and unzip it
+    ```bash
+    crn@debian:~$ wget https://github.com/dpinney/omf/raw/master/distribution/omf-0.1.zip
+    crn@debian:~$ unzip omf-0.1.zip 
+    ```
+
+4. Install from `setup.py`. 
+    ```bash
+    crn@debian:~$ sudo python setup.py develop # suggested to install in develop mode
+    ...
+    Using /usr/lib/python2.7
+    Finished processing dependencies for omf==0.1
+    ```
+    If there is any errors, please refer to FAQ.
+
+5. Test OMF.
+    ```bash
+    crn@debian:~/omf-0.1$ python
+    Python 2.7.3 (default, Mar 13 2014, 11:03:55) 
+    [GCC 4.7.2] on linux2
+    Type "help", "copyright", "credits" or "license" for more information.
+    >>> import omf
+    >>> from omf import models
+    ```
+    If there is no error, which means you have installed omf successfully, check for previous steps.
+
+6. Install Gridlab-D.
+    Gridlabd-D now has a .rpm package for linux installation. For Debian/Ubuntu based system, you need to convert it into .deb package using `alien`
+    ```
+    $ sudo apt-get install alien
+    $ sudo alien gridlabd-3.0.0-1.x86_64.rpm
+    gridlabd_3.0.0-2_amd64.deb generated
+    ```
+    And then install the .deb package.
+    
+7. Run OMF.
+    ```bash
+    $ cd omg-0.1/omf
+    $ python web.py
+    ```
+
+### Uninstall OMF
+    
+Both Windows and Linux OMF can be uninstalled by the following command.
+```bash
+$ python setup.py uninstall
+```
+It will remove the link(since it installed in a develop mode) in the site-packages(Windows) or dist-packages(Linux) folder. However, you can still running OMF in the source folder by `python web.py`. The only difference is you cannot import omf in other python scripts.
 
 ## Library Overview
 **/omf/calibration/** - Code for calibrating load models on feeders to SCADA data.
