@@ -43,17 +43,19 @@ Assumptions in the model: The savings are shown for zero operation maintenance a
 
 We vary the power factor from 0.5 to 1 and analyze the variation in total savings. We find that there is almost **negligible variation in the total savings when the power factor is varied** as shown in figure 1. The variation is within 5 cents in 600 $ (for the given data set). There was another observation regarding the stability of the computational engines used (Gridlab-D™), there might be some rounding error in the software. As shown in figure 2, there is a jump in the value (around 50$ for current data set) of savings when the pf is changed from 0.982 to 0.983 and then it stays constant after that. This observation leads to a conclusion that after 0.983 the pf is simply getting rounded off to 1 and the calculations are being done by the software accordingly.
 
-### III.b. Savings vs. ZIP ratio
-
-For the purpose of current experiments we assume I ratio to be zero and hence the Z and P ratios are related as: Z= 1-P. The graphs of various savings for different Z ratios are shown in figure 3. Notice that the trend in all these graphs is linear. The total savings are linearly increasing with the Z ratios. **Hence higher Z ratio gives higher savings.** 
-
 ![Total savings vs. power factor](https://raw.github.com/wiki/dpinney/omf/images/sri1.jpg)
 
 Fig.1. Total savings vs. power factor
 
+
 ![Jump in savings](https://raw.github.com/wiki/dpinney/omf/images/sri2.jpg)
 
 Fig.2. Jump in savings when the power factor is changed from 0.982 to 0.983
+
+
+### III.b. Savings vs. ZIP ratio
+
+For the purpose of current experiments we assume I ratio to be zero and hence the Z and P ratios are related as: Z= 1-P. The graphs of various savings for different Z ratios are shown in figure 3. Notice that the trend in all these graphs is linear. The total savings are linearly increasing with the Z ratios. **Hence higher Z ratio gives higher savings.** 
 
 
 ![Savings vs ZIP variation1](https://raw.github.com/wiki/dpinney/omf/images/sri4.jpg)
