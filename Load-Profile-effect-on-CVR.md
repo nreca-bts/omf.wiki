@@ -57,6 +57,7 @@ Fig.2. Jump in savings when the power factor is changed from 0.982 to 0.983
 
 ![Savings vs ZIP variation1](https://raw.github.com/wiki/dpinney/omf/images/sri4.jpg)
 
+
 ![Savings vs ZIP variation2](https://raw.github.com/wiki/dpinney/omf/images/sri5.jpg)
 
 Fig.3. Savings vs ZIP variation (for I% = 0 and Z% = 1- P%)
