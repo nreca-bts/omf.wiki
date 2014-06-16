@@ -48,13 +48,13 @@ We vary the power factor from 0.5 to 1 and analyze the variation in total saving
 For the purpose of current experiments we assume I ratio to be zero and hence the Z and P ratios are related as: Z= 1-P. The graphs of various savings for different Z ratios are shown in figure 3. Notice that the trend in all these graphs is linear. The total savings are linearly increasing with the Z ratios. **Hence higher Z ratio gives higher savings.** 
 
 ![Total savings vs. power factor](https://raw.github.com/wiki/dpinney/omf/images/sri1.jpg)
-                        Fig.1. Total savings vs. power factor
+                    Fig.1. Total savings vs. power factor
 
 ![Jump in savings](https://raw.github.com/wiki/dpinney/omf/images/sri2.jpg)
-                        Fig.2. Jump in savings when the power factor is changed from 0.982 to 0.983
+      Fig.2. Jump in savings when the power factor is changed from 0.982 to 0.983
 
 ![Savings vs ZIP variation](https://raw.github.com/wiki/dpinney/omf/images/sri3.jpg)
-                        Fig.3. Savings vs ZIP variation (for I% = 0 and Z% = 1- P%)
+                Fig.3. Savings vs ZIP variation (for I% = 0 and Z% = 1- P%)
 
 ## References
 
