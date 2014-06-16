@@ -1,0 +1,65 @@
+## I. Introduction
+
+Conservation Voltage Reduction (CVR) is a technique implemented to strategically regulate the supply voltage at the distribution feeders for reducing the coincident peak demand and overall energy consumption [1]. An added advantage of implementing this strategy is that it helps in reducing the overall ohmic losses for distribution feeders. The National Rural Electrification Cooperative of America (NRECA) has developed a software package [2] using the Open Modeling Framework (OMF) [3], which can be used by any utility/research entity to model the following:
+
+(a)	Individual distribution feeders with all the customer loads, transformers, regulators and metering units
+
+(b)	Run power flow analysis for calculating node voltages and branch currents and power flows
+
+(c)	Losses and Energy Consumption over a period of time
+
+(d)	Related financial impacts
+
+This software package is hence very useful for analyzing the impact of strategies like CVR on the distribution system. For the current research work, this package was used to model different kinds of load profiles on one sample utility feeder and an analysis was done to understand how different load profiles will affect the overall savings and voltage at various nodes in the system. It should be noted that this study is in no way exhaustive and might not even include all the results which would be of interest to the reader. But, this report does provide a framework to analyze the impacts of CVR strategy which can be used to develop many more test cases in the future to do an exhaustive analysis. It should also be noticed that in this report, the focus was to obtain trends rather than the actual values themselves.
+
+Following is the outline of the report: In section II of the report we outline the motivation and list the parameters which are to be varied and the quantities which have to be analyzed. In Section III we show the main results and we conclude in section IV.
+
+
+## II. Motivation
+
+A utility may implement CVR strategy by using unique voltage regulator/ transformer load tap set points throughout the year or vary them according to the season. In any case, the regulation should be such that the load is always met and the End of Line voltage is always within the required band (120V± 5%). _Hence, in the current research work, our motivation is to bring out the usefulness of the CVR strategy for different load profiles_. A load profile is typically defined by certain parameters like ZIP ratios and power factor. In our study we use a static model of one feeder and analyze the effect when CVR is implemented for different load profiles.  
+
+We set following parameters as independent variables in our study: 
+
+1)	**Load ZIP ratios:** ZIP ratio is the relative ratio of the constant impedance (Z), constant current (I) and constant power (P) components in the load. It has been proven experimentally that these components vary over a wide range for different kinds of non-thermal loads on the system [1].
+
+2)	**Power Factor:** Power factor is the ratio of the amount of real to the total apparent power (real + imaginary) power used in the system. The power factor is defines the quality of load (example: heating or motoring, resistive or reactive) in the system. 
+ 
+3)	**Total Load** on the feeder system: The total load defines the magnitude of maximum demand that system (here a feeder) experiences for a predefined period of time.
+
+We analyze the effect of the aforementioned independent variables on the following (dependent) quantities:
+
+1)	**End of Line voltage:** This is the minimum voltage at any point along the feeder at a given state of system load and substation voltage. It may or may not be at the customer node located at the farthest end of the feeder. 
+
+2)	**Losses:** These are the total ohmic losses incurred due to the inherent impedance of the feeder conductor, at a certain load and substation voltage.
+ 
+3)	**CVR savings:** These are the total savings accumulated by implementing CVR at the substation. The total savings are a sum of the savings from the reduction of coincident peak, reduction of losses and reduction of energy consumption. It should be noted that the savings will be negative for a utility due to the reduction of energy consumption, but the overall savings are usually positive due to huge savings on reduction of coincident peak.
+
+## III. Results
+
+Assumptions in the model: The savings are shown for zero operation maintenance and zero installation costs. The trends of the results indicate more useful information than the actual values shown. _The actual values are a function of various costs like the seasonal peak reduction per unit cost, the per-unit costs of electricity etc._
+
+### III.a. Savings vs. Power Factor
+
+We vary the power factor from 0.5 to 1 and analyze the variation in total savings. We find that there is almost **negligible variation in the total savings when the power factor is varied** as shown in figure 1. The variation is within 5 cents in 600 $ (for the given data set). There was another observation regarding the stability of the computational engines used (Gridlab-D™), there might be some rounding error in the software. As shown in figure 2, there is a jump in the value (around 50$ for current data set) of savings when the pf is changed from 0.982 to 0.983 and then it stays constant after that. This observation leads to a conclusion that after 0.983 the pf is simply getting rounded off to 1 and the calculations are being done by the software accordingly.
+
+### III.b. Savings vs. ZIP ratio
+
+For the purpose of current experiments we assume I ratio to be zero and hence the Z and P ratios are related as: Z= 1-P. The graphs of various savings for different Z ratios are shown in figure 3. Notice that the trend in all these graphs is linear. The total savings are linearly increasing with the Z ratios. **Hence higher Z ratio gives higher savings.** 
+
+![Fig.1. Total savings vs. power factor](https://raw.github.com/wiki/dpinney/omf/images/sri1.jpg)
+
+![Fig.2. Fig.2. Jump in savings](https://raw.github.com/wiki/dpinney/omf/images/sri2.jpg)
+
+![Fig.3. Savings vs ZIP variation (for I% = 0 and Z% = 1- P%)](https://raw.github.com/wiki/dpinney/omf/images/sri3.jpg)
+
+## References
+
+[1] Schneider, Fuller, Tuffner, Singh, “Evaluation of Conservation Voltage Reduction on a National
+Level”, Prepared by Pacific Northwest National Laboratory for the U.S. Department of Energy, July
+2010.
+
+[2] Pinney, “Costs and Benefits of Conservation Voltage Reduction. CVR warrants a careful examination- Initial Findings,” NRECA DOE Smartgrid demonstration project, November 15, 2013.
+
+[3] https://github.com/dpinney/omf/wiki
+
