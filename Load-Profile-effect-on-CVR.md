@@ -75,7 +75,10 @@ The most important part of CVR analysis is to record voltage profile for the tes
 
 ![EoL vs ZIP variation](https://raw.github.com/wiki/dpinney/omf/images/sri6.jpg)
 
-Fig.4. End of Line voltages for various load levels at different ZIP ratios
+![EoL vs ZIP variation2](https://raw.github.com/wiki/dpinney/omf/images/sri7.jpg)
+
+Fig.4. End of Line voltages for various load levels at different ZIP ratios. 
+(Top: Without CVR, Bottom: With CVR)
 
 ### III.d. Losses vs. load mix
 
