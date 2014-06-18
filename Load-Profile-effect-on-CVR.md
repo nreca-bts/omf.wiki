@@ -31,7 +31,7 @@ We analyze the effect of the aforementioned independent variables on the followi
 
 1)	**End of Line voltage:** This is the minimum voltage at any point along the feeder at a given state of system load and substation voltage. It may or may not be at the customer node located at the farthest end of the feeder. 
 
-2)	**Losses:** These are the total ohmic losses incurred due to the inherent impedance of the feeder conductor, at a certain load and substation voltage.
+2)	**Losses:** These are the total ohmic losses incurred due to the inherent impedance of the feeder, transformer and other equipment conductors, at a certain load and substation voltage.
  
 3)	**CVR savings:** These are the total savings accumulated by implementing CVR at the substation. The total savings are a sum of the savings from the reduction of coincident peak, reduction of losses and reduction of energy consumption. It should be noted that the savings will be negative for a utility due to the reduction of energy consumption, but the overall savings are usually positive due to huge savings on reduction of coincident peak.
 
@@ -69,9 +69,9 @@ Fig.3. Savings vs ZIP variation (for I% = 0 and Z% = 1- P%)
 
 The most important part of CVR analysis is to record voltage profile for the test feeder at each substation voltage level. This voltage profile should be regulated such that each node voltage across the feeder is within the permissible ANSI band (120V± 5%). Hence in our simulations, at each level of the substation voltage, the End of Line (EoL) Voltage is recorded. We simulated the EoL voltage for a particular feeder at different magnitudes of load when:
 
-1. the ZIP ratios are varied : refer to figure 4. The EOL of line voltage is **reducing with increasing load level** for every ZIP value, **the slope of reduction being higher for lower levels of Z** and vice versa. 
+1. _the ZIP ratios are varied :_ refer to figure 4. The EOL of line voltage is **reducing with increasing load level** for every ZIP value, **the slope of reduction being higher for lower levels of Z** and vice versa. 
 
-2. the load power factors: refer to figure 5. The EOL of line voltage is **reducing with increasing load level** for every ZIP value, but **there is minimal variation in the EOL voltages due to change in power factors** . 
+2. _the load power factors are varied :_ refer to figure 5. The EOL of line voltage is **reducing with increasing load level** for every ZIP value, but **there is minimal variation in the EOL voltages due to change in power factors** . 
 
 ![EoL vs ZIP variation](https://raw.github.com/wiki/dpinney/omf/images/sri6.jpg)
 
@@ -92,6 +92,30 @@ Fig.5. End of Line voltages for various load levels at different power factors.
 
 
 ### III.d. Losses vs. load mix
+The total losses include the ohmic losses in the feeder conductor, the transformer and other equipment losses. These ohmic losses are directly dependent upon the inherent impedance of the conductor, and the load that is being served. Higher the load level, higher the losses. We also investigate the impacts on total losses when the ZIP ratios and the power factors are varied. We find:
+
+1. _the ZIP ratios are varied :_ refer to figure 6. The total losses are **increasing with increasing load levels** for every ZIP value, **the rate of increase being higher for lower levels of Z** and vice versa. 
+
+2. _the load power factors are varied :_ refer to figure 7. Total losses are **increasing with increasing load levels** for every pf value, **the rate of increase being higher for higher power factors** and vice versa.
+
+![Losses vs ZIP variation](https://raw.github.com/wiki/dpinney/omf/images/sri10.jpg)
+
+
+![Losses vs ZIP variation2](https://raw.github.com/wiki/dpinney/omf/images/sri11.jpg)
+
+Fig.6. End of Line voltages for various load levels at different ZIP ratios. 
+(Top: Without CVR, Bottom: With CVR)
+
+
+![Losses vs pf variation](https://raw.github.com/wiki/dpinney/omf/images/sri12.jpg)
+
+
+![Losses vs pf variation2](https://raw.github.com/wiki/dpinney/omf/images/sri13.jpg)
+
+
+Fig.7. Losses for various load levels at different power factors. 
+(Top: Without CVR, Bottom: With CVR)
+
 
 ### III.e. Load power factors vs. load mix
   
@@ -105,4 +129,3 @@ Level”, Prepared by Pacific Northwest National Laboratory for the U.S. Departm
 [2] Pinney, “Costs and Benefits of Conservation Voltage Reduction. CVR warrants a careful examination- Initial Findings,” NRECA DOE Smartgrid demonstration project, November 15, 2013.
 
 [3] https://github.com/dpinney/omf/wiki
-
