@@ -65,6 +65,13 @@ For the purpose of current experiments we assume I ratio to be zero and hence th
 
 Fig.3. Savings vs ZIP variation (for I% = 0 and Z% = 1- P%)
 
+### III.c. End of Line Voltages vs. load mix
+
+### III.d. Losses vs. load mix
+
+### III.e. Load power factors vs. load mix
+  
+
 ## References
 
 [1] Schneider, Fuller, Tuffner, Singh, “Evaluation of Conservation Voltage Reduction on a National
