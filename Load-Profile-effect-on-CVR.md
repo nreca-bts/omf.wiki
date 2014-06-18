@@ -69,7 +69,8 @@ Fig.3. Savings vs ZIP variation (for I% = 0 and Z% = 1- P%)
 
 The most important part of CVR analysis is to record voltage profile for the test feeder at each substation voltage level. This voltage profile should be regulated such that each node voltage across the feeder is within the permissible ANSI band (120V± 5%). Hence in our simulations, at each level of the substation voltage, the End of Line (EoL) Voltage is recorded. We simulated the EoL voltage for a particular feeder at different magnitudes of load when:
 
-1. the ZIP ratios are varied 
+1. the ZIP ratios are varied : refer to figure 4. The EOL of line voltage is **reducing with increasing load level** for every ZIP value, **the slope of reduction being higher for levels lower levels of Z** and vice versa. 
+
 2. the load power factors are varied 
 
 ![EoL vs ZIP variation](https://raw.github.com/wiki/dpinney/omf/images/sri6.jpg)
