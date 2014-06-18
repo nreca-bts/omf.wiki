@@ -72,6 +72,10 @@ The most important part of CVR analysis is to record voltage profile for the tes
 1. the ZIP ratios are varied 
 2. the load power factors are varied 
 
+![EoL vs ZIP variation](https://raw.github.com/wiki/dpinney/omf/images/sri6.jpg)
+
+Fig.4. End of Line voltages for various load levels at different ZIP ratios
+
 ### III.d. Losses vs. load mix
 
 ### III.e. Load power factors vs. load mix
