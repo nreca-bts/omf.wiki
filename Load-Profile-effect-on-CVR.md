@@ -71,7 +71,7 @@ The most important part of CVR analysis is to record voltage profile for the tes
 
 1. _the ZIP ratios are varied :_ refer to figure 4. The EOL of line voltage is **reducing with increasing load level** for every ZIP value, **the slope of reduction being higher for lower levels of Z** and vice versa. 
 
-2. _the load power factors are varied :_ refer to figure 5. The EOL of line voltage is **reducing with increasing load level** for every ZIP value, but **there is minimal variation in the EOL voltages due to change in power factors** . 
+2. _the load power factors are varied :_ refer to figure 5. The EOL of line voltage is **reducing with increasing load level** for every power factor value, but **there is a slight variation in the EOL voltages due to change in power factors, with lower pfs leading to slightly lower EOL voltages** . 
 
 ![EoL vs ZIP variation](https://raw.github.com/wiki/dpinney/omf/images/sri6.jpg)
 
@@ -96,7 +96,7 @@ The total losses include the ohmic losses in the feeder conductor, the transform
 
 1. _the ZIP ratios are varied :_ refer to figure 6. The total losses are **increasing with increasing load levels** for every ZIP value, **the rate of increase being higher for lower levels of Z** and vice versa. 
 
-2. _the load power factors are varied :_ refer to figure 7. Total losses are **increasing with increasing load levels** for every pf value, **the rate of increase being higher for higher power factors** and vice versa.
+2. _the load power factors are varied :_ refer to figure 7. Total losses are **increasing with increasing load levels** for every power factor value, **there is minimal variation in the losses due to change in power factors**.
 
 ![Losses vs ZIP variation](https://raw.github.com/wiki/dpinney/omf/images/sri10.jpg)
 
