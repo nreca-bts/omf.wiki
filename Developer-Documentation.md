@@ -41,7 +41,7 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 
 6. Install OMF
     
-    Get the [omf-0.1.zip](https://github.com/dpinney/omf/raw/master/omf/distribution/omf-0.1.zip) file, unzip it, locate into omf-0.1 directory.
+    Get the [omf-0.1.zip](https://github.com/dpinney/omf/raw/master/dist/omf-0.1.zip) file, unzip it, locate into omf-0.1 directory.
     ```
     C:\Users\CRN\Downloads\omf-0.1\omf-0.1>python setup.py develop
     ...
@@ -95,7 +95,7 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 
 3. Download ZIP file and unzip it
     ```bash
-    crn@debian:~$ wget https://github.com/dpinney/omf/raw/master/omf/distribution/omf-0.1.zip
+    crn@debian:~$ wget https://github.com/dpinney/omf/raw/master/dist/omf-0.1.zip
     crn@debian:~$ unzip omf-0.1.zip 
     ```
 
