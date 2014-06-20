@@ -41,7 +41,7 @@ Assumptions in the model: The savings are shown for zero operation maintenance a
 
 ### III.a. Savings vs. Power Factor
 
-We vary the power factor from 0.5 to 1 and analyze the variation in total savings. We find that there is almost **negligible variation in the total savings when the power factor is varied** as shown in figure 1. The variation is within 5 cents in 600 $ (for the given data set). There was another observation regarding the stability of the computational engines used (Gridlab-D™), there might be some rounding error in the software. As shown in figure 2, there is a jump in the value (around 50$ for current data set) of savings when the pf is changed from 0.982 to 0.983 and then it stays constant after that. This observation leads to a conclusion that after 0.983 the pf is simply getting rounded off to 1 and the calculations are being done by the software accordingly.
+We vary the power factor from 0.5 to 1 and analyze the variation in total savings. We find that there is a **linear increase in savings when power factor is increased** as shown in figure 1. This happens due to a higher decrease in peak demand at a higher power factor leading to higher savings. 
 
 ![Total savings vs. power factor](https://raw.github.com/wiki/dpinney/omf/images/sri1.jpg)
 
