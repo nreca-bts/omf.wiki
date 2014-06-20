@@ -41,16 +41,19 @@ Assumptions in the model: The savings are shown for zero operation maintenance a
 
 ### III.a. Savings vs. Power Factor
 
-We vary the power factor from 0.5 to 1 and analyze the variation in total savings. We find that there is a **linear increase in savings when power factor is increased** as shown in figure 1. This happens due to a higher decrease in peak demand at a higher power factor leading to higher savings. 
+We vary the power factor from 0.5 to 1 and analyze the variation in total savings. We find that there is a **linear increase in savings when power factor is increased** as shown in figure 1. This happens due to a higher decrease in peak demand at a higher power factor leading to higher savings.
 
 ![Total savings vs. power factor](https://raw.github.com/wiki/dpinney/omf/images/sri1.jpg)
 
 Fig.1. Total savings vs. power factor
 
 
+For very high power factors, 0.97 and above we see a jump in savings (from that of 0.5-0.97) which again increases linearly up to 0.99 power factor. There is another jump in savings for power factors (>0.99). This is more clearly depicted in figure 2.
+
+
 ![Jump in savings](https://raw.github.com/wiki/dpinney/omf/images/sri2.jpg)
 
-Fig.2. Jump in savings when the power factor is changed from 0.982 to 0.983
+Fig.2. Jump in savings when the power factor is changed from 0.97 to 1.0
 
 
 ### III.b. Savings vs. ZIP ratio
