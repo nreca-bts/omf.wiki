@@ -12,7 +12,7 @@ Conservation Voltage Reduction (CVR) is a technique implemented to strategically
 
 This software package is hence very useful for analyzing the impact of strategies like CVR on the distribution system. For the current research work, this package was used to model different kinds of load profiles on one sample utility feeder and an analysis was done to understand how different load profiles will affect the overall savings and voltage at various nodes in the system. It should be noted that this study is in no way exhaustive and might not even include all the results which would be of interest to the reader. But, this report does provide a framework to analyze the impacts of CVR strategy which can be used to develop many more test cases in the future to do an exhaustive analysis. It should also be noticed that in this report, the focus was to obtain trends rather than the actual values themselves.
 
-Following is the outline of the report: In section II of the report we outline the motivation and list the parameters which are to be varied and the quantities which have to be analyzed. In Section III we show the main results and we conclude in section IV.
+Following is the outline of the report: In section II of the report we outline the motivation and list the parameters which are to be varied and the quantities which have to be analyzed. In Section III we show the main results.
 
 
 ## II. Motivation
@@ -119,9 +119,6 @@ Fig.6. End of Line voltages for various load levels at different ZIP ratios.
 Fig.7. Losses for various load levels at different power factors. 
 (Top: Without CVR, Bottom: With CVR)
 
-
-### III.e. Load power factors vs. load mix
-  
 
 ## References
 
