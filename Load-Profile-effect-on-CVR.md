@@ -48,7 +48,7 @@ We vary the power factor from 0.5 to 1 and analyze the variation in total saving
 Fig.1. Total savings vs. power factor
 
 
-For very high power factors, 0.97 and above we see a jump in savings (from that of 0.5-0.97) which again increases linearly up to 0.99 power factor. There is another jump in savings for power factors (>0.99). This is more clearly depicted in figure 2.
+For very high power factors, 0.97 and above we see a jump in savings (from that of 0.5-0.97) which again increases linearly up to 0.99 power factor. There is another jump in savings for power factors (>0.99). This is more clearly depicted in figure 2. One of the reasons that drives higher savings at higher power factors is the greater potential of lowering the voltage, and thus increasing savings. 
 
 
 ![Jump in savings](https://raw.github.com/wiki/dpinney/omf/images/sri2.jpg)
