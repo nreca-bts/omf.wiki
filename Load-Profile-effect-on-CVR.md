@@ -124,7 +124,7 @@ Fig.7. Losses for various load levels at different power factors.
 As can be seen from the above analysis, the overall savings are directly affected by the relative percentages of constant Z, constant I and constant P components of the load. We obtained typical ZIP data from a load study done by PNNL with WECC [4]. In tables below, we have listed the typical ZIP estimates obtained for various regions for different types of load mixes. 
 
 
-<img src="https://raw.github.com/wiki/dpinney/omf/images/sri15.jpg" height="400px" width="800px">
+<img src="https://raw.github.com/wiki/dpinney/omf/images/sri15.jpg" height="200px" width="700px">
 
 
 Fig.8. Tables showing ZIP estimates for different climate zones in California. 
