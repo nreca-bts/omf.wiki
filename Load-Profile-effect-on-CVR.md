@@ -12,7 +12,7 @@ Conservation Voltage Reduction (CVR) is a technique implemented to strategically
 
 This software package is hence very useful for analyzing the impact of strategies like CVR on the distribution system. For the current research work, this package was used to model different kinds of load profiles on one sample utility feeder and an analysis was done to understand how different load profiles will affect the overall savings and voltage at various nodes in the system. It should be noted that this study is in no way exhaustive and might not even include all the results which would be of interest to the reader. But, this report does provide a framework to analyze the impacts of CVR strategy which can be used to develop many more test cases in the future to do an exhaustive analysis. It should also be noticed that in this report, the focus was to obtain trends rather than the actual values themselves.
 
-Following is the outline of the report: In section II of the report we outline the motivation and list the parameters which are to be varied and the quantities which have to be analyzed. In Section III we show the main results.
+Following is the outline of the report: In section II of the report we outline the motivation and list the parameters which are to be varied and the quantities which have to be analyzed. In Section III we show the main results. In Section IV an analysis of ZIP estimates is given.
 
 
 ## II. Motivation
@@ -119,6 +119,9 @@ Fig.6. End of Line voltages for various load levels at different ZIP ratios.
 Fig.7. Losses for various load levels at different power factors. 
 (Top: Without CVR, Bottom: With CVR)
 
+### IV. ZIP estimates from raw data
+
+As can be seen from the above analysis, the overall savings are directly affected by the relative percentages of constant Z, constant I and constant P components of the load. We obtained typical ZIP data from a load study done by PNNL with WECC [4]. In tables below, we have listed the typical ZIP estimates obtained for various regions for different types of load mixes. 
 
 ## References
 
@@ -129,3 +132,5 @@ Level”, Prepared by Pacific Northwest National Laboratory for the U.S. Departm
 [2] Pinney, “Costs and Benefits of Conservation Voltage Reduction. CVR warrants a careful examination- Initial Findings,” NRECA DOE Smartgrid demonstration project, November 15, 2013.
 
 [3] https://github.com/dpinney/omf/wiki
+
+[4]http://www.wecc.biz/committees/StandingCommittees/PCC/TSS/MVWG/LMTF/Shared%20Documents/Forms/DispForm.aspx?ID=10
