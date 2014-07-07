@@ -1,7 +1,7 @@
 # Introduction
-The OMF is a tool for simulating power systems behavior in order to provide a cost benefit analysis of potential technologies.
+The Open Modeling Framework (OMF) is a set of Python libraries for simulating power systems behavior with an emphasis on cost-benefit analysis of emerging technologies: distributed generation, storage, networked controls, etc.
 
-For example, the OMF can be used to model how the addition of 15% solar generation on a target feeder will affect your operations. The OMF tool is highly flexible and gives users the advantage of being able to customize the model to reflect their own feeder network, technological inputs, weather variations, and other factors. Reporting output can include feeder power consumption, detailed power flow and monetization. Analyses are run on a computer cluster hosted by NRECA and typically take less than 10 hours to complete; some models run in as little as 10 seconds.
+Included is a web interface. For NRECA members, access to a production system is available at https://www.omf.coop.
 
 # Resources
 * [**Walkthrough of a Solar Analysis**](https://github.com/dpinney/omf/wiki/Walkthrough)
