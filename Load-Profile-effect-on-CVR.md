@@ -135,7 +135,7 @@ As can be seen from the above analysis, the overall savings are directly affecte
 ![Typical ZIP values](https://raw.github.com/wiki/dpinney/omf/images/sri18.jpg)
 
 
-Fig.8. Tables showing ZIP estimates for different climate zones in Califonia. 
+Fig.8. Tables showing ZIP estimates for different climate zones in California. 
 
 ## References
 
