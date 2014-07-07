@@ -125,22 +125,22 @@ As can be seen from the above analysis, the overall savings are directly affecte
 
 
 
-<img src="https://raw.github.com/wiki/dpinney/omf/images/sri15.jpg" height="175px" width="1200px">
+<img src="https://raw.github.com/wiki/dpinney/omf/images/sri15.jpg" height="175px" width="1150px">
 
 
 
 
-<img src="https://raw.github.com/wiki/dpinney/omf/images/sri16.jpg" height="175px" width="1200px">
+<img src="https://raw.github.com/wiki/dpinney/omf/images/sri16.jpg" height="175px" width="1150px">
 
 
 
 
-<img src="https://raw.github.com/wiki/dpinney/omf/images/sri17.jpg" height="175px" width="1200px">
+<img src="https://raw.github.com/wiki/dpinney/omf/images/sri17.jpg" height="175px" width="1150px">
 
 
 
 
-<img src="https://raw.github.com/wiki/dpinney/omf/images/sri18.jpg" height="175px" width="1200px">
+<img src="https://raw.github.com/wiki/dpinney/omf/images/sri18.jpg" height="175px" width="1150px">
 
 
 
