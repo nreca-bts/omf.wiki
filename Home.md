@@ -5,7 +5,7 @@ Included is a web interface. For NRECA members, access to a production system is
 
 # Resources
 * [**Walkthrough of a Solar Analysis**](https://github.com/dpinney/omf/wiki/Solar Analysis Walkthrough)
-* [**Slide Demo of the Project**](https://github.com/dpinney/omf/wiki/Slide-Demo)
+* [**Slide Demo of the Project**](https://github.com/dpinney/omf/wiki/Slide Demo of Key Features)
 * [**Strategy Paper on the OMF**](https://raw.github.com/wiki/dpinney/omf/images/Open Modeling Framework Overview.docx)
 * [**Developer Documentation**](https://github.com/dpinney/omf/wiki/Developer-Documentation)
 * **Feeder Objects** - the [GridLabD powerflow documentation guide](http://sourceforge.net/apps/mediawiki/gridlab-d/index.php?title=Power_Flow_User_Guide) for feeder objects mentioned in the walkthrough.
