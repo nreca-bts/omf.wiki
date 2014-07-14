@@ -3,9 +3,9 @@
 Prerequisites include Python 2.7, and all the python library versions listed in [requirements.txt](https://github.com/dpinney/omf/blob/master/requirements.txt).
 
 ### Windows Installation Instructions
-1. Install the Python.
+1. Install the 32-bit version of [Python](https://www.python.org/downloads/).
 
-    You need have [Python](https://www.python.org/downloads/) installed in your machine, and both 32-bit are 64-bit are suitable. And you'd better have your Python environment added in the system environment variables.
+    You need have [Python] installed in your machine, and both 32-bit are 64-bit are suitable. And you'd better have your Python environment added in the system environment variables.
     
     ```bash
     C:\Users\CRN\Downloads>python
@@ -13,7 +13,6 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
     Type "help", "copyright", "credits" or "license" for more information.
     >>>
     ```
-    Notice the machine is running 32-bit Python version, keep the same architechture in the following installation.
 
 2. Install [pip python package manager](http://www.pip-installer.org/en/latest/).
     
