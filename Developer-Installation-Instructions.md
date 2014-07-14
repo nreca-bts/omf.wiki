@@ -7,7 +7,7 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 
 2. Install [pip python package manager](http://www.pip-installer.org/en/latest/).
     
-    Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py) file, put it into a folder you prefer.
+    Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py) file, put it into a folder you prefer, run "python get-pip.py" in a terminal to install it.
 
     ```bash
     C:\Users\CRN\Downloads>python get-pip.py
@@ -20,7 +20,7 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 
 3. Install matplotlib and numpy
 
-    Since both of the packages need compiler in Windows, couples of problems will happen if using `pip` to install them. It is suggested to install [matplotlib](http://matplotlib.org/downloads.html) and [numpy](http://sourceforge.net/projects/numpy/files/) separately from Windows executable installation files. Pick the version compatible to your Python version, and install them as usual. 
+    Since both of the packages need compiler in Windows, couples of problems will happen if using `pip` to install them. It is suggested to install [matplotlib](http://matplotlib.org/downloads.html) and [numpy](http://sourceforge.net/projects/numpy/files/) separately from Windows executable installation files. Pick the version compatible to your Python version, and install them as usual.
 
 4. Install Gridlab-D and NREL SAM
 
