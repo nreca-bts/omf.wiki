@@ -5,15 +5,6 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 ### Windows Installation Instructions
 1. Install the 32-bit version of [Python](https://www.python.org/downloads/).
 
-    You need have [Python] installed in your machine, and both 32-bit are 64-bit are suitable. And you'd better have your Python environment added in the system environment variables.
-    
-    ```bash
-    C:\Users\CRN\Downloads>python
-    Python 2.7.6 (default, Nov 10 2013, 19:24:18) [MSC v.1500 32 bit (Intel)] on win32
-    Type "help", "copyright", "credits" or "license" for more information.
-    >>>
-    ```
-
 2. Install [pip python package manager](http://www.pip-installer.org/en/latest/).
     
     Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py) file, put it into a folder you prefer.
