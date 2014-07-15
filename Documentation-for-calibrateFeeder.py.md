@@ -12,4 +12,10 @@ The function you need to call to calibrate a feeder is calibratCalibrate.startCa
 
 scadaInfo dict is supposed to be determined from the SCADA data provided for the feeder. Information stored in scadaInfo is described below.
 
+![SCADA inputs](https://raw.github.com/wiki/dpinney/omf/images/sri19.jpg)
+
+
+The player files given in the feederConfig are supposed to be generated from the SCADA data provided for the feeder. The contents of feederConfig are described below.
+
+![SCADA inputs](https://raw.github.com/wiki/dpinney/omf/images/sri19.jpg)
 
