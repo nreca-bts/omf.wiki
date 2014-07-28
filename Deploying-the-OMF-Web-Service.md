@@ -2,7 +2,7 @@
 
 See the wiki: https://github.com/dpinney/omf/wiki/Developer-Documentation
 
-# Production Quick Update
+### Production Quick Update
 1. ssh watt to get to the machine.
 2. sudo su to become root.
 3. cd /omf/
