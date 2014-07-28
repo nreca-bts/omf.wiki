@@ -1,4 +1,4 @@
-# Dev Deployment 
+### Dev Deployment 
 
 See the wiki: https://github.com/dpinney/omf/wiki/Developer-Documentation
 
@@ -8,7 +8,7 @@ See the wiki: https://github.com/dpinney/omf/wiki/Developer-Documentation
 3. cd /omf/
 4. ./cloudDeploy.sh
 
-# Production Deployment
+### Production Deployment
 
 Note: on Linux, we hard link our own binaries. If you want to build your own, note that make install doesn’t work so great for gridlabd and the prereqs are not documented as far as I can tell. They do offer a redhat package of 2.2 which can be converted to an apt package. Note that the library versions they want are old, so you need to get libicu38_3.8-6ubuntu0.2_amd64.deb and libxerces27_2.7.0-5_amd64.deb and libcppunit-1.12 first.
 
@@ -50,7 +50,7 @@ To setup cluster support, hit the /omf/cloudDeploy.sh and pass it the S3 key. As
 
 Also, for cluster support, we need a recent version of the python-boto library. 2.9 or thereabout. This is available in Debian testing, not stable. Use dpkg to directly install it.
 
-# Portable Download Version
+### Portable Download Version
 
 Manual Build Process
 1. Create a folder OMFport.
