@@ -62,7 +62,8 @@ When a cert expires, it needs to be "regenerated" according to Gandi's terminolo
 
 ### Portable Download Version
 
-Manual Build Process
+Manual build process for a version of the OMF that runs off a thumb drive:
+
 1. Create a folder OMFport.
 2. Pull the entire source tree (omf/.*) and put it inside OMFport.
 3. Take runPortable.bat from OMF source and put it in OMFport.
