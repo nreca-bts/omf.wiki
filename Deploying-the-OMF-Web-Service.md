@@ -52,9 +52,8 @@ Also, for cluster support, we need a recent version of the python-boto library. 
 
 ### SSL Certificate Regeneration
 
-When a cert expires, it needs to be "regenerated" according to Gandi's terminology. This just means doing the certificate signing process again.
+When a cert expires, it needs to be "regenerated" according to Gandi's terminology. This just means doing the certificate signing process again. To do this:
 
-STEPS
 1. Create a key pair with `openssl genrsa -des3 -out sslCert_KEY.pem 4096`
 2. CSR request creation with `openssl req -new -key .\sslCert_KEY.pem -out sslCert_CSR.pem`
 3. Upload CSR text to gandi. Do their email verification. Download completed cert as sslCert_CERT.cert and chain of vertification as sslCert_CHAIN.pem.
