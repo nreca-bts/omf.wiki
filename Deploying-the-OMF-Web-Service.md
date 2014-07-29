@@ -50,6 +50,17 @@ To setup cluster support, hit the /omf/cloudDeploy.sh and pass it the S3 key. As
 
 Also, for cluster support, we need a recent version of the python-boto library. 2.9 or thereabout. This is available in Debian testing, not stable. Use dpkg to directly install it.
 
+### SSL Certificate Regeneration
+
+When a cert expires, it needs to be "regenerated" according to Gandi's terminology. This just means doing the certificate signing process again.
+
+STEPS
+1. Create a key pair with `openssl genrsa -des3 -out sslCert_KEY.pem 4096`
+2. CSR request creation with `openssl req -new -key .\sslCert_KEY.pem -out sslCert_CSR.pem`
+3. Upload CSR text to gandi. Do their email verification. Download completed cert as sslCert_CERT.cert and chain of vertification as sslCert_CHAIN.pem.
+4. Translate cert to pem format: `openssl x509 -in sslCert_CERT.crt -out sslCert_CERT.der -outform DER; openssl x509 -in sslCert_CERT.der -inform DER -out sslCert_CERT.pem -outform PEM`.
+5. Put on AWS via their web interface. By the way, you can also use their awscli tool to do CRUD tasks to the certs. There's no web interface for those.
+
 ### Portable Download Version
 
 Manual Build Process
