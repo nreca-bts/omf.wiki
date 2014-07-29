@@ -1,6 +1,6 @@
 ### Dev Deployment 
 
-See the wiki: https://github.com/dpinney/omf/wiki/Developer-Documentation
+See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Developer-Installation-Instructions).
 
 ### Production Quick Update
 1. ssh watt to get to the machine.
