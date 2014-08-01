@@ -36,7 +36,7 @@ Production bare bones Apache+mod-swgi config:
     RewriteEngine On
     RewriteCond %{HTTP:X-Forwarded-Proto} !https
     RewriteCond %{HTTP_USER_AGENT} !^ELB-HealthChecker
-    RewriteRule . https://%{SERVER_NAME}%{REQUEST_URI} [L,R]
+    RewriteRule . https://%{SERVER_NAME}%{REQUEST_URI} [NE, =L,R]
 </VirtualHost>
 ```
 
