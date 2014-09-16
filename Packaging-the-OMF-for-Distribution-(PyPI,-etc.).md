@@ -95,7 +95,7 @@
 		9. Uninstall OMF
 			If you want to uninstall OMF from you machine
 			```bash
-			C:\Users\CRN\Downloads\omf-0.1\omf-0.1>python setup.py uninstall
+			C:\Users\CRN\Downloads\omf-0.1\omf-0.1>python setup.py develop --uninstall
 			```
 			It will remove the link in the site-packages directory, which you cannot import omf in other python scripts. But when locate into the source directory, it is still available for running.
 			
