@@ -1,6 +1,6 @@
 _By Nikhil Gupta at PNNL, edited by David Pinney at NRECA._
 
-Once upon a time there was [a feeder where loadflow could be solved with the FBS algorithm but not with NR](https://github.com/dpinney/omf/issues/241). Here are the steps that were taken to debug it:
+In 2014, the OMF development team was faced with [a feeder where loadflow could be solved with the FBS algorithm but not with NR](https://github.com/dpinney/omf/issues/241). Here are the steps that were taken to debug it:
 
 #### Step 1: fault_check
 Include a fault_check object in the .glm and run to see if there are any islanding issues.
