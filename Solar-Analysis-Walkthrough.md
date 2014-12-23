@@ -22,7 +22,7 @@ Once you have acquired the necessary permissions to access the OMF, enter your e
 
 This is the homepage of the OMF:
 
-![Main_Page](https://raw.githubusercontent.com/wiki/kirktj/omf_images/solar_model_pictures/Main_Page.png)
+![Main_Page](https://raw.githubusercontent.com/kirktj/omf_images/solar_model_pictures/Main_Page.png)
 
 The homepage shows **Public Analyses** that are already designed. For each analysis the name, feeder, climate, runtime, and status are listed: 
 **Analysis**- this column displays the name of each model and is user-generated. 
