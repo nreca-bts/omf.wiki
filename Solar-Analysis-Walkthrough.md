@@ -22,7 +22,7 @@ Once you have acquired the necessary permissions to access the OMF, enter your e
 
 This is the homepage of the OMF:
 
-https://cloud.githubusercontent.com/assets/4822388/5539972/f44d5cfc-8a94-11e4-8314-93876d05be19.png
+![Main_Page](https://cloud.githubusercontent.com/assets/4822388/5539972/f44d5cfc-8a94-11e4-8314-93876d05be19.png)
 
 The homepage shows **Public Analyses** that are already designed. For each analysis the name, feeder, climate, runtime, and status are listed: 
 **Analysis**- this column displays the name of each model and is user-generated. 
