@@ -1,1 +1,0 @@
-[Set-Up and Log-in](https://github.com/dpinney/omf/wiki/Solar%20Analysis%20Walkthrough#setup-and-login)
