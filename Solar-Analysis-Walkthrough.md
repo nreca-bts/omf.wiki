@@ -9,18 +9,15 @@ This tutorial will lead the user through an ad hoc solar analysis model, and sho
 **System Requirements**: The OMF is compatible with Chrome and Safari. There are no hardware requirements as the model is run in the cloud.
 
 Tutorial Contents:
+
 1. Quick-Start Guide
-
-2. Set-up and Login
-
+2. Set-up and Log-in
 3. Feeders
-
 4. Solar Models
-  solarRates
-  solarFinancial
-  solarEngineering
+  * solarRates
+  * solarFinancial
+  * solarEngineering
 5. Reference Guide
-
 6. Additional Resources
 
 
