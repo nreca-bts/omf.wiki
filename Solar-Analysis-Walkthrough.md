@@ -530,12 +530,6 @@ Inverter efficiency at rated power (frac)   |Fraction of DC power that is conver
 Wind stow speed (m/s)                       |When the wind velocity from the weather file for the current hour is greater than or equal to this value,
 the concentrator moves into stow position to
 
-##6.  Conclusion and Additional Resources
-
-A [video example](https://raw.github.com/wiki/dpinney/omf/Videos/OMF%20Tech%20Preview%202.mp4) of a CVR analysis in the OMF is available.
-
-If you have any further questions or comments please post them to the [OMF forum](https://groups.google.com/forum/?fromgroups#!forum/open-modeling-framework).
-
 
 ##6.  Conclusion and Additional Resources
 
