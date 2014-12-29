@@ -39,6 +39,8 @@ In using the OMF there are several important conceptual terms to know:
 **Publish**- Publishing a feeder or model makes it public.  Do not publish anything you do not want others to see.
 
 
+The rest of the tutorial will demonstrate how to peform an ad hoc solar analysis model, and showcase the other solar models that are available. 
+
 ## 2.  Setup and Login
 
 This is the log-in screen to the OMF:
