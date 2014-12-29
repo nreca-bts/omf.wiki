@@ -13,9 +13,9 @@ Tutorial Contents:
 2. Set-up and Login
 3. Feeders
 4. Solar Models
-  - solarRates
-  - solarFinancial
-  - solarEngineering
+  solarRates
+  solarFinancial
+  solarEngineering
 5. Reference Guide
 6. Additional Resources
 
