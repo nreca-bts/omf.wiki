@@ -1,12 +1,45 @@
-This walkthrough is designed to help a first time user navigate the [Open Modeling Framework (OMF)](https://www.omf.coop/) designed by the [Cooperative Research Network](http://www.nreca.coop/programs/CRN/Pages/default.aspx).
+## An Open Modeling Framework Tutorial
+
+This tutorial is designed to help a first time user navigate the [Open Modeling Framework (OMF)](https://www.omf.coop/) designed by the [Cooperative Research Network](http://www.nreca.coop/programs/CRN/Pages/default.aspx).
 
 The OMF is a tool for simulating power systems behavior in order to provide a cost benefit analysis of potential technologies. For example, the OMF can be used to model how the addition of 15% solar generation on a target feeder will affect your operations. The OMF tool is highly flexible and gives users the advantage of being able to customize the model to reflect their own feeder network, technological inputs, weather variations, and other factors. Reporting output can include feeder power consumption, detailed power flow and monetization. Analyses are run on a computer cluster hosted by NRECA and typically take less than 10 hours to complete; some models run in as little as 10 seconds.
 
-This walkthrough will lead the user through an example analysis that models the effects of 50% solar penetration on a typical feeder.
+This tutorial will lead the user through an ad hoc solar analysis model, and showcase the other solar models that are available on the OMF. 
 
-System Requirements: The OMF is compatible with Chrome and Safari. There are no hardware requirements as the model is run in the cloud.
+**System Requirements**: The OMF is compatible with Chrome and Safari. There are no hardware requirements as the model is run in the cloud.
 
-## Setup and Login
+Tutorial Contents:
+1.	Quick-Start Guide
+2.	Set-up and Login
+3.	Feeders
+4.	Solar Models
+a.	solarRates
+b.	solarFinancial
+c.	solarEngineering
+5.	Sharing results
+6.	Reference Guide
+7.	Additional Resources
+
+
+##1. Quick-Start Guide
+The Open Modeling Framework (OMF) is a set of Python libraries for simulating power systems behavior with an emphasis on cost-benefit analysis of emerging technologies: distributed generation, storage, networked controls, etc.  The OMF leverages existing programs (such as pvwatts and Gridlab-D) to give it greater functionality and focuses on integrating different models and providing outputs that are easy to visually interpret.  The OMF can provide analyses on voltage drops, CVR, and solar including financial, rate, and engineering impacts.  Any user with feeder models in Milsoft can import their own models into the OMF and run simulations on them.  With the OMF you can analyze how much energy a CVR program will save, the cost of a PV system, how your rate structure will need to change if 20% of your customers put rooftop solar on their homes, the meter voltages along your feeder under different scenarios, and many others.  Let’s consider how an imaginary co-op might use the OMF: 
+
+John Smith at Lonely Mountain Electric wants to know what will happen if 50% of the residents on feeder A-1 running up the mountain install solar on their roofs.  His board has asked him to look into this issue because they’re concerned about the technical and financial considerations.  John decides that before he calls in a consultant, he’s going to use the OMF to get a general idea of the situation.  He logs into the OMF and checks the public models for one that matches his situation, he finds a solar analysis that a nearby co-op has already done and checks their results.  Liking what he sees, John decides to continue and imports feeder A-1 from Milsoft to the OMF.  He then uses the OMF feeder editor to add solar at 50% of the meters and saves it as a new feeder.  Next John creates a new model that uses the Gridlab-D engine and imports both feeders, the original without solar, and the new one with solar.  He runs the model for a specified amount of time and analyzes the results.  He’s able to see how power consumption, and meter voltage change in each scenario and then using the embedded cost-benefit tool he can figure out the capacity cost, energy cost, and cumulative savings of each scenario- as well as easily recalculate them with different financial assumptions.  John is happy because the analysis was quick and effective.
+
+In using the OMF there are several important conceptual terms to know:
+
+**Model**- Primary analytic product of the OMF.  The model takes inputs from the user and uses an underlying engine such as Gridlab-D to run a simulation for a given length of time.  Often the user will import feeders into the model, but there are some models that do not require this.
+
+**Feeder**- A model of a feeder imported from Milsoft, GridLAB-D, or modified from a public feeder.
+
+**Type**- Also called model type, this refers to the underlying engine that is powering the model or the purpose of the model.  For example, the gridlabMulti type refers to GridLab-D as its engine, but the solarFinancial model type refers to its purpose.  Most models use GridLab-D or pvwatts to do their calculations.
+
+**Public**- Public models or feeders can be seen and duplicated by all OMF users.  Only the creator or a site admin can delete them.
+
+**Publish**- Publishing a feeder or model makes it public.  Do not publish anything you do not want others to see.
+
+
+## 2.  Setup and Login
 
 This is the log-in screen to the OMF:
 
@@ -18,25 +51,27 @@ On the bottom left of the screen there are three links: Documentation, Discussio
 **Discussion** leads to a Google Group forum that is used to discuss issues and solutions for the OMF among users.
 **Development** leads to the github development site used to code the OMF.
 
-Once you have acquired the necessary permissions to access the OMF, enter your email address and password to login.
+Once you have the necessary permissions to access the OMF, enter your email address and password to login.
 
 This is the homepage of the OMF:
 
 ![Main_Page]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/Main_Page.png)
 
-The homepage shows **Public Analyses** that are already designed. For each analysis the name, feeder, climate, runtime, and status are listed: 
-**Analysis**- this column displays the name of each model and is user-generated. 
-**Feeder**- displays the feeder model used in the analysis and is either selected from a pre-existing list, or designed and named by the user. 
-**Climate**- displays the the city and state where the model pulls information such as temperature, precipitation, and cloud-cover from for the analysis. 
-**Runtime**- displays how long the analysis took to process. 
-**Status**- displays whether the analysis is “preRun”, “running”, or “postRun”. Analyses that are postRun will have an **Action** drop down menu next to them that allows the user to either view the reports generated by the model or duplicate the analysis in order to run it themselves with possible minor variations. 
-Below the Public Analyses are the user’s **Private Analyses**. After building and running the example analysis it will appear there with the option to publish it. The lattice-square in the top-left corner is a home-page button that will bring the user back to this screen. In the top right-corner are links to Log Out and My Account. **My Account** will bring you to this screen:
+The homepage shows **Public Models** that are already designed. Models are the primary product of the OMF and their composition depends on the type of model selected.  Typically they will incorporate climate data, a feeder (not all models need an input feeder, while others can have multiple), and user generated inputs.   For each model the owner, name, type, runtime, status and last edit are listed: 
+**Model Name**- this column displays the name of each model and is user-generated. 
+**Type**- displays the model used in the analysis and is either selected from a pre-existing list.  For example, the type gridlabMulti uses the Gridlab-D program to run it’s simulation, while a pvwatts model will use the pvwatts program. 
+**Runtime**- displays how long the analysis took to process.  Typical models run in a few minutes or less.
+**Status**- displays whether the analysis is “running”, or “finished”. Models that are finished can be opened by the user to either view the reports generated by the model or duplicate the analysis in order to run it themselves with possible minor variations. 
+Below the Public Models are the user’s **Private Models**. After building and running the example analysis it will appear there with the option to publish it. The lattice-square in the top-left corner is a home-page button that will bring the user back to this screen. In the top right-corner are links to Log Out and My Account. **My Account** will bring you to this screen:
 
 ![Picture 3](https://raw.github.com/wiki/dpinney/omf/images/Picture_3.jpg)
 
 That allows the user to change their password.
 
-In the top middle of the homepage are the links **Analyses** (selected by default) and **Feeders**. Clicking Feeders will bring a new page that displays all of the public feeders by their name and status (ready or not ready). 
+In the top middle of the homepage are the links **Models** (selected by default) and **Feeders**. Clicking Feeders will bring a new page that displays all of the public feeders by their name and status (ready or not ready). 
+
+
+##3.   Feeder Editing
 
 ![Picture 4](https://raw.github.com/wiki/dpinney/omf/images/Picture_4.jpg)
 
@@ -44,10 +79,10 @@ Below the public feeders are the user’s **Private Feeders** and the **Milsoft 
 
 ![Picture 5](https://raw.github.com/wiki/dpinney/omf/images/Picture_5.jpg)
 
-For each Private Feeder the same information as the public feeder is displayed (name and status) along with another **action** drop-down menu that allows the user to either publish or delete the feeder. Published feeders will appear in the top menu of Feeders and will be accessible by other users.
+For each Private Feeder the same information as the public feeder is displayed (name and status) along with another **action** drop-down menu that allows the user to either publish or delete the feeder. Published feeders will appear in the top menu of Public Feeders and will be accessible by other users.
 
-The **Milsoft Feeder Import** allows users who have used Milsoft software to use those models in the OMF. Use **Feeder Name** to give the feeder a name to identify it in the OMF and choose the appropriate file for the **Feeder Data File** and **Equipment Database File**. 
-## Feeder Editing
+The **Milsoft Feeder Import** allows users who have used Milsoft software to use those models in the OMF. Use **Feeder Name** to give the feeder a name to identify it in the OMF and select the file for the **Feeder Data File** and **Equipment Database File**. 
+
 To edit the feeder for this example, go back to the homepage and click **Feeders** at the top next to Analyses. Clicking on any of the feeder names will bring up the Grid Editor page. The public feeders are designed to be ready for analysis, or templates for users to modify depending on their needs. Click on the **13 Node Ref Laid Out Zero CVR** at the top of the Public Feeders list.
 
 ![Picture 11](https://raw.github.com/wiki/dpinney/omf/images/Picture_11.jpg)
@@ -56,11 +91,11 @@ Before making any changes click on the **Grid** menu in the top right corner and
 
 This will ensure that the original feeder template remains unchanged for other users and gives the user a workspace for their own feeder designs.
 
-The Grid Editor workspace is mainly a white space designing the feeder layout and all of the different objects that comprise it. There are several menus along the top that assist the user with various tasks:
+The Grid Editor workspace is mainly a white space designing the feeder layout and all of the different objects that comprise it.  To navigate the workspace you can you your mouse scroll-wheel to zoom in and out, or double-click to zoom-in and shift+double-click to zoom-out.  There are several menus along the top that assist the user with various tasks.  The Add and Edit menus can change the data used to define the feeder while the rest define how the data is displayed:
 **Add**- Allows the user to add more objects to the feeder including nodes, meters, transformers, lines, load, and more.
 **Edit**- Allows for changes in the zoom scale, setting static load to houses, and changing the amount of solar energy at all the meters in the feeder.
-**Pinning**- All objects in the Feeder are by default unpinned, if the user moves an object the rest of the objects will move as well according to their defaults and tolerances. The pinning menu allows the user to pin all or select objects, which will then move only when directly by the user.
-**Folding**- This menu is used to simplify the feeder on screen by hiding specified or bottom level objects into the next level up. For example, the same feeder in picture 11 now appears as this when two levels are folded:
+**Pinning**-  Applies only to the visual representation of the data.  All objects in the Feeder are by default unpinned, if the user moves an object the rest of the objects will move as well according to their defaults and tolerances. The pinning menu allows the user to pin all or select objects, which will then move only when directly by the user.
+**Folding**- Applies only to the visual representation of the data.  This menu is used to simplify the feeder on screen by hiding specified or bottom level objects into the next level up. For example, the same feeder in picture 11 now appears as this when two levels are folded:
 
 ![Picture 12](https://raw.github.com/wiki/dpinney/omf/images/Picture_12.jpg)
 
@@ -69,69 +104,217 @@ Feeders that are folded will display a message stating that they have “hidden 
 **Layout**- Establishes the physical rules of the feeder including Gravity, Theta, Friction, Link Strength, Link Distance, and Charge. All of these values can be changed by the user.
 **Grid**- For private feeders, this menu allows the user to Rename, Save, and Leave the Feeder.
 
-The Feeder model is an object based system that is made to be easily visualized. Clicking on any object will highlight it and bring up its characteristics. 
+The Feeder visualization is an object based system that is made to be easily interactive. Clicking on any object will highlight it and bring up its characteristics. 
 
 ![Picture 13](https://raw.github.com/wiki/dpinney/omf/images/Picture_13.jpg)
 
 Clicking the green edit button lets the user change existing attributes of the object, or add their own. For an in-depth explanation of each attribute found in the Grid Editor objects, use the GridLabD documentation [found here](http://sourceforge.net/apps/mediawiki/gridlab-d/index.php?title=Power_Flow_User_Guide)
 
-For this analysis we want to model the impact of 50% solar penetration on the feeder.  To add this go back to the **Edit** drop-down menu, type in 50 for the **Solar at Meters** option and hit **go**.  It will take a few minutes to add the solar to the feeder.
+For this model we want to simulate the impact of 50% solar penetration on the feeder.  To add this go back to the **Edit** drop-down menu, type in 50 for the **Solar at Meters** option and hit **go**.  It will take a few minutes to add the solar to the feeder.
 
-![Picture 15](https://raw.github.com/wiki/dpinney/omf/images/Picture_15.jpg)
+##Picture 15
 Once you are satisfied with the feeder configuration be sure to **Rename** the feeder and then **save** it again with a new name.  The feeders are now ready for use in our analysis.
 
 
-## New Analysis Creation
+## 4. Solar Models
 
-To continue the walkthrough analysis, click on Analyses at the top of the page (or go back to the homepage) and select **New Analysis** on the bottom left of the screen.
+To continue the model tutorial, click on Models at the top of the page (or go back to the homepage) and select  **gridlabMulti** from the dropdown and then **Create Model** on the bottom left of the screen.
 
-This will bring you to the **Analysis Creation** screen that presents the user with options to create their simulation.
+This will bring you to the **New Model** screen that presents the user with options to create their simulation.
 
-![Picture 6](https://raw.github.com/wiki/dpinney/omf/images/Picture_6.jpg)
+![New Model Picture 6]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/NewModel_Picture6.png)
 
-**Analysis Name** is the main title of the simulation that will appear on the home screen.
+**Model Name** is the main title of the simulation that will appear on the home screen.
+**Feeder** is the feeder that the simulation will run on.  Click the green circle with a plus in it to add more feeders or click the green hand next to the feeder to bring up the feeder editor page in a new tab.
+**Climate** controls some of the climate variables that will be input to the system. For most analyses the location should be kept the same for both studies to make them more comparable.
 **Simulation Length** is used to determine over what period the model will run. Typically models are set to simulate a year to accumulate significant data.
 **Simulation Start Date** is used to test daily and seasonal effects on the model. 
-**Add Study** allows the user to select which models they want to use. Currently the options are Grid Lab D, NREL swh (Solar Water Heater), and pvwatts. Typically at least two study models are selected to allow one to be used as a control.
-**Add Report** allows the user to select different output from the model, such as climate data, energy use, or cost of a system.
 
-To continue the analysis fill in the 3 empty fields and add two GridLabD studies:
+To continue the analysis, give the model a name, select the original feeder without the added solar, then click the green plus to add another feeder and select the edited feeder with 50% solar.  If you do not have a feeder with solar on it, then use the publically available Olin Barre GH feeder that has different levels of solar already modeled.  Be sure to enter values for climate, simulation length, and start date as well.
 
-![Picture 7](https://raw.github.com/wiki/dpinney/omf/images/Picture_7.jpg)
+![Inputs Picture 8]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/Model_Inputs_Picture8.png png)
 
-**Study Type** is a fixed field and cannot be changed.
-**Study Name** should be given an appropriate name according to what is being modeled. One study is usually the Control and the other reflects the variable being test.
-**Feeder** is the feeder configuration that the analysis will model. By clicking the Edit Selected Feeder option users can change the Feeder to represent different possible configurations of grid layouts, generation sources, or grid technologies. Several pre-made template feeder systems are available for use that model different scenarios and technologies. See the Feeder Section more information.
-**Location** controls some of the climate variables that will be input to the system. For most analyses the location should be kept the same for both studies to make them more comparable.
+In this example the variable being tested is the effect of 50% solar penetration on a typical feeder in Virginia over ten days in the winter.
 
-In this example the variable being tested is the effect of 50% solar penetration on a typical feeder in Illinois over ten days in the summer.
+Once all inputs for the analysis are correct and then click **Run Model** in the bottom right corner.
 
-![Picture 8](https://raw.github.com/wiki/dpinney/omf/images/Picture_8.jpg)
+The analysis will now appear on the main page under Private Analyses with the Status **Running** until the simulation is complete, at which point it will read **Finished**. While the model is running you do not need to stay on the OMF site, it will independently. The action button will now have new commands, **View Reports** and **Publish**. Additionally there are actions **delete** to remove the analysis and **duplicate** to copy the analysis and allow editing.
 
-The next step is to add studies to the analysis for the final report. Reports are added by clicking on the **Add Report** button at the top left of the page.
 
-![Picture 9](https://raw.github.com/wiki/dpinney/omf/images/Picture_9.jpg)
-
-Reports are added to the center of the analysis and none of them except for **Monetization** require user input.  The values entered in these fields can be changed after the analysis has run allowing the user to see the monetary impacts of different inputs.
-For the Monetization report the following fields must be filled in:
-**Distribution Co-op Energy Rate**: Enter how much are consumers paying for electricity in dollars per kWh.
-**Distribution Co-op Capacity Rate**: Enter the user’s utility capacity rate charge in terms of dollars per kW.
-**Equipment and Installation Cost**: Enter the cost of equipment and installation for the technology being modeled. In this example, it is the cost of installing enough solar on this feeder to reach 50% solar penetration.
-**Operating and Maintenance Cost**: Enter the anticipated costs of keeping the new system running in dollars/month
-
-For this example every report has been selected, but for some analyses certain reports may not be necessary or provide valuable information. However, reports cannot be added to analyses after they have been run. Once all appropriate reports have been added, double check that all inputs for the analysis are correct and then click **Save Analysis** in the bottom right corner.
-
-The analysis will now appear on the main page under Private Analyses with the Status **preRun**. To run the analysis, click the action button in the far right column and select run. The analysis status will change to **running** until the simulation is complete, at which point it will read **postRun**. The action button will now have new commands, **View Reports** and **Publish**. Additionally there are actions **delete** to remove the analysis and **duplicate** to copy the analysis and allow editing.
-
-The final step is to run the analysis and wait for the results to process. Once the analysis is done the **Action** bar will re-appear on the right side. Click it and go to **View Results** to see the output.
-
-![Picture 10](https://raw.github.com/wiki/dpinney/omf/images/Picture_10.jpg)
-
-The reports page displays the reports in the order they were added to the analysis:
-![Picture 16](https://raw.github.com/wiki/dpinney/omf/images/Picture_16.jpg)
-
+The reports page displays the model’s outputs:
  Most of the reports are graphs displaying selected variables over the time frame of the analysis. To zoom into a particular report, click and drag the mouse across the time span of interest. Positioning your mouse over any of the graphs will provide the exact value for that variable on that day. Variables may also be turned on or off by clicking their name at the top of the report. 
 The **Cost-Benefit Analysis** (Monetization Report) is dynamic and can be re-calculated with new values for the input parameters. 
 The **Model Runtime Statistics** show results from the profiler such as how long each object ran for, the simulation rate, and other stats.
-At this point, the analysis has run, the reports may be viewed at any time, and the final choice is whether to publish this analysis, or keep it private. Public reports may not be deleted by anyone else, but their reports can be viewed and the analysis can be duplicated.
-Thank you for reading the OMF Walkthrough!
+At this point, the analysis has run, the reports may be viewed at any time, and the final choice is whether to publish this analysis, or keep it private. Publishing the report makes it public- other users cannot delete public reports but they can view or duplicate them. 
+
+The other solar models available are focused on the financials and rate design.  This tutorial will cover their description, use, and outputs.
+
+###A. solarFinancial
+![solarFinancial]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarFinancial.png)
+**Description**
+The Solar Financial model gives users the expected financial output of a PV system based on its costs and the amount energy it will likely produce.  The model uses pvWatts, an NREL model, to calculate how much energy the solar system will produce and the user’s assumptions about the price of installing and maintaining the array.
+
+**How to use the model**
+Enter or change each input to match the system you want to model.  See the reference section for a description of each input.  If you don’t know what a particular input is, you can leave it to the default value.  Be sure to enter all percentages in as whole numbers instead of decimals (5 instead of 0.05).  Once all the inputs are filled click **Run Model**.  If any input is empty or the wrong type, the model will not run.  Once the model has run you can delete, publish, duplicate, or re-run the model.  Publishing the model will allow other OMF users to see your inputs and view the model’s results.  Duplicating it will create another model with a different name but all the same inputs.  Re-running the model allows the user to change inputs and see how they impact the results.  These options give users the ability to compare different economic, technical, or geographic scenarios.  ((Picture ShareModel))
+
+**Model Results**
+The model will output the results directly below the model inputs.  The results can be downloaded as an excel file and the graphs can be dynamically zoomed in and out on the page.  The outputs of the solarFinanacial model are:
+Hourly System Performance- Breakdown of how much power was produced each hour of the simulation in Watts-AC as well as a line indicating the nameplate rating of the array.
+
+Monthly System Performance- Graph showing how much energy was produced each month of the simulation in Wh-AC. 
+![solarFinancial_SysPer]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarFinancial_systemPerformance.png)
+
+Average Seasonal System Performance- Graph showing how much energy is produced on average during each hour of the day in each month.  This lets the user see when the system production will peak throughout the year.
+
+![solarFinancial_SeasonalPer]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarFinancial_seasonalPerformance.png)
+
+
+Climate- Graph of the weather for every day of the simulation based on TMY2 data.
+
+Cash Flow- Graph of economics of the system.  Includes revenue from energy sales and the costs of purchasing and maintaining the system.  This data is in the annual data tab of the excel file.
+
+Simulation Location- Where in the US the model simulated.
+
+Monthly Data Table- Monthly breakdown of energy generated.
+
+Annual Data Table- Annual economic data.
+
+
+###B. solarRates
+
+![solarRates]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates.png)
+
+**Description**
+The solarRates model allows a utility to calculate what impact member owned solar systems will have on their rates.  The model takes financial data from the utility as well as information about their members’ typical solar system to determine the average monthly bill for solar and non-solar customers as well as an “ideal” rate that balances all of the co-op’s costs and revenues.  The model uses pvWatts, an NREL model, to calculate how much energy the solar system will produce and Form 7 data to make the economic calculations.
+
+**How to use the model**
+Before using this model, be sure that you have your utility’s Form 7, (“Financial and Operating Report Electric Distribution" (Op. Report - Distribution) on hand as the inputs primarily come from it.  For the solar inputs, enter values based on what a typical residential solar array in your territory is.  See the reference section for a description of each input.  If you don’t know what a particular input is, you can leave it to the default value.  Be sure to enter all percentages in as whole numbers instead of decimals (5 instead of 0.05).  The Form 7 inputs should be entered directly from the form.  Once all the inputs are filled click **Run Model**.  If any input is empty or the wrong type, the model will not run.  Once the model has run you can delete, publish, duplicate, or re-run the model.  Publishing the model will allow other OMF users to see your inputs and view the model’s results.  Duplicating it will create another model with a different name but all the same inputs.  Re-running the model allows the user to change inputs and see how they impact the results.  These options give users the ability to compare different economic, technical, or geographic scenarios.  
+
+![ShareModel]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/ShareModel.png)
+
+**Model Results**
+The model will output the results directly below the model inputs.  The graphs can be dynamically zoomed in and out on the page.  The outputs of the solarRates model are:
+
+Hourly System Performance- Breakdown of how much power was produced each hour of the simulation in Watts-AC as well as a line indicating the nameplate rating of the array.
+
+Monthly System Performance- Graph showing how much energy was produced each month of the simulation in Wh-AC. Compares the amount of solar energy generated and the total energy generated.
+
+![solarRates_MonthlysystemPerformance]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates_MonthlysystemPerformance.png)
+
+Climate- Graph of the weather for every day of the simulation based on TMY2 data.
+
+Monthly Data Table- Monthly breakdown of energy generated, customers served, kWh sold and revenue.
+
+Annual Cash and Power Flow Model- Diagram showing where money and energy go in relation to the distribution utility.  Green lines represent money and orange lines represent energy.  By hovering your mouse over the lines you see the amount of the flow while hovering over the boxes or circles show what each one represents.  The center box shows how the ideal rate changes with the addition of solar customers.
+
+![solarRates_FlowModel]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates_FlowModel.png)
+
+Business as Usual vs Solar Table- Comparison of the economics of the utility with and without solar customers.
+
+
+###C. solarEngineering
+
+
+
+##5. Reference Guide
+
+The terms defined below are the input parameters to the solarRates and solarFinancial models.
+
+Input field	Explanation
+Model Type	Model selected on home page
+Model Name	Name of the model, will appear on the main page
+Climate	Select location for weather data
+Average System Size (kWp-DC)	Average residential PV system size in your service territory
+Residential Customers with Solar (%)	Percentage of residential customers generating their own energy with PV modules
+Customer Service Charge ($)	Cost for a residential customer
+Retail Energy Cost ($/kWh)	Retail rate for consumers
+Net Metering Maximum Export (%)	Percentage of utility's load 
+Wholesale Energy Cost ($/kWh)	Wholesale cost the utility pays for energy.  Form 7 (R.17.m/R.15.m)
+Simulation Length	Period for which model will generate data
+Length Units	Units to define the Simulation Length
+Simulation Start Date (YYYY-MM-DD)	Model start date, will determine climate data used
+Derate (%)	Overall DC to AC conversion of the PV system based on system component losses
+Tracking Mode	Type of tracking system the PV array will use.
+Tilt = Latitude	If  True, then the tile value will be the same as the Climate City's latitude, if False you can pick your own value in the next input field (Manual tile)
+Azimuth (degrees)	Cardinal direction the PV system will face.  180 in the northenr hemisphere is due South.
+Tracker rotation limit (deg)	How far each module in a tracking system is able to rotate
+Nominal operating cell temperature (C) 	Temperature of the cells within a PV module, typically higher than the reference cell temperature
+Reference Cell Temperature (C) 	Factory estimated PV module cell temperature.
+Max power temperature coefficient (%/C)	Percentage decrease  of the solar array's output power for every degree over 25 C
+Inverter efficency at rated power (frac)	Fraction of DC power that is converted to AC
+Diffuse fraction	Fraction of light that hits the solar panel instead of being reflected away
+Rating condition irradiance (W/m2)	PV module's rated operating irradiance.  Typically this is 1000
+Min reqd irradiance for operation (W/m2)	Minimum required irradiance for a PV module to operate
+Wind stow speed (m/s)	When the wind velocity from the weather file for the current hour is greater than or equal to this value,
+the concentrator moves into stow position to prevent wind damage. The solar power intercepted by the
+receiver is zero during this hour.
+Power Production Expense	Form 7.A.2
+Cost of Purchased Power	Form 7.A.3
+Transmission Expense	Form 7.A.4
+Distribution Expense - Operation	Form 7.A.5
+Distribution Expense - Maintenance	Form 7.A.6
+Customer Accounts Expense	Form 7.A.7
+Customer Service and Informational Expense	Form 7.A.8
+Sales Expense	Form 7.A.9
+Administrative and General Expense	Form 7.A.10
+Depreciation and Amortization Expense	Form 7.A.12
+Tax Expense - Property & Gross Receipts	Form 7.A.13
+Tax Expense - Other	Form 7.A.14
+Interest on Long-Term Debt	Form 7.A.15
+Interest Charged to Construction - Credit	Form 7.A.16
+Interest Expense - Other	Form 7.A.17
+Other Deductions	Form 7.A.18
+Non Operating Margins - Interest	Form 7.A.21
+Allowance for Funds Used During Construction	Form 7.A.22
+Income (Loss) from Equity Investments	Form 7.A.23
+Non Operating Margins - Other	Form 7.A.24
+Generation and Transmission Capital Credits	Form 7.A.25
+Other Capital Credits and Patronage Dividends	Form 7.A.26
+Extraordinary Items	Form 7.A.27
+Consumer Served Sales	Form 7.R.1.a
+kWh Sold	Form 7.R.1.b
+Revenue	Form 7.R.1.c
+TOTAL KWh Sold	Form 7.R.11
+Total Revenue	Form 7.R.12
+Model Type	Model selected on home page
+Model Name	Name of the model, will appear on the main page
+Climate	Select location for weather data
+System Size (kWp-DC)	Rated power output of the PV system in kWp-DC
+Installation Cost ($)	Estimated cost to install the PV system including parts and labor
+Op. and Maint. Cost ($)	annual cost to operate and maintain the solar system
+Projected Life of System (Years)	Estimated useful life of the PV system
+Annual Array Degredation (%/Year)	Estimated decrease in energy production from the PV array
+Energy Cost ($/kWh)	Cost of energy for residential consumers expressed in dollars/kWh
+Discount Rate (%)	Interest rate on the upfront system costs expressed as a percentage
+SREC cashflow	Annual revenue from Solar Renewable Energy Credits
+Simulation Length	Period for which model will generate data
+Length Units	Units to define the Simulation Length
+Simulation Start Date (YYYY-MM-DD)	Model start date, will determine climate data used
+PV Module Derate	Overall DC to AC conversion of the PV system based on system component losses
+Mismatch	The derate factor for PV module mismatch accounts for manufacturing tolerances that yield PV modules with slightly different current-voltage characteristics. Consequently, when connected together electrically they do not operate at their respective peak efficiencies. 
+Diodes/Connction	The derate factor for diodes and connections accounts for losses from voltage drops across diodes used to block the reverse flow of current and from resistive losses in electrical connections.
+DC Wiring	The derate factor for DC wiring accounts for resistive losses in the wiring between modules and the wiring connecting the PV array to the inverter.
+AC Wiring	The derate factor for AC wiring accounts for resistive losses in the wiring between the inverter and the connection to the local utility service.
+Soiling	The derate factor for soiling accounts for dirt, snow, or other foreign matter on the front surface of the PV module that reduces the amount of solar radiation reaching the solar cells of the PV module. Dirt accumulation on the PV module surface is location and weather dependent, with greater soiling losses (up to 25% for some California locations) for high-trafffic, high-pollution areas with infrequent rain. For northern locations in winter, snow will reduce the amount of energy produced, with the severity of the reduction a function of the amount of snow received and how long it remains on the PV modules. Snow remains the longest when sub-freezing temperatures prevail, small PV array tilt angles prevent snow from sliding off, the PV array is closely integrated into the roof, and the roof or other structure in the vicinity facilitates snow drifting onto the PV modules. 
+Shading	The derate factor for shading accounts for situations when PV modules are shaded by nearby buildings, objects, or other PV modules and array structure.
+System Availibility	The derate factor for system availability accounts for times when the system is off due to maintenance and inverter and utility outages.
+Age	The derate factor for age accounts for losses in performance over time due primarily to weathering of the PV modules. The loss in performance is typically 1% per year. 
+Tracking Mode	Type of tracking system the PV array will use.
+Tilt = Latitude	If  True, then the tile value will be the same as the Climate City's latitude, if False you can pick your own value in the next input field (Manual tile)
+Manual Tilt	Tilt of the solar modules 
+Azimuth (degrees)	Cardinal direction the PV system will face.  180 in the northenr hemisphere is due South.
+Tracker rotation limit (deg)	How far each module in a tracking system is able to rotate
+Max power temperature coefficient (%/C)	Percentage decrease  of the solar array's output power for every degree over 25 C
+Inverter efficiency at rated power (frac)	Fraction of DC power that is converted to AC
+Wind stow speed (m/s)	When the wind velocity from the weather file for the current hour is greater than or equal to this value,
+the concentrator moves into stow position to prevent wind damage. The solar power intercepted by the
+receiver is zero during this hour.
+
+
+
+
+##6.  Conclusion and Additional Resources
+
+A [video example](https://raw.github.com/wiki/dpinney/omf/Videos/OMF%20Tech%20Preview%202.mp4) of a CVR analysis in the OMF is available.
+
+If you have any further questions or comments please post them to the [OMF forum](https://groups.google.com/forum/?fromgroups#!forum/open-modeling-framework).
