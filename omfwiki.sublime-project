@@ -2,7 +2,8 @@
 	"folders":
 	[
 		{
-			"path": "/C/Users/dwp0/Dropbox/OMF/omf.wiki"
+			"follow_symlinks": true,
+			"path": "."
 		}
 	]
 }
