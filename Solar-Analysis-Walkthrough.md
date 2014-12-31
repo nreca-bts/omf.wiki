@@ -114,7 +114,6 @@ Clicking the green edit button lets the user change existing attributes of the o
 
 For this model we want to simulate the impact of 50% solar penetration on the feeder.  To add this go back to the **Edit** drop-down menu, type in 50 for the **Solar at Meters** option and hit **go**.  It will take a few minutes to add the solar to the feeder.
 
-##Picture 15
 Once you are satisfied with the feeder configuration be sure to **Rename** the feeder and then **save** it again with a new name.  The feeders are now ready for use in our analysis.
 
 
