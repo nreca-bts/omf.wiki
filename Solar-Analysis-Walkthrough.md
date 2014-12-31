@@ -10,7 +10,7 @@ This tutorial will lead the user through an ad hoc solar analysis model, and sho
 
 Tutorial Contents:
 
-1. [1. Quick-Start Guide](Quick Guide)
+1. Quick-Start Guide
 2. Set-up and Log-in
 3. Feeders
 4. Solar Models
