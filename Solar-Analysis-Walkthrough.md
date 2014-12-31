@@ -12,13 +12,13 @@ Tutorial Contents:
 
 1. [Quick-Start Guide](https://github.com/dpinney/omf/wiki/Solar%20Analysis%20Walkthrough#1-quick-start-guide)
 2. [Set-up and Log-in](https://github.com/dpinney/omf/wiki/Solar%20Analysis%20Walkthrough#2--setup-and-login)
-3. [Feeders](#3.--Feeder-Editing)
-4. Solar Models
+3. [Feeders](https://github.com/dpinney/omf/wiki/Solar%20Analysis%20Walkthrough#3--feeder-editing)
+4. [Solar Models](https://github.com/dpinney/omf/wiki/Solar%20Analysis%20Walkthrough#4-solar-models)
   * solarRates
   * solarFinancial
   * solarEngineering
-5. Reference Guide
-6. Additional Resources
+5. [Reference Guide](https://github.com/dpinney/omf/wiki/Solar%20Analysis%20Walkthrough#5-reference-guide)
+6. [Additional Resources](https://github.com/dpinney/omf/wiki/Solar%20Analysis%20Walkthrough#6--conclusion-and-additional-resources)
 
 
 ##1. Quick-Start Guide
