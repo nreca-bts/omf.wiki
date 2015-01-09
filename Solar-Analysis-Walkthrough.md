@@ -139,7 +139,7 @@ In this example the variable being tested is the effect of 50% solar penetration
 
 Once all inputs for the analysis are correct and then click **Run Model** in the bottom right corner.
 
-The analysis will now appear on the main page under Private Analyses with the Status **Running** until the simulation is complete, at which point it will read **Finished**. While the model is running you do not need to stay on the OMF site, it will independently. The action button will now have new commands, **View Reports** and **Publish**. Additionally there are actions **delete** to remove the analysis and **duplicate** to copy the analysis and allow editing.
+The analysis will now appear on the main page under Private Analyses with the Status **Running** until the simulation is complete, at which point it will read **Finished**. While the model is running you do not need to stay on the OMF site, it will run independently. The action button will now have new commands, **View Reports** and **Publish**. Additionally there are actions **delete** to remove the analysis and **duplicate** to copy the analysis and allow editing.
 
 
 The reports page displays the model’s outputs:
