@@ -57,7 +57,7 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
     ```
     OK, congratulations, you have omf deployed in your machine. Goto a Chrome web browser enter the url: http://127.0.0.1:5000/, you will get the login page.
 
-### Windows Installation Requirements (ordered from first to last)
+### Windows Library Requirements (in order)
 numpy>=1.8.0
 MarkupSafe>=0.18
 Jinja2>=2.7.2
