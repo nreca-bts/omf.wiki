@@ -57,6 +57,32 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
     ```
     OK, congratulations, you have omf deployed in your machine. Goto a Chrome web browser enter the url: http://127.0.0.1:5000/, you will get the login page.
 
+### Windows Installation Requirements (ordered from first to last)
+numpy>=1.8.0
+MarkupSafe>=0.18
+Jinja2>=2.7.2
+backports.ssl-match-hostname>=3.4.0.2
+decorator>=3.4.0
+networkx>=1.8.1
+nose>=1.3.0
+pyparsing>=2.0.1
+six>=1.5.2
+python-dateutil>=2.2 
+certifi>=14.5.14
+tornado>=3.2
+From Windows binaries: http://www.lfd.uci.edu/~gohlke/pythonlibs/#misc
+
+argparse>=1.2.1
+boto>=2.24.0
+passlib>=1.6.2
+wsgiref>=0.1.2
+xlwt>=0.7.5
+Werkzeug>=0.9.4 
+Flask>=0.9
+matplotlib>=1.3.1
+Flask-Login>=0.2.9
+From: https://pypi.python.org/pypi/
+
 ### Linux (64-bit only) Installation Instructions
 
 1. Check the version of python
