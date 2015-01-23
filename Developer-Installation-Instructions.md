@@ -29,7 +29,7 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
 5. Install Visual C++ Redistributable packages, 
     The [Visual C++ Redistributable packages](http://www.microsoft.com/en-us/download/details.aspx?id=30679#) is for C++ based Gridlab-D and NREL SAM. If you are running a 32-bit Python and Gridlab-D, choose **vcredist_x86.exe** to install.
 
-6. Install OMF
+6. If you want a stable version of the code:
     
     Get the [omf-0.1.zip](https://github.com/dpinney/omf/raw/master/dist/omf-0.1.zip) file, unzip it, locate into omf-0.1 directory.
     ```
@@ -49,7 +49,9 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
     >>>
     ```
 
-7. Run OMF
+7. If you want the latest development version of the code, git clone this repository.
+
+8. Run OMF
     ```bash
     C:\Users\CRN\Downloads\omf-0.1\omf-0.1\omf>python web.py
      * Running on http://127.0.0.1:5000/
