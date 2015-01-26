@@ -45,7 +45,7 @@ The rest of the tutorial will demonstrate how to peform an ad hoc solar analysis
 
 This is the log-in screen to the OMF:
 
-![Picture 1](https://raw.github.com/wiki/dpinney/omf/images/Picture_1.jpg)
+![Picture 1](https://raw.githubusercontent.com/wiki/dpinney/omf/images/Picture_1.jpg)
 
 On the bottom left of the screen there are three links: Documentation, Discussion, and Development.
 
