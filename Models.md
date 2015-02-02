@@ -2,6 +2,7 @@
 1. [solarFinancial](https://github.com/dpinney/omf/wiki/Models#a-solarfinancial)
 2. [solarRates](https://github.com/dpinney/omf/wiki/Models#b-solarrates)
 3. [solarEngineering](https://github.com/dpinney/omf/wiki/Models#c-solarengineering)
+4. [Reference Guide](https://github.com/dpinney/omf/wiki/Models#reference-guide)
 
 ##A. solarFinancial
 ![solarFinancial]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarFinancial.png)
@@ -68,7 +69,7 @@ Business as Usual vs Solar Table- Comparison of the economics of the utility wit
 
 ##C. solarEngineering
 
-
+Coming Soon.
 
 
 ## Reference Guide
