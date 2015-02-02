@@ -1,4 +1,9 @@
-###A. solarFinancial
+### OMF Models
+1. [solarFinancial](
+2. [solarRates]
+3. [solarEngineering]
+
+##A. solarFinancial
 ![solarFinancial]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarFinancial.png)
 **Description**
 The Solar Financial model gives users the expected financial output of a PV system based on its costs and the amount energy it will likely produce.  The model uses pvWatts, an NREL model, to calculate how much energy the solar system will produce and the user’s assumptions about the price of installing and maintaining the array.
@@ -29,7 +34,7 @@ Monthly Data Table- Monthly breakdown of energy generated.
 Annual Data Table- Annual economic data.
 
 
-###B. solarRates
+##B. solarRates
 
 ![solarRates]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates.png)
 
@@ -61,12 +66,12 @@ Annual Cash and Power Flow Model- Diagram showing where money and energy go in r
 Business as Usual vs Solar Table- Comparison of the economics of the utility with and without solar customers.
 
 
-###C. solarEngineering
+##C. solarEngineering
 
 
 
 
-##5. Reference Guide
+## Reference Guide
 
 The terms defined below are the input parameters to the solarRates and solarFinancial models.
 
