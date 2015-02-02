@@ -1,5 +1,5 @@
 ### OMF Models
-1. [solarFinancial](
+1. [solarFinancial](https://github.com/dpinney/omf/wiki/Models#a-solarfinancial)
 2. [solarRates]
 3. [solarEngineering]
 
