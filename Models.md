@@ -1,7 +1,7 @@
 ### OMF Models
 1. [solarFinancial](https://github.com/dpinney/omf/wiki/Models#a-solarfinancial)
-2. [solarRates](https://github.com/dpinney/omf/wiki/Models#b-solarRates)
-3. [solarEngineering](https://github.com/dpinney/omf/wiki/Models#c-solarEngineering)
+2. [solarRates](https://github.com/dpinney/omf/wiki/Models#b-solarrates)
+3. [solarEngineering](https://github.com/dpinney/omf/wiki/Models#c-solarengineering)
 
 ##A. solarFinancial
 ![solarFinancial]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarFinancial.png)
