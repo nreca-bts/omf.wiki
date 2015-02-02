@@ -6,6 +6,7 @@ Included is a web interface. For NRECA members, access to a production system is
 # Resources
 * [**Developer Documentation**](https://github.com/dpinney/omf/wiki/Developer Installation Instructions)
 * [**OMF Models**](https://github.com/dpinney/omf/wiki/Models)
+* [**Other Resources**](https://github.com/dpinney/omf/wiki/Other)
 * [**Walkthrough of a Solar Analysis**](https://github.com/dpinney/omf/wiki/Solar Analysis Walkthrough)
 * [**Slide Demo of the Project**](https://github.com/dpinney/omf/wiki/Slide Demo of Key Features)
 * [**Strategy Paper on the OMF**](https://raw.github.com/wiki/dpinney/omf/images/Open Modeling Framework Overview.docx)
