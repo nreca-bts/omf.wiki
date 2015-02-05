@@ -152,15 +152,7 @@ From: https://pypi.python.org/pypi/
     $ python web.py
     ```
 
-### Uninstall OMF
-    
-Both Windows and Linux OMF can be uninstalled by the following command.
-```bash
-$ python setup.py uninstall
-```
-It will remove the link(since it installed in a develop mode) in the site-packages(Windows) or dist-packages(Linux) folder. However, you can still running OMF in the source folder by `python web.py`. The only difference is you cannot import omf in other python scripts.
-
-#### Linux install debugging info:
+### Linux Install Debugging Info
 
 NOTE: the following problems happened in a Debian Linux system. The commands may differ from different distribution os Linux systems.
 
@@ -250,3 +242,11 @@ NOTE: the following problems happened in a Debian Linux system. The commands may
     ```bash
     $ sudo pip install numpy, matplotlib
     ```         
+
+### Uninstall OMF
+    
+Both Windows and Linux OMF can be uninstalled by the following command.
+```bash
+$ python setup.py uninstall
+```
+It will remove the link(since it installed in a develop mode) in the site-packages(Windows) or dist-packages(Linux) folder. However, you can still running OMF in the source folder by `python web.py`. The only difference is you cannot import omf in other python scripts.
