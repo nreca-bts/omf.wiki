@@ -56,16 +56,15 @@ Monthly System Performance- Graph showing how much energy was produced each mont
 
 ![solarRates_MonthlysystemPerformance]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates_MonthlySystemPerformance.png)
 
-Climate- Graph of the weather for every day of the simulation based on TMY2 data.
-
-Monthly Data Table- Monthly breakdown of energy generated, customers served, kWh sold and revenue.
-
-Annual Cash and Power Flow Model- Diagram showing where money and energy go in relation to the distribution utility.  Green lines represent money and orange lines represent energy.  By hovering your mouse over the lines you see the amount of the flow while hovering over the boxes or circles show what each one represents.  The center box shows how the ideal rate changes with the addition of solar customers.
+Annual Cash and Power Flow Model- Diagram showing where money and energy go in relation to the distribution utility.  Green lines represent money and orange lines represent energy.  The center box shows how the utility rate changes with the addition of solar customers (BAU- Business as Usual).
 
 ![solarRates_FlowModel]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates_FlowModel.png)
 
-Business as Usual vs Solar Table- Comparison of the economics of the utility with and without solar customers.
+Form 7.A Statement of Operations - Business as Usual Versus Residential Solar: Table comparing the expenses of the BAU and Solar scenarios for each of the Form 7 categories.
 
+Monthly Data Table- Monthly breakdown of energy generated, customers served, kWh sold and revenue.
+
+Climate- Graph of the weather for every day of the simulation based on TMY2 data.
 
 ##C. solarEngineering
 
