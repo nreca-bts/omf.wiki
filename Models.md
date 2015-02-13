@@ -52,7 +52,7 @@ The model will output the results directly below the model inputs.  The graphs c
 
 Hourly System Performance- Breakdown of how much power was produced each hour of the simulation in Watts-AC as well as a line indicating the nameplate rating of the array.
 
-Monthly System Performance- Graph showing how much energy was produced each month of the simulation in Wh-AC. Compares the amount of solar energy generated and the total energy generated.
+Monthly System Performance- Graph showing how much energy was produced each month of the simulation in Wh-AC. Compares the amount of energy consumed from solar and from the G&T.
 
 ![solarRates_MonthlysystemPerformance]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates_MonthlySystemPerformance.png)
 
