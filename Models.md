@@ -69,6 +69,7 @@ Climate- Graph of the weather for every day of the simulation based on TMY2 data
 
 ##C. solarEngineering
 
+![solarEngineering]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering.png)
 Coming Soon.
 
 
