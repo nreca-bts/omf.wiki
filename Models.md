@@ -161,3 +161,4 @@ Tracker rotation limit (deg)                |How far each module in a tracking s
 Max power temperature coefficient (%/C)     |Percentage decrease  of the solar array's output power for every degree over 25 C
 Inverter efficiency at rated power (frac)   |Fraction of DC power that is converted to AC
 Wind stow speed (m/s)                       |When the wind velocity from the weather file for the current hour is greater than or equal to this value, the concentrator moves into stow position to prevent wind damage. The solar power intercepted by the receiver is zero during this hour.
+Feeder                                      |Feeder model that the simulation will run on
