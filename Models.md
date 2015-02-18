@@ -11,7 +11,7 @@ The Solar Financial model gives users the expected financial output of a PV syst
 
 **How to use the model**
 Enter or change each input to match the system you want to model.  To see a description of each input either hover the mouse over the input's name or check the reference section.  If you don’t know what a particular input is, you can leave it to the default value.  Be sure to enter all percentages in as whole numbers instead of decimals (5 instead of 0.05).  Once all the inputs are filled click **Run Model**.  If any input is empty or the wrong type, the model will not run.  Once the model has run you can delete, publish, duplicate, or re-run the model.  Publishing the model will allow other OMF users to see your inputs and view the model’s results.  Duplicating it will create another model with a different name but all the same inputs.  Re-running the model allows the user to change inputs and see how they impact the results.  These options give users the ability to compare different economic, technical, or geographic scenarios.
-![ShareModel]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/ShareModel.png)
+![ShareModel](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/ShareModel.png)
 
 **Model Results**
 The model will output the results directly below the model inputs.  The results can be downloaded as an excel file and the graphs can be dynamically zoomed in and out on the page.  The outputs of the solarFinanacial model are:
