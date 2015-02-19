@@ -77,11 +77,17 @@ There are relatively few inputs for this model.  The user only needs to enter a 
 **Getting the Feeder Imported**
 This is optional. You can start with a pre-imported feeder on omf.coop.
 1. Get the Windmil .std and .seq files for your feeder.
+
 1. Open www.omf.coop in Chrome and go to the feeder tab of the home screen.
+
 1. At the bottom, select the Windmil files in the right boxes and give the results a name, and begin import.
+
 1. Once the import is completed, open the new feeder. You need to reload the page with shift+F5 once to update the javascript. Or cmd+shift+R on a mac.
+
 1. In the edit menu dropdown, choose “Static Loads to Houses”.
+
 1. Save the feeder using the command in the grid dropdown menu.
+
 1. Use either the Substation 1.4 MW template or the XX Percent Solar Template to simulate different types of solar systems.
 
 **Substation 1.4 MW Template System (SUNDA Design)**
