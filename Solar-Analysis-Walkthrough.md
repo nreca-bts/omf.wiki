@@ -77,13 +77,13 @@ In the top middle of the homepage are the links **Models** (selected by default)
 
 ![Picture 4](https://raw.githubusercontent.com/wiki/dpinney/omf/images/Picture_4.jpg)
 
-Below the public feeders are the user’s **Private Feeders** and the **Milsoft Feeder Import**.
+Below the public feeders are the user’s private feeders. For each Private Feeder the same information as the public feeder is displayed (name and status) along with another **action** drop-down menu that allows the user to either publish or delete the feeder. Published feeders will appear in the top menu of Public Feeders and will be accessible by other users.
 
-![Picture 5](https://raw.githubusercontent.com/wiki/dpinney/omf/images/Picture_5.jpg)
+ Below the feeders are the feeder import boxes:
 
-For each Private Feeder the same information as the public feeder is displayed (name and status) along with another **action** drop-down menu that allows the user to either publish or delete the feeder. Published feeders will appear in the top menu of Public Feeders and will be accessible by other users.
+![Picture 5](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/FeederImports.png)
 
-The **Milsoft Feeder Import** allows users who have used Milsoft software to use those models in the OMF. Use **Feeder Name** to give the feeder a name to identify it in the OMF and select the file for the **Feeder Data File** and **Equipment Database File**. 
+Currently the OMF allows users to import feeders from Milsoft, Grid-Lab D and Cyme.  Regardless of the feeder type, use **Feeder Name** to give the feeder a name to identify it in the OMF and select the appropriate file/s to be imported (pay attention to the file type required).  After the feeder is named and the files are selected **begin import**, this should only take a few moments.
 
 To edit the feeder for this example, go back to the homepage and click **Feeders** at the top next to Analyses. Clicking on any of the feeder names will bring up the Grid Editor page. The public feeders are designed to be ready for analysis, or templates for users to modify depending on their needs. Click on the **13 Node Ref Laid Out Zero CVR** at the top of the Public Feeders list.
 
@@ -123,7 +123,7 @@ To continue the model tutorial, click on Models at the top of the page (or go ba
 
 This will bring you to the **New Model** screen that presents the user with options to create their simulation.
 
-![New Model Picture 6]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/NewModel_Picture6.png)
+![New Model Picture 6]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/OMF_GLD_Model.png)
 
 **Model Name** is the main title of the simulation that will appear on the home screen.
 **Feeder** is the feeder that the simulation will run on.  Click the green circle with a plus in it to add more feeders or click the green hand next to the feeder to bring up the feeder editor page in a new tab.
@@ -133,7 +133,7 @@ This will bring you to the **New Model** screen that presents the user with opti
 
 To continue the analysis, give the model a name, select the original feeder without the added solar, then click the green plus to add another feeder and select the edited feeder with 50% solar.  If you do not have a feeder with solar on it, then use the publically available Olin Barre GH feeder that has different levels of solar already modeled.  Be sure to enter values for climate, simulation length, and start date as well.
 
-![Inputs Picture 8]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/Model_Inputs_Picture8.png)
+![Inputs Picture 8]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/OMF_GLD_Model_Inputs.png)
 
 In this example the variable being tested is the effect of 50% solar penetration on a typical feeder in Virginia over ten days in the winter.
 
