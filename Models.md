@@ -123,7 +123,7 @@ Energy Balance- Graph of the total energy (in MWhs) by Source (where does it com
 
 Regulator Tap Changes- Chart showing how the feeder’s taps change position over the simulation period.  If the model feeder does not include regulator taps then this graph will be hidden.
 
-((Picture))
+![solarEngineering_RegTap]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_RegTap.png)
 
 Cap Bank Activation- Graph showing which cap banks are active at what time.  If the model feeder does not include cap banks then this graph will be hidden.
 
