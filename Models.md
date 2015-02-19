@@ -55,11 +55,11 @@ Hourly System Performance- Breakdown of how much power was produced each hour of
 
 Monthly System Performance- Graph showing how much energy was produced each month of the simulation in Wh-AC. Compares the amount of energy consumed from solar and from the G&T.
 
-![solarRates_MonthlysystemPerformance]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates_MonthlySystemPerformance.png)
+![solarRates_MonthlysystemPerformance]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates_MonthlySystemPerformance2.png)
 
 Annual Cash and Power Flow Model- Diagram showing where money and energy go in relation to the distribution utility.  Green lines represent money and orange lines represent energy.  The Consumer boxes show the average bill that each class of consumer pays monthly.  The center box shows how the utility rate changes with the addition of solar customers (BAU- Business as Usual).
 
-![solarRates_FlowModel]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates_FlowModel.png)
+![solarRates_FlowModel]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates_FlowModel2.png)
 
 Form 7.A Statement of Operations - Business as Usual Versus Residential Solar: Table comparing the expenses of the BAU and Solar scenarios for each of the Form 7 categories.
 
