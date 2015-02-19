@@ -80,16 +80,14 @@ This is optional. You can start with a pre-imported feeder on omf.coop.
 1. Get the Windmil .std and .seq files for your feeder.
 1. Open www.omf.coop in Chrome and go to the feeder tab of the home screen.
 1. At the bottom, select the Windmil files in the right boxes and give the results a name, and begin import.
-
 1. Once the import is completed, open the new feeder. You need to reload the page with shift+F5 once to update the javascript. Or cmd+shift+R on a mac.
-
 1. In the edit menu dropdown, choose “Static Loads to Houses”.
-
 1. Save the feeder using the command in the grid dropdown menu.
-
 1. Use either the Substation 1.4 MW template or the XX Percent Solar Template to simulate different types of solar systems.
 
+
 **Substation 1.4 MW Template System (SUNDA Design)**
+
 1. Open your Feeder in gridEdit. Using the grid dropdown menu, choose duplicate, and name the duplicated feeder.
 2. Select a node in the model that isn’t the substation.
 3. Add a meter via the add dropdown menu.
@@ -100,7 +98,9 @@ to “0.155”. This corresponds to a 1.4 MW installation. Warning: Gridlab-D cr
 7. Save the feeder via the option in the Grid dropdown menu.
 8. Create a new solarEngineering model with this feeder.
 
+
 **XX Percent Distributed Solar**
+
 1. Open the newly imported Feeder in gridEdit. Using the grid dropdown menu, choose duplicate, and
 name the duplicated feeder.
 2. Using the edit dropdown menu, put <XX> in the input box there, and click go on the “solar at meters” option.  This number represents the number of meters with a typical residential rooftop solar array.
