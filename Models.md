@@ -115,11 +115,11 @@ The model will output the results directly below the model inputs. The graphs ca
 
 Power Consumption from Transmission System- Chart showing the amount of power coming from the substation, distributed generation sources, and technical losses in watts.
 
-((Picture))
+![solarEngineering_PowerConsumption.png]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_PowerConsumption.png)
 
 Energy Balance- Graph of the total energy (in MWhs) by Source (where does it come from) and Destination (End use)
 
-((Picture))
+![solarEngineering_EnergyBalance]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_EnergyBalance.png)
 
 Regulator Tap Changes- Chart showing how the feeder’s taps change position over the simulation period.  If the model feeder does not include regulator taps then this graph will be hidden.
 
@@ -127,15 +127,15 @@ Regulator Tap Changes- Chart showing how the feeder’s taps change position ove
 
 Cap Bank Activation- Graph showing which cap banks are active at what time.  If the model feeder does not include cap banks then this graph will be hidden.
 
-((Picture))
+![solarEngineering_CapBank]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_CapBank.png)
 
 Triplex Meter Voltages-Graph showing the minimum, mean, and max voltage values for the feeder during the simulation period.
 
-((Picture))
+![solarEngineering_MeterVoltage]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_MeterVoltage.png)
 
 System Voltage Map- Map of the feeder with the calculated voltage at each meter.
 
-((Picture))
+![solarEngineering_VoltageMap]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_VoltageMap.png)
 
 Irradiance- Graph of incoming solar power (global horizontal) in terms of watts/square foot calculated with TMY2 data.
 
