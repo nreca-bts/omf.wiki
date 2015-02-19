@@ -68,6 +68,7 @@ Monthly Data Table- Monthly breakdown of energy generated, customers served, kWh
 Climate- Graph of the weather for every day of the simulation based on TMY2 data.
 
 ##C. solarEngineering
+![solarEngineering]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering.png)
 **Description**
 The Solar Engineering model shows users the technical system impacts of solar on a feeder including DG power generated, regulator tap changes, capacitor activation, and meter voltages.  Solar Engineering uses Grid-Lab D as the background engine to calculate these outputs.  Before running this model, be sure that the feeder has solar modeled on it already.  Modifying an existing feeder to simulate solar systems can be done through the feeder editor (steps described below).
 
@@ -81,7 +82,7 @@ This is optional. You can start with a pre-imported feeder on omf.coop.
 4. Once the import is completed, open the new feeder. You need to reload the page with shift+F5 once to update the javascript. Or cmd+shift+R on a mac.
 5. In the edit menu dropdown, choose “Static Loads to Houses”.
 6. Save the feeder using the command in the grid dropdown menu.
-7.  Use either the Substation 1.4 MW template or the XX Percent Solar Template to simulate different types of solar systems.
+7. Use either the Substation 1.4 MW template or the XX Percent Solar Template to simulate different types of solar systems.
 
 **Substation 1.4 MW Template System (SUNDA Design)**
 1. Open your Feeder in gridEdit. Using the grid dropdown menu, choose duplicate, and name the duplicated feeder.
