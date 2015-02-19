@@ -5,7 +5,7 @@
 4. [Reference Guide](https://github.com/dpinney/omf/wiki/Models#reference-guide)
 
 ##A. solarFinancial
-![solarFinancial]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarFinancial.png)
+![solarFinancial]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarFinancial2.png)
 **Description**
 The Solar Financial model gives users the expected financial output of a PV system based on its costs and the amount energy it will likely produce.  The model uses pvWatts, an NREL model, to calculate how much energy the solar system will produce and the user’s assumptions about the price of installing and maintaining the array.
 
