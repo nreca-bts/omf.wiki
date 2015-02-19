@@ -76,10 +76,9 @@ The Solar Engineering model shows users the technical system impacts of solar on
 There are relatively few inputs for this model.  The user only needs to enter a model name, the feeder (select by drop-down), climate, simulation length, and simulation start date.  The most important input is the feeder and the model results are dictated by solar system/s on the feeder.   For general Feeder Editing information go to ((wiki link to feeder editing walkthrough)), keep reading here for a specific guide on editing feeders for solar:
 **Getting the Feeder Imported**
 This is optional. You can start with a pre-imported feeder on omf.coop.
+
 1. Get the Windmil .std and .seq files for your feeder.
-
 1. Open www.omf.coop in Chrome and go to the feeder tab of the home screen.
-
 1. At the bottom, select the Windmil files in the right boxes and give the results a name, and begin import.
 
 1. Once the import is completed, open the new feeder. You need to reload the page with shift+F5 once to update the javascript. Or cmd+shift+R on a mac.
