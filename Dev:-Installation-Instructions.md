@@ -57,7 +57,8 @@ Prerequisites include Python 2.7, and all the python library versions listed in 
      * Running on http://127.0.0.1:5000/
      * Restarting with reloader
     ```
-    OK, congratulations, you have omf deployed in your machine. Goto a Chrome web browser enter the url: http://127.0.0.1:5000/, you will get the login page.
+
+9. OK, congratulations, you have omf deployed in your machine. Goto a Chrome web browser enter the url: http://127.0.0.1:5000/, you will get the login page. Default admin user/pass is admin/admin.
 
 ### Windows Library Requirements (in order)
 numpy>=1.8.0
@@ -151,6 +152,8 @@ From: https://pypi.python.org/pypi/
     $ cd omg-0.1/omf
     $ python web.py
     ```
+
+8. The login page is at http://127.0.0.1:5000/. Default admin user/pass is admin/admin.
 
 ### Linux Install Debugging Info
 
