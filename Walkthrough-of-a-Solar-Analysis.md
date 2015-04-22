@@ -6,14 +6,14 @@ The OMF is a tool for simulating power systems behavior in order to provide a co
 
 This tutorial will lead the user through an ad hoc solar analysis model, and showcase the other solar models that are available on the OMF. 
 
-**System Requirements**: The OMF is compatible with Chrome and Safari. There are no hardware requirements as the model is run in the cloud.
+**System Requirements**: The OMF is compatible with Chrome. There are no hardware requirements as the model is run in the cloud.
 
 Tutorial Contents:
 
-1. [Quick-Start Guide](https://github.com/dpinney/omf/wiki/Solar%20Analysis%20Walkthrough#1-quick-start-guide)
-2. [Set-up and Log-in](https://github.com/dpinney/omf/wiki/Solar%20Analysis%20Walkthrough#2--setup-and-login)
-3. [Feeders](https://github.com/dpinney/omf/wiki/Solar%20Analysis%20Walkthrough#3--feeder-editing)
-4. [Additional Resources](https://github.com/dpinney/omf/wiki/Solar%20Analysis%20Walkthrough#6--conclusion-and-additional-resources)
+1. [Quick-Start Guide](https://github.com/dpinney/omf/wiki/Walkthrough%20of%20a%20Solar%20Analysis#1-quick-start-guide)
+2. [Set-up and Log-in](https://github.com/dpinney/omf/wiki/Walkthrough%20of%20a%20Solar%20Analysis#2--setup-and-login)
+3. [Feeders](https://github.com/dpinney/omf/wiki/Walkthrough%20of%20a%20Solar%20Analysis#3--feeder-editing)
+4. [Additional Resources](https://github.com/dpinney/omf/wiki/Walkthrough%20of%20a%20Solar%20Analysis#4--conclusion-and-additional-resources)
 
 
 ##1. Quick-Start Guide
