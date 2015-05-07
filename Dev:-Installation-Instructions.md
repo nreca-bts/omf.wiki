@@ -1,225 +1,76 @@
 ### Windows Installation Instructions
-1. Install the 32-bit version of [Python](https://www.python.org/downloads/).
 
-2. Install [pip python package manager](http://www.pip-installer.org/en/latest/).
-    
-    Download [get-pip.py](https://bootstrap.pypa.io/get-pip.py) file, put it into a folder you prefer, run "python get-pip.py" in a terminal to install it.
+Tested and confirmed to work on Windows 2k12 on 7 May 2015.
 
-    ```bash
-    C:\Users\CRN\Downloads>python get-pip.py
-    Downloading/unpacking pip
-    Downloading/unpacking setuptools
-    Installing collected packages: pip, setuptools
-    Successfully installed pip setuptools
-    Cleaning up...
-    ```
+0. Install the 32-bit version of [Python 2.7.9](https://www.python.org/downloads/).
 
-3. Install matplotlib and numpy
+1. Some requirements need to be installed before running the OMF installation script. For the Python libraries, make sure you choose the 32-bit version built for Python 2.7. Requirements:
+	* [git](https://www.git-scm.com/download/win)
+	* [Gridlab-D version 3.0](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/)
+	* [Visual C++ Redistributable packages](http://www.microsoft.com/en-us/download/details.aspx?id=30679#), specifically the **vcredist_x86.exe** version.
+	* [numpy](http://sourceforge.net/projects/numpy/files/NumPy/1.9.2/)
+	* [matplotlib](http://matplotlib.org/downloads.html)
+	* [pyodbc](https://code.google.com/p/pyodbc/downloads/list)
 
-    Since both of the packages need compiler in Windows, couples of problems will happen if using `pip` to install them. It is suggested to install [matplotlib](http://matplotlib.org/downloads.html) and [numpy](http://sourceforge.net/projects/numpy/files/) separately from Windows executable installation files. Pick the version compatible to your Python version, and install them as usual.
+2. Get the OMF source with git:
+	```
+	git clone https://github.com/dpinney/omf.git
+	```
 
-4. Install Gridlab-D and NREL SAM
+3. Run the installation script in the omf directory
 
-    Pick a suitable version of [Gridlab-D version 3.0](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/) and [NREL SAM](https://sam.nrel.gov/content/downloads). 
+	```
+	c:\Python27\python.exe setup.py develop
+	```
 
-5. Install Visual C++ Redistributable packages, 
-    The [Visual C++ Redistributable packages](http://www.microsoft.com/en-us/download/details.aspx?id=30679#) is for C++ based Gridlab-D and NREL SAM. If you are running a 32-bit Python and Gridlab-D, choose **vcredist_x86.exe** to install.
+	The "develop" option leaves the files where they are. If you prefer to have them moved to your python site packages directory, use "install".
 
-6. If you want a stable version of the code:
-    
-    Get the [omf-0.1.zip](https://github.com/dpinney/omf/raw/master/dist/omf-0.1.zip) file, unzip it, locate into omf-0.1 directory.
-    ```
-    C:\Users\CRN\Downloads\omf-0.1\omf-0.1>python setup.py develop
-    ...
-    Using c:\python27\lib\site-packages
-    Finished processing dependencies for omf==0.1
-    ```
-    It is required to install it in a **develop mode**.
-    Test of installation:
-    ```bash
-    C:\Users\CRN\Downloads>python
-    Python 2.7.6 (default, Nov 10 2013, 19:24:18) [MSC v.1500 32 bit (Intel)] on win
-    32
-    Type "help", "copyright", "credits" or "license" for more information.
-    >>> import omf
-    >>>
-    ```
+4. Test by starting the web server with ```c:\Python27\python.exe web.py``` in the omf/omf/directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
-7. If you want the latest development version of the code, git clone this repository.
+### Unix (apt-based) Installation Instructions
 
-8. Run OMF
-    ```bash
-    C:\Users\CRN\Downloads\omf-0.1\omf-0.1\omf>python web.py
-     * Running on http://127.0.0.1:5000/
-     * Restarting with reloader
-    ```
+Tested and confirmed to work on Ubuntu 14.04 on 6 May 2015.
 
-9. OK, congratulations, you have omf deployed in your machine. Goto a Chrome web browser enter the url: http://127.0.0.1:5000/, you will get the login page. Default admin user/pass is admin/admin.
+0. Make sure you have Python 2.7.1 or later.
 
-### Linux (64-bit only) Installation Instructions
+1. Install the pre-requisite packages:
+	```bash
+	sudo apt-get install python-pip git unixodbc-dev libfreetype6-dev pkg-config python-dev python-numpy alien
+	```
 
-1. Check the version of python
-    ```bash
-    crn@debian:~$ python 
-    Python 2.7.3 (default, Mar 13 2014, 11:03:55) 
-    [GCC 4.7.2] on linux2
-    Type "help", "copyright", "credits" or "license" for more information.
-    >>> import struct
-    >>> print struct.calcsize("P") * 8
-    64
-    ```
+	You'll also need to install [GridLAB-D](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/) from an RPM. On apt-based systems after downloading the 3.1 release:
+	
+	```bash
+	sudo alien gridlabd-3.1.0-1.x86_64.rpm
+	sudo dpkg -i gridlabd-3.1.0-1.x86_64.deb
+	sudo apt-get install -f
+	```
 
-2. Install pip
-    ```bash
-    crn@debian:~$ sudo python get-pip.py 
-    [sudo] password for crn: 
-    Downloading/unpacking pip
-      Downloading pip-1.5.6-py2.py3-none-any.whl (1.0MB): 1.0MB downloaded
-    Downloading/unpacking setuptools
-      Downloading setuptools-4.0.1-py2.py3-none-any.whl (549kB): 549kB downloaded
-    Installing collected packages: pip, setuptools
-    Successfully installed pip setuptools
-    Cleaning up...
-    ```
+2. Get the OMF source with git:
+	```
+	git clone https://github.com/dpinney/omf.git
+	```
 
-3. Download ZIP file and unzip it
-    ```bash
-    crn@debian:~$ wget https://github.com/dpinney/omf/raw/master/dist/omf-0.1.zip
-    crn@debian:~$ unzip omf-0.1.zip 
-    ```
+3. Run the installation script in the omf directory
 
-4. Install from `setup.py`. 
-    ```bash
-    crn@debian:~$ sudo python setup.py develop # suggested to install in develop mode
-    ...
-    Using /usr/lib/python2.7
-    Finished processing dependencies for omf==0.1
-    ```
-    If there is any errors, please refer to [FAQ](https://github.com/dpinney/omf/wiki/FAQ).
+	```
+	sudo python setup.py develop
+	```
 
-5. Test OMF.
-    ```bash
-    crn@debian:~/omf-0.1$ python
-    Python 2.7.3 (default, Mar 13 2014, 11:03:55) 
-    [GCC 4.7.2] on linux2
-    Type "help", "copyright", "credits" or "license" for more information.
-    >>> import omf
-    >>> from omf import models
-    ```
-    If there is no error, which means you have installed omf successfully, check for previous steps.
+	The "develop" option leaves the files where they are. If you prefer to have them moved to your python site packages directory, use "install".
 
-6. Install Gridlab-D.
-    Gridlabd-D now has a .rpm package for linux installation. For Debian/Ubuntu based system, you need to convert it into .deb package using `alien`
-    ```
-    $ sudo apt-get install alien
-    $ sudo alien gridlabd-3.0.0-1.x86_64.rpm
-    gridlabd_3.0.0-2_amd64.deb generated
-    ```
-    And then install the .deb package.
-    
-7. Run OMF.
-    ```bash
-    $ cd omg-0.1/omf
-    $ python web.py
-    ```
+4. Test by starting the web server with `python web.py` in the omf directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
-8. The login page is at http://127.0.0.1:5000/. Default admin user/pass is admin/admin.
+### Contributing Back
 
-### Linux Install Debugging Info
+To contribute your changes back to the OMF, follow the above steps on a forked copy of the repo and send us a pull request. Full details on the process are at https://help.github.com/articles/fork-a-repo/.
 
-NOTE: the following problems happened in a Debian Linux system. The commands may differ from different distribution os Linux systems.
+### Uninstall
+	
+Both Windows and Linux OMF can be uninstalled by running the following command in the OMF directory.
 
-1. **freetype** error when install matplotlib
-    ```bash
-    ============================================================================
-                            * The following required packages can not be built:
-                            * freetype
-    ```
-    It is a dependency of matplotlib, and pip won't install a system-level dependencies. You need to install:
-    ```bash
-    crn@debian:~/omf-0.1$ sudo apt-get install libfreetype6-dev 
-    ```
-
-2. GCC compile:
-    ```bash
-    gcc: error trying to exec 'cc1plus': execvp: No such file or directory
-    error: Setup script exited with error: command 'gcc' failed with exit status 1
-    Error in atexit._run_exitfuncs:
-    ```
-    It is because system using `gcc` to compile matplotlib, instead of using `g++`. To fix it:
-    ```bash
-    crn@debian:~/omf-0.1$ sudo apt-get install g++
-    ```
-
-
-3. **Python.h** missing:
-    ```bash
-    ./CXX/WrapPython.h:58:20: fatal error: Python.h: No such file or directory
-    compilation terminated.
-    error: Setup script exited with error: command 'gcc' failed with exit status 1
-    Error in atexit._run_exitfuncs:
-    ```
-    Python.h is nothing but a header file. It is used by gcc to build applications. You need to install a package called python-dev. This package includes header files, a static library and development tools for building Python modules, extending the Python interpreter or embedding Python in applications. To fix it:
-    ```bash
-    crn@debian:~/omf-0.1$ sudo apt-get install python-dev
-    ```
-
-4. Missing png libs:
-    ```bash
-    /usr/include/features.h:165:0: note: this is the location of the previous definition
-    src/_png.cpp:10:20: fatal error: png.h: No such file or directory
-    compilation terminated.
-    error: Setup script exited with error: command 'gcc' failed with exit status 1
-    Error in atexit._run_exitfuncs:
-    ```
-
-5. Nonetype error:
-    ```bash
-    File "/usr/lib/python2.7/distutils/command/config.py", line 248, in try_link
-        self._check_compiler()
-      File "/tmp/easy_install-w3AiAT/numpy-1.8.1/numpy/distutils/command/config.py", line 46, in _check_compiler
-      File "/usr/lib/python2.7/distutils/command/config.py", line 103, in _check_compiler
-        customize_compiler(self.compiler)
-      File "/tmp/easy_install-CbBzw1/matplotlib-1.3.1/setupext.py", line 194, in my_customize_compiler
-    TypeError: 'NoneType' object is not callable
-    Error in atexit._run_exitfuncs:
-    Traceback (most recent call last):
-      File "/usr/lib/python2.7/atexit.py", line 24, in _run_exitfuncs
-        func(*targs, **kargs)
-      File "/usr/lib/python2.7/multiprocessing/util.py", line 284, in _exit_function
-        info('process shutting down')
-    TypeError: 'NoneType' object is not callable
-    Error in sys.exitfunc:
-    ```
-    It is because the when checking the system error, you need to change system encoding from __ascii__ to __utf-8__. To fix it in python command:
-    ```bash
-    crn@debian:~/omf-0.1$ python 
-    Python 2.7.3 (default, Mar 13 2014, 11:03:55) 
-    [GCC 4.7.2] on linux2
-    Type "help", "copyright", "credits" or "license" for more information.
-    >>> import sys
-    >>> sys.getdefaultencoding()
-    'ascii'
-    >>> reload(sys)
-    <module 'sys' (built-in)>
-    >>> sys.setdefaultencoding("UTF-8")
-    >>> sys.getdefaultencoding()
-    'UTF-8'
-    ```
-
-6. `numpy` and `matplotlib` error:
-    ```bash
-    Cannot compile 'Python.h'. Perhaps you need to install python-dev|python-devel.
-    ```
-    It is highly recommended to install numpy and matplotlib separately. Since the compile processing in omf installation is a bit intricate. 
-    ```bash
-    $ sudo pip install numpy, matplotlib
-    ```         
-
-### Uninstall OMF
-    
-Both Windows and Linux OMF can be uninstalled by the following command.
-```bash
-$ python setup.py uninstall
 ```
-It will remove the link(since it installed in a develop mode) in the site-packages(Windows) or dist-packages(Linux) folder. However, you can still running OMF in the source folder by `python web.py`. The only difference is you cannot import omf in other python scripts.
+python setup.py uninstall
+```
+
+If you installed in develop mode, the link in the site-packages (Windows) or dist-packages (Linux) folder will be removed. The code will remain where you cloned it until you delete it.
