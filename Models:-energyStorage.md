@@ -1,6 +1,6 @@
 ### Introduction
 
-omf.energyStorage calculates the expected costs and benefits of energy storage applied to arbitrage by a distribution utility.
+omf.energyStorage calculates the maximum possible demand cost reductions achievable by a distribution utility deploying energy storage.
 
 ### Demand File CSV Format
 
