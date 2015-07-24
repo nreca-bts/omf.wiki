@@ -6,7 +6,7 @@ The solarSunda model allows you to run multiple instances of the SUNDA Solar Cos
 
 For instructions on how to use the model and an introduction to the concepts it uses, please see the [solarSunda walkthrough video](https://www.youtube.com/watch?v=aGwr7qyieZs&index=2&list=PLpJntTwNLWwqCAJnAsUl4_JNHqLFTh_GY).
 
-A longer walkthrough [video](https://www.youtube.com/watch?v=idhf-NytEVM&index=1&list=PLpJntTwNLWwqCAJnAsUl4_JNHqLFTh_GY) exists for the Excel model that allows editing more underlying assumptions.
+A longer walkthrough [video](https://www.youtube.com/watch?v=idhf-NytEVM&index=1&list=PLpJntTwNLWwqCAJnAsUl4_JNHqLFTh_GY) exists for the [Excel model](https://www.dropbox.com/s/piyh2qc806c7ab2/SUNDA%20Solar%20Costing%20%20Financing%20Screening%20Tool%20-%20released.xlsm?dl=1) that allows editing more underlying assumptions.
 
 ### Additional Resources
 
