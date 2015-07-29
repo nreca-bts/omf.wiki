@@ -4,7 +4,7 @@ The Open Modeling Framework (OMF) is a set of Python libraries for simulating po
 Included is a web interface. For NRECA members, access to a production system is available at https://www.omf.coop.
 
 ### Getting Started
-* [**Try out a guest run of the quickPvWatts model**](https://www.omf.coop/quickNew/pvWatts)
+* [**Try a Sample of the quickPvWatts Model**](https://www.omf.coop/quickNew/pvWatts)
 * [**Walkthrough of a Solar Analysis**](https://github.com/dpinney/omf/wiki/Walkthrough of a Solar Analysis)
 * [**Installing the Developer Version of the OMF**](https://github.com/dpinney/omf/wiki/Dev:-Installation-Instructions)
 * [**Other Resources**](https://github.com/dpinney/omf/wiki/Other-Resources)
