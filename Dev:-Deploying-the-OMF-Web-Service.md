@@ -3,7 +3,7 @@
 See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Developer-Installation-Instructions).
 
 ### Production Quick Update
-1. ssh watt to get to the machine.
+1. `ssh watt` to get to the machine.
 2. sudo su to become root.
 3. cd /omf/
 4. ./cloudDeploy.sh
