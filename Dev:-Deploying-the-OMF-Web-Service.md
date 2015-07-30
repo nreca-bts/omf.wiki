@@ -1,10 +1,10 @@
+Please note that these instructions in this document might refer to omf.coop-specific directories, hosts, etc.
+
 ### Dev Deployment 
 
 See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Developer-Installation-Instructions).
 
 ### Production Quick Update
-
-Please note that these instructions and those in all the sections might refer to omf.coop-specific directories, hosts, etc.
 
 1. `ssh watt` to get to the machine.
 2. sudo su to become root.
