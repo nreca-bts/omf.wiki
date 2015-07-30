@@ -76,3 +76,12 @@ Irradiance- Graph of incoming solar power (global horizontal) in terms of watts/
 Other Climate Variables- Graph of the rainfall, wind speed, temperature, and snow depth for every day of the simulation based on TMY2 data.
 
 Study Details- Map showing location of the model simulation and table of model data.
+
+### GridLAB-D Solar Object Conversion
+
+GridLAB-D requires efficiency and area (sqft) ratings for its solar panel objects. Solar spec sheets report kW. To map from kW to the solar object's preferred inputs:
+
+```
+efficiency = 0.155
+area = 75 ft^2/kW
+```
