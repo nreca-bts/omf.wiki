@@ -36,7 +36,8 @@ Tested and confirmed to work on Ubuntu 14.04 on 6 May 2015.
 1. Install the pre-requisite packages:
 	```bash
 	sudo apt-get install python-pip git unixodbc-dev libfreetype6-dev \
-	pkg-config python-dev python-numpy alien python-pygraphviz python-pydot
+	pkg-config python-dev python-numpy alien python-pygraphviz \
+	python-pydot
 	```
 
 	You'll also need to install [GridLAB-D](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/) from an RPM. On apt-based systems after downloading the 3.1 release:
