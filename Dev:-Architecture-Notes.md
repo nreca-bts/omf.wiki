@@ -3,6 +3,30 @@ Every .py file shall define a _tests() function. When that file is executed from
 
 To run all the tests in the project, ```python /omf/omf/runAllTests.py```
 
+#### Coding Style Guide
+
+1. Spaces or tabs? Tabs.
+2. Single quotes or double? Single.
+3. Module, function, class, etc. names? camelCase for all names. InitialCapsCase for class names.
+4. Zero trailing spaces.
+5. Every function, module and class needs a docstring inside triple quotes.
+6. Remove the #!/bin/python because nobody's running this stuff as shell scripts.
+7. Use unicode literals e.g. & # x2192; instead of →.
+8. Variable name lengths? Aim for shorter. Do not use uncommon abbreviations. This is tricky and a judgment call.
+Then document the conventions and clean up the code to match them.
+9. Indenting dictionaries or long lists? See longDict below.
+10. Nesting functions: try not to do it. This is tricky and a judgment call.
+
+```python
+longDict = {
+    'item':3,
+    'other': {
+        'x':3
+        'z':2 },
+    ...
+    'end':6 }
+```
+
 ## Library Overview
 
 **/omf/calibration/** - Code for calibrating load models on feeders to SCADA data.
