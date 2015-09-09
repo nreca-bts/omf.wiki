@@ -24,3 +24,22 @@ Every OMF model is described in a pair of files: a .py file that does the calcul
 	with open(pJoin(__metaModel__._myDir,"integerSum.html"),"r") as tempFile:
 	template = Template(tempFile.read())
 	```
+3. Open the template file integerSum.html, and change the title text on line 23 and modelType text on lines 30-31 to match the new model. 
+	```
+	<p id="titleText">A barebones skeleton of a new model</p>
+	```
+
+	Becomes:
+
+	```
+	<p id="titleText">New Integer Sum Model</p>
+	```
+
+	And
+
+	```
+	<div class="shortInput">
+	<label>Model Type <a href="https://github.com/dpinney/omf/wiki/Models:-modelSkeleton" target="blank">Help?</a></label>
+	<input type="text" id="modelType" name="modelType" value="modelSkeleton" readonly/>
+        </div>
+	```
