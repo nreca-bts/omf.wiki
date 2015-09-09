@@ -82,9 +82,36 @@ You may have noticed the output does not mathematically add the sum of the two i
 6. For function changes such as input name changes or additional inputs we'll have to add the inputs to the html template. For the integer model, we'll only have to modify the previous inputs input1 and input2 to integer 1 and integer 2 an (lines 55 and 59):
 
 	```
-	<label class="tooltip">Integer 1<span class="classic">Enter an input of any kind.</span
-</label>
+	<label class="tooltip">Integer 1<span class="classic">Enter an input of any kind.</span></label>
 <input type="text" id="integer1" name="integer1" required="required"/>
 <label class="tooltip">Integer 2<span class="classic">Enter an input of another kind.</span></label>
 <input type="text" id="integer2" name="integer2" required="required"/>
 	```
+
+	We'll also add input validation so that only integers can be submitted, via the pattern attribute:
+
+	```
+	# Model operations goes here.
+	<input type="text" id="integer1" name="integer1" pattern="^\d+\.?\d*$" required="required"/>
+<input type="text" id="integer2" name="integer2” pattern="^\d+\.?\d*$" required="required"/>
+	```
+
+7. Test the model functionality by re-running the integerSum model and confirming the results are now correct. We have now successfully created our first model to add up two numbers!
+
+### Adding a default test case:
+By default, the skeleton model includes a test case for the two inputs: input1 and input2 (at lines 75 and 76) but these input names are outdated for our new model. These must be modified to the work with the integerSum model by changing their names and default values. 
+
+8. Change the names input1 and input 2 to integer1 and integer2, updating their default values as well. 
+
+	```
+	inData = {"input1": "abc1 Easy as...",
+		"input2": "123 Or Simple as..."}
+	```
+
+	Becomes:
+
+	```
+	inData = {"integer1": "123",
+		"integer2": "456"}
+	```
+9. You can run the test by executing the models python file at commandline.  It should open two new browser tabs, one with a blank input-free template and one with the output as derived from the test inputs.
