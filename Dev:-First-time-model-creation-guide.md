@@ -24,6 +24,8 @@ Every OMF model is described in a pair of files: a .py file that does the calcul
 	with open(pJoin(__metaModel__._myDir,"integerSum.html"),"r") as tempFile:
 	template = Template(tempFile.read())
 	```
+This argument must be correct because it is passed to the renderTemplate function, which is responsible for loading all the inputs, outputs and other variables required by the user interface. The renderTemplate function is specifically used in the OMF for passing the input and output after the model successfully runs to the metaModel, the master controller of the OMF containing the functions common to all models which then loads the user interface on the web page.
+
 3. Open the template file integerSum.html, and change the title text on line 23 and modelType text on lines 30-31 to match the new model. 
 	```
 	<p id="titleText">A barebones skeleton of a new model</p>
@@ -57,9 +59,10 @@ Every OMF model is described in a pair of files: a .py file that does the calcul
 ![](https://drive.google.com/open?id=0B6UiTZFFYMf8ZlIxbmVnWmxUZDg)
 
 ### Adding and Modifying Model Inputs and Functionality
-You may have noticed the output does not mathematically add the sum of the two inputs as numbers. This is because the skeleton models logic only adds two inputs together as strings. We will have to modify the skeleton functionality to add add the inputs as integers. Mention run function.
+You may have noticed the output does not mathematically add the sum of the two inputs as numbers. This is because the skeleton models logic only adds two inputs together as strings. The model has a run function where the logic for such operations should reside. We will modify the section in skeleton run function after "Model operations goes here" to add the inputs as integers.
 
-5. An area for adding model functions and logic exists under the commented section labeled “Model operations goes here” at line 43. For the integer sum model, the prior code from the skeleton will only have to be slightly modified to achieve the functionality desired. We'll modify the lines after line 43 as follows:
+
+5. Go to the section “Model operations goes here” at line 43. Modify the lines after line 43. For the integer sum model, the prior code from the skeleton will only have to be slightly modified to achieve the functionality desired. 
 
 	```
 	# Model operations goes here.
@@ -100,7 +103,7 @@ You may have noticed the output does not mathematically add the sum of the two i
 7. Test the model functionality by re-running the integerSum model and confirming the results are now correct. We have now successfully created our first model to add up two numbers!
 
 ### Adding a default test case:
-By default, the skeleton model includes a test case for the two inputs: input1 and input2 (at lines 75 and 76) but these input names are outdated for our new model. These must be modified to the work with the integerSum model by changing their names and default values. 
+The test case runs the model from the command line with pre-set values, without needing to run the entire OMF web application and manually enter the inputs. By default, the skeleton model includes a test case for the two inputs: input1 and input2 (at lines 75 and 76) but these input names are outdated for our new model. These must be modified to the work with the integerSum model by changing their names and default values. 
 
 8. Change the names input1 and input 2 to integer1 and integer2, updating their default values as well. 
 
