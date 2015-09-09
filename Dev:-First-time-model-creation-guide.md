@@ -59,7 +59,7 @@ This argument must be correct because it is passed to the renderTemplate functio
 ![](https://drive.google.com/open?id=0B6UiTZFFYMf8ZlIxbmVnWmxUZDg)
 
 ### Adding and Modifying Model Inputs and Functionality
-You may have noticed the output does not mathematically add the sum of the two inputs as numbers. This is because the skeleton models logic only adds two inputs together as strings. The model has a run function where the logic for such operations should reside. We will modify the section in skeleton run function after "Model operations goes here" to add the inputs as integers.
+You may have noticed the output does not mathematically add the sum of the two inputs as numbers. This is because the skeleton models logic only adds two inputs together as strings. The model has a run function where the logic for such operations should reside. We will modify the section in skeleton run function after "Model operations goes here".
 
 
 5. Go to the section “Model operations goes here” at line 43. Modify the lines after line 43. For the integer sum model, the prior code from the skeleton will only have to be slightly modified to achieve the functionality desired. 
