@@ -38,8 +38,8 @@ Every OMF model is described in a pair of files: a .py file that does the calcul
 	And
 
 	```
-	<div class="shortInput">
+<div class="shortInput">
 	<label>Model Type <a href="https://github.com/dpinney/omf/wiki/Models:-modelSkeleton" target="blank">Help?</a></label>
 	<input type="text" id="modelType" name="modelType" value="modelSkeleton" readonly/>
-        </div>
+</div>
 	```
