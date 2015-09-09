@@ -51,3 +51,40 @@ Every OMF model is described in a pair of files: a .py file that does the calcul
 	<input type="text" id="modelType" name="modelType" value="integerSum" readonly/>
 </div>
 	```
+
+4. Now test the changes so far before proceeding. Create and run a new model in your web browser ensuring the parameters changed before are correct. For the Integer Sum Model we have been working with so far, the screen will look as follows:
+
+
+### Adding and Modifying Model Inputs and Functionality
+You may have noticed the output does not mathematically add the sum of the two inputs as numbers. This is because the skeleton models logic only adds two inputs together as strings. We will have to modify the skeleton functionality to add add the inputs as integers. Mention run function.
+
+5. An area for adding model functions and logic exists under the commented section labeled “Model operations goes here” at line 43. For the integer sum model, the prior code from the skeleton will only have to be slightly modified to achieve the functionality desired. We'll modify the lines after line 43 as follows:
+
+	```
+	# Model operations goes here.
+	inputOne = inputDict.get("input1", 123)
+	inputTwo = inputDict.get("input2", 867)
+	output = inputOne + inputTwo
+	outData["output"] = output
+	# Model operations typically ends here.
+	```
+
+	Becomes:
+
+	```
+	# Model operations goes here.
+	Num1 = inputDict.get("integer1", 123)
+	Num2 = inputDict.get("integer2", 867)
+	output = float(Num1) + float(Num2)
+	outData["output"] = output
+	# Model operations typically ends here.
+	```
+6. For function changes such as input name changes or additional inputs we'll have to add the inputs to the html template. For the integer model, we'll only have to modify the previous inputs input1 and input2 to integer 1 and integer 2 an (lines 55 and 59):
+
+	```
+	<label class="tooltip">Integer 1<span class="classic">Enter an input of any kind.</span
+</label>
+<input type="text" id="integer1" name="integer1" required="required"/>
+<label class="tooltip">Integer 2<span class="classic">Enter an input of another kind.</span></label>
+<input type="text" id="integer2" name="integer2" required="required"/>
+	```
