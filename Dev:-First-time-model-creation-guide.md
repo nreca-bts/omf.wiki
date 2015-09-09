@@ -18,7 +18,7 @@ Every OMF model is described in a pair of files: a .py file that does the calcul
 	template = Template(tempFile.read())
 	```
 
-        Becomes:
+	* Becomes:
 
 	```
 	with open(pJoin(__metaModel__._myDir,"integerSum.html"),"r") as tempFile:
