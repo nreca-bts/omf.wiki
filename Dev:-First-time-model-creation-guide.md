@@ -7,7 +7,7 @@ It assumes that the developer has successfully installed and setup the OMF per t
 ### Using the modelSkeleton: Rename files and fix the paths/modelType parameters
 Every OMF model is described in a pair of files: a .py file that does the calculation, and an .html file that defines the user interface.
 
-0. Make a copy of the model skeleton python and template files: modelSkeleton.py and modelSkeleton.html, renaming them to the name of your new model.
+0. Make a copy of the model skeleton python and template files: _modelSkeleton.py and _modelSkeleton.html, renaming them to the name of your new model without the underscore.
 
 1. The skeleton model has the minimum code required for a new OMF model. Don't delete any of it.
 	* For the purposes of this guide, we'll create a model named integerSum which leads the files to be renamed to integerSum.py and integerSum.html.
@@ -115,4 +115,4 @@ By default, the skeleton model includes a test case for the two inputs: input1 a
 	inData = {"integer1": "123",
 		"integer2": "456"}
 	```
-9. You can run the test by executing the models python file at commandline.  It should open two new browser tabs, one with a blank input-free template and one with the output as derived from the test inputs.
+9. You can run the test by executing the models python file at commandline.  It should display output similar to when running the model from the web interface by opening two new browser tabs, one with a blank input-free template and one with the output derived from the test inputs.
