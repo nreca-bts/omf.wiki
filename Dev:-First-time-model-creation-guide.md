@@ -54,6 +54,7 @@ Every OMF model is described in a pair of files: a .py file that does the calcul
 
 4. Now test the changes so far before proceeding. Create and run a new model in your web browser ensuring the parameters changed before are correct. For the Integer Sum Model we have been working with so far, the screen will look as follows:
 
+ 
 
 ### Adding and Modifying Model Inputs and Functionality
 You may have noticed the output does not mathematically add the sum of the two inputs as numbers. This is because the skeleton models logic only adds two inputs together as strings. We will have to modify the skeleton functionality to add add the inputs as integers. Mention run function.
