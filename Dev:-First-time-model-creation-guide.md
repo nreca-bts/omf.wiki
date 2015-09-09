@@ -43,3 +43,11 @@ Every OMF model is described in a pair of files: a .py file that does the calcul
 	<input type="text" id="modelType" name="modelType" value="modelSkeleton" readonly/>
 </div>
 	```
+	Becomes:
+
+	```
+<div class="shortInput">
+	<label>Model Type <a href="https://github.com/dpinney/omf/wiki/Models:-integerSum" target="blank">Help?</a></label>
+	<input type="text" id="modelType" name="modelType" value="integerSum" readonly/>
+</div>
+	```
