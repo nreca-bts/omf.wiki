@@ -56,7 +56,9 @@ This argument must be correct because it is passed to the renderTemplate functio
 
 4. Now test the changes so far before proceeding. Create and run a new model in your web browser ensuring the parameters changed before are correct. For the Integer Sum Model we have been working with so far, the screen will look as follows:
 
-![](https://drive.google.com/open?id=0B6UiTZFFYMf8ZlIxbmVnWmxUZDg)
+![1](http://s18.postimg.org/d194km3m1/image.png)
+![2](http://s18.postimg.org/f73ff472h/image.png)
+![3](http://s18.postimg.org/72vbadknd/image.png)
 
 ### Adding and Modifying Model Inputs and Functionality
 You may have noticed the output does not mathematically add the sum of the two inputs as numbers. This is because the skeleton models logic only adds two inputs together as strings. The model has a run function where the logic for such operations should reside. We will modify the section in skeleton run function after "Model operations goes here".
@@ -101,6 +103,8 @@ You may have noticed the output does not mathematically add the sum of the two i
 	```
 
 7. Test the model functionality by re-running the integerSum model and confirming the results are now correct. We have now successfully created our first model to add up two numbers!
+
+![4](http://s18.postimg.org/sqouykafd/image.png)
 
 ### Adding a default test case:
 The test case runs the model from the command line with pre-set values, without needing to run the entire OMF web application and manually enter the inputs. By default, the skeleton model includes a test case for the two inputs: input1 and input2 (at lines 75 and 76) but these input names are outdated for our new model. These must be modified to the work with the integerSum model by changing their names and default values. 
