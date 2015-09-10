@@ -1,6 +1,6 @@
 ### Developer's first-time model creation guide
 
-This document will serve as a guide for a first-time OMF developer creating a new functional model. It requests the developer to utilize the model skeleton files available by first renaming them and correcting the file paths and modelType parameters to the new model, adding the new desired inputs and model logic, and finally creating a default test case.
+This document tells first-time OMF developers how to create a new functional model. It requests the developer to use the model skeleton files available by first renaming them and correcting the file paths and modelType parameters to the new model, adding the new desired inputs and model logic, and finally creating a default test case.
 
 It assumes that the developer has successfully installed and setup the OMF per the wiki instructions [here](https://github.com/dpinney/omf/wiki/Dev:-Installation-Instructions). 
 
