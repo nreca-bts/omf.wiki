@@ -1,12 +1,14 @@
-This document explains how to create a new kind of model in the OMF. In this guide, we'll create a model named integerSum that adds two numbers and displays the result. Specifically, we will show how to take the model skeleton files, adjust the file paths and modelType parameters to the new model, add new inputs and model logic, and finally create a default test case.
+This document explains how to create a new kind of model in the OMF.
 
-It assumes that the developer has successfully installed and setup the OMF per the wiki instructions [here](https://github.com/dpinney/omf/wiki/Dev:-Installation-Instructions). 
+In this guide, we'll create a model named integerSum that adds two numbers and displays the result. Specifically, we will show how to start with the model skeleton files, adjust the file paths and modelType parameters, add new inputs and model logic, and finally create a default test case.
+
+It assumes that the developer has successfully installed and setup the OMF per the wiki instructions [here](https://github.com/dpinney/omf/wiki/Dev:-Installation-Instructions).
 
 ### Start With the modelSkeleton
 
 Every OMF model is described in a pair of files: a .py file that does the calculation, and an .html file that defines the user interface.
 
-0. Make a copy of the model skeleton python and template files: _modelSkeleton.py and _modelSkeleton.html, renaming them to "newModel.py" and "newModel.html".
+0. Make a copy of the model skeleton python and template files: _modelSkeleton.py and _modelSkeleton.html, renaming them to "newModel.py" and "newModel.html". These are available under /omf/omf/models/.
 
 1. (The skeleton model has the minimum code required for a new OMF model. Don't delete any of it.)
 
@@ -56,9 +58,9 @@ This argument must be correct because it is passed to the renderTemplate functio
 
 4. Now test the changes so far before proceeding. Create and run a new model in your web browser ensuring the parameters changed before are correct. For the Integer Sum Model we have been working with so far, the screen will look as follows:
 
-![1](http://s18.postimg.org/d194km3m1/image.png)
-![2](http://s18.postimg.org/f73ff472h/image.png)
-![3](http://s18.postimg.org/72vbadknd/image.png)
+![1](./images/newMod1.png)
+![2](./images/newMod2.png)
+![3](./images/newMod3.png)
 
 ### Add Inputs and Functionality
 
@@ -105,7 +107,7 @@ You may have noticed the output does not mathematically add the sum of the two i
 
 7. Test the model functionality by re-running the integerSum model and confirming the results are now correct. We have now successfully created our first model to add up two numbers!
 
-![4](http://s18.postimg.org/sqouykafd/image.png)
+![4](./images/newMod4.png)
 
 ### Add a Test Case
 
