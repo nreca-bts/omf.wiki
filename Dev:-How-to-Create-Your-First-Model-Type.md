@@ -1,10 +1,8 @@
-### Introduction
-
 This document explains how to create a new kind of model in the OMF. In this guide, we'll create a model named integerSum that adds two numbers and displays the result. Specifically, we will show how to take the model skeleton files, adjust the file paths and modelType parameters to the new model, add new inputs and model logic, and finally create a default test case.
 
 It assumes that the developer has successfully installed and setup the OMF per the wiki instructions [here](https://github.com/dpinney/omf/wiki/Dev:-Installation-Instructions). 
 
-### Using the modelSkeleton to Begin
+### Start With the modelSkeleton
 
 Every OMF model is described in a pair of files: a .py file that does the calculation, and an .html file that defines the user interface.
 
@@ -62,7 +60,7 @@ This argument must be correct because it is passed to the renderTemplate functio
 ![2](http://s18.postimg.org/f73ff472h/image.png)
 ![3](http://s18.postimg.org/72vbadknd/image.png)
 
-### Adding and Modifying Model Inputs and Functionality
+### Add Inputs and Functionality
 
 You may have noticed the output does not mathematically add the sum of the two inputs as numbers. This is because the skeleton models logic only adds two inputs together as strings. The model has a run function where the logic for such operations should reside. We will modify the section in skeleton run function after "Model operations goes here".
 
@@ -109,7 +107,7 @@ You may have noticed the output does not mathematically add the sum of the two i
 
 ![4](http://s18.postimg.org/sqouykafd/image.png)
 
-### Adding a default test case:
+### Add a Test Case
 
 The test case runs the model from the command line with pre-set values, without needing to run the entire OMF web application and manually enter the inputs. By default, the skeleton model includes a test case for the two inputs: input1 and input2 (at lines 75 and 76) but these input names are outdated for our new model. These must be modified to the work with the integerSum model by changing their names and default values. 
 
