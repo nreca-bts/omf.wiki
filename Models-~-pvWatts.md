@@ -18,7 +18,7 @@ The model will output the results directly below the model inputs. The graphs ca
 
 System Output: Graph showing the power produced by the system over the course of the simulation compared to the nameplate power rating.
 
-**Picture** 
+![pvWattsOutput](Solar_Model_Pictures/pvWatts_SystemOutput.png)
 
 Irradiance: Pulled from the TMY-2 data used to run the model, this graph displays 3 different irradiance measures (each in W/m^2) and how they vary over the course of the model.   Beam Normal Irradiance is the amount of solar radiation hitting a module directly from the sun.  Diffuse irradiance is solar radiation that hits a module after being reflected off another point.   Plane of Array Irradiance is a measure of the total amount of solar energy that is available to an array, based the location of the array and the direction of the modules, includes both diffuse and beam normal irradiance.
 
