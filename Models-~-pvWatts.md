@@ -6,7 +6,7 @@ The pvWatts model runs the NREL pvWatts tool for quick estimation of solar panel
 
 The pvWatts model runs the NREL pvWatts tool for quick estimation of solar panel output.  Using system specifications (and optional advanced specifications) from the user, this model calculates expected system output.  This model is often used by other models in the OMF to provide the solar output data, but can be used as a standalone model as well.
 
-![pvWattsInput](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/pvWatts
+![pvWattsInput]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/pvWatts
 SystemInputs.png)
 
 ### Walkthrough
