@@ -16,3 +16,5 @@ timestamp,power
 12/31/2013 22:00:00,2436
 12/31/2013 23:00:00,2280
 ```
+
+If you would like to just try out the model, [an example demand file is available here](./images/demandExampleWinterPeak.csv).
