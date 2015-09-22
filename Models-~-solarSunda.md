@@ -19,11 +19,11 @@ The solarSUNDA model has many inputs, it takes in the PV system specs, relevant 
 ####Model Results
 The primary output of solarSUNDA is the **Levelized Cost Comparison** that shows the cost per MWh for energy from the PV system over its lifetime under each of the different financing options.  The chart on the right includes a community solar analysis as well for what price members would need to pay to cover the system’s cost.
 
-![solarSUNDAInput](https://raw.githubusercontent.com/wiki/dpinney/omf.wiki/images/solarSUNDA_LevelizedCost.jpg)
+![solarSUNDAInput](Solar_Model_Pictures/solarSUNDA_LevelizedCost.jpg)
 
 The **Cost Breakdown** shows the cost and percentage different system components make of the toal project cost.
 
-![solarSUNDAInput](https://raw.githubusercontent.com/wiki/dpinney/omf.wiki/images/solarSUNDA_CostBreakdown.jpg)
+![solarSUNDAInput](Solar_Model_Pictures/solarSUNDA_CostBreakdown.jpg)
 
 
 We encourage you to modify the model to suit your own needs. Please let us know of any refinements or corrections you make, so we may share these with the broader co-op community.
