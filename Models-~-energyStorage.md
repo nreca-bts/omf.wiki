@@ -5,7 +5,7 @@ The energyStorage model calculates the value of a distribution utility deploying
 ###Walkthrough
 The model requires the energy storage system’s technical specifications and cost, market characteristics (Demand Charge and Electricity Cost), and a Demand data for one year in a .csv file.  The default energy storage specifications are based on the Tesla Powerwall 7kWH unit.  Cell quantity refers to the number of units in the system at the rated unit capacity.  
 
-![solarSUNDAInput](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_inputs.jpg)
+![solarSUNDAInput](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_Inputs.jpg)
 
 ##### Demand File CSV Format
 The demand file must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have 2 columns named "timestamp" and "power". The timestamp values must be ISO-8601 formatted values. The power values must be integer substation demand measurements in kW. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
