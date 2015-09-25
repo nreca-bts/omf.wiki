@@ -5,7 +5,7 @@ The energyStorage model calculates the value of a distribution utility deploying
 ###Walkthrough
 The model requires the energy storage system’s technical specifications and cost, market characteristics (Demand Charge and Electricity Cost), and a Demand data for one year in a .csv file.  The default energy storage specifications are based on the Tesla Powerwall 7kWH unit.  Cell quantity refers to the number of units in the system at the rated unit capacity.  
 
-![solarSUNDAInput](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_Inputs.jpg)
+![energyStorageInput](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_Inputs.jpg)
 
 ##### Demand File CSV Format
 The demand file must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have 2 columns named "timestamp" and "power". The timestamp values must be ISO-8601 formatted values. The power values must be integer substation demand measurements in kW. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
@@ -28,14 +28,14 @@ If you would like to just try out the model, [an example demand file is availabl
 
 **Monthly Cost Comparison**- Shows for each month how much demand is reduced by using the battery and the total savings from this reduction.  Uses this information to calculate Net Present Value (NPV) and Simple Payback Period (SPP) for the length for the total length of the project.
 
-![solarSUNDAInput](https://raw.githubusercontent.com/wiki/dpinney/omf.wiki/Solar_Model_Pictures/energyStorage_MonthlyCost.jpg)
+![energyStorageMonth](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_MonthlyCost.jpg)
 
 
 **Demand Before and After Storage** is a graph showing the system’s demand with and without the energy storage system operating.
 
-![solarSUNDAInput](https://raw.githubusercontent.com/wiki/dpinney/omf.wiki/Solar_Model_Pictures/energyStorage_DemandGraph.jpg)
+![energyStorageDemand](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_DemandGraph.jpg)
 
 
 **Cash Flow** is a visual reference for the value of the ESS.   The net benefits are calculated on an annual basis while the cumulative return takes into account the entire lifetime of the system.
 
-![solarSUNDAInput](https://raw.githubusercontent.com/wiki/dpinney/omf.wiki/Solar_Model_Pictures/energyStorage_CashFlow.jpg)
+![energyStorageCash](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_CashFlow.jpg)
