@@ -2,7 +2,7 @@ This document explains how to create a new kind of model in the OMF.
 
 In this guide, we'll create a model named integerSum that adds two numbers and displays the result. Specifically, we will show how to start with the model skeleton files, adjust the file paths and modelType parameters, add new inputs and model logic, and finally create a default test case.
 
-It assumes that the developer has successfully installed and setup the OMF per the wiki instructions [here](https://github.com/dpinney/omf/wiki/Dev:-Installation-Instructions).
+It assumes that the developer has successfully installed and setup the OMF per the wiki instructions [here](https://github.com/dpinney/omf/wiki/Dev:-Installation-Instructions). Also please read the OMF [code style guide here](https://github.com/dpinney/omf/wiki/Dev-~-Architecture-Notes).
 
 ### Start With the modelSkeleton
 
