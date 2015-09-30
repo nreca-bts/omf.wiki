@@ -3,4 +3,4 @@ The cvrStatic model calculates the expected costs and benefits for implementing 
 
 ## Load Modeling
 
-[Load profile effects on CVR.](https://github.com/dpinney/omf/wiki/Other:-Load-Profile-effect-on-CVR)
+[Load profile effects on CVR.](https://github.com/dpinney/omf/wiki/Other-~-Load-Profile-effect-on-CVR)
