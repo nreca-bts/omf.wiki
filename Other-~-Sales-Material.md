@@ -1,4 +1,4 @@
-* [**Slide Demo of the Project**](https://github.com/dpinney/omf/wiki/Other: Slide Demo of Key Features)
+* [**Slide Demo of the Project**](https://github.com/dpinney/omf/wiki/Other-~-Slide-Demo-of-Key-Features)
 * [**Poster Session Poster**](https://raw.github.com/wiki/dpinney/omf/images/OMF (DOE) Poster.pdf)
 * [**PNNL Brochure on the OMF-GridLAB-D Nexus**](https://raw.github.com/wiki/dpinney/omf/images/PNNL Brochure on GridLAB-D and OMF.pdf)
 * [**Strategy Paper on the OMF**](https://raw.github.com/wiki/dpinney/omf/images/Open Modeling Framework Overview.docx)
