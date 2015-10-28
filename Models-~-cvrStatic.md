@@ -5,7 +5,7 @@ For a longer discussion on load profile effects of CVR, [click here]( https://gi
 ###Walkthrough
 This model requires inputs for the costs for implementing a CVR program, the utility’s energy costs and demand charges (by season), characteristics about the loads found feeder, and average load and peak for each month (in watts).  BaselineTap refers to the baseline positon of the tap on the tap changer.  Loads in this model are characterized by the ZIP model, or the percentage of loads that are constant resistance, constant load, or constant power.  Unless you have a clear understanding of the loads on your system, the default values can be used.  When estimating power factor note that there is a linear increase in savings when power factor is increased because there is a higher decrease in peak demand at higher power factors (more details on this here: Load Profile).
 
-![cvrStatic_Inputs][https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/cvrStatic_Inputs.jpg]
+![cvrStatic_Inputs](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/cvrStatic_Inputs.jpg)
 
 ##Model Results
 
@@ -15,10 +15,10 @@ This model requires inputs for the costs for implementing a CVR program, the uti
 
 **Projected Savings by Month**- Shows how much the utility will gain save or lose from peak, energy, and loss reduction.  Typically, not all three categories will be visible at the same time because their relative impact on utility savings varies by so much.
 
-![cvrStatic_Savings][https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/cvrStatic_ProjectedSavings.jpg]
+![cvrStatic_Savings](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/cvrStatic_ProjectedSavings.jpg)
 
 **Projected Avoided Cost**- This graph shows avoided cost over time from implementing a CVR program with an estimated 30 year life.  A simple payback line is also included.
 
-![cvrStatic_AvoidedCost][https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/cvrStatic_ProjectedAvoidedCost.jpg]
+![cvrStatic_AvoidedCost](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/cvrStatic_ProjectedAvoidedCost.jpg)
 
 **Power Flows at Various Loads**- Chart of monetary and system impact from energy, peak, and loss reduction for each month of the year.
