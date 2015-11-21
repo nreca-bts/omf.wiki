@@ -1,13 +1,16 @@
 ### Introduction
 
-The energyStorage model calculates the value of a distribution utility deploying energy storage based on the maximum possible demand cost reduction.  While energy storage systems may have multiple streams of value, this model only calculates direct savings from demand charges.  This model assumes that the user has perfect knowledge of each month’s peaks.
+The energyStorage model calculates the value of a distribution utility deploying energy storage based on the maximum possible demand cost reduction.  While energy storage systems may have multiple streams of value, this model only calculates direct savings from demand charges. This model uses a perfect dispatch scheme, hence calculating the maximum possible peak reduction.
 
 ###Walkthrough
-The model requires the energy storage system’s technical specifications and cost, market characteristics (Demand Charge and Electricity Cost), and a Demand data for one year in a .csv file.  The default energy storage specifications are based on the Tesla Powerwall 7kWH unit.  Cell quantity refers to the number of units in the system at the rated unit capacity.  
+The model requires the energy storage system’s technical specifications and cost, market characteristics (Demand Charge and Electricity Cost), and a Demand data for one year in a .csv file.
+
+The default energy storage specifications are based on the Tesla Powerwall 7kWH, daily cycling unit, and a SolarEdge StorEdge inverter. Unit quantity refers to the number of units in the system at the rated unit capacity.  
 
 ![energyStorageInput](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_Inputs.jpg)
 
 ##### Demand File CSV Format
+
 The demand file must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have 2 columns named "timestamp" and "power". The timestamp values must be ISO-8601 formatted values. The power values must be integer substation demand measurements in kW. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
 
 An example of a valid .csv:
