@@ -1,6 +1,6 @@
 ### Introduction
 
-The solarRates model allows a utility to calculate what impact member owned solar systems will have on their rates.  The model takes financial data from the utility as well as information about their members’ typical solar system to determine the average monthly bill for solar and non-solar customers as well as an “ideal” rate that balances all of the co-op’s costs and revenues.  The model uses pvWatts, an NREL model, to calculate how much energy the solar system will produce and Form 7 data to make the economic calculations.
+The solarRates model allows a utility to calculate what impact member owned solar systems will have on their costs.  The model takes financial data from the utility as well as information about their members’ typical solar system to determine the average monthly bill for solar and non-solar customers as well as the total cost of power for all consumers. The model uses pvWatts, an NREL model, to calculate how much energy the solar system will produce and Form 7 data to make the economic calculations.
 
 ![solarRates]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates2.png)
 
@@ -20,7 +20,7 @@ Monthly System Performance- Graph showing how much energy was produced each mont
 
 ![solarRates_MonthlysystemPerformance]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates_MonthlySystemPerformance2.png)
 
-Annual Cash and Power Flow Model- Diagram showing where money and energy go in relation to the distribution utility.  Green lines represent money and orange lines represent energy.  The Consumer boxes show the average bill that each class of consumer pays monthly.  The center box shows how the utility rate changes with the addition of solar customers (BAU- Business as Usual).
+Annual Cash and Power Flow Model- Diagram showing where money and energy go in relation to the distribution utility.  Green lines represent money and orange lines represent energy.  The Consumer boxes show the average bill that each class of consumer pays monthly.  The center box shows how the utility cost of providing service changes with the addition of solar customers compared to the Business as Usual (BAU) case.
 
 ![solarRates_FlowModel]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarRates_FlowModel2.png)
 
