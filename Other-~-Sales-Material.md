@@ -1,6 +1,10 @@
+### Marketing Material
 * [**Slide Demo of the Project**](https://github.com/dpinney/omf/wiki/Other-~-Slide-Demo-of-Key-Features)
 * [**Poster Session Poster**](https://raw.github.com/wiki/dpinney/omf/images/OMF (DOE) Poster.pdf)
-* [**PNNL Brochure on the OMF-GridLAB-D Nexus**](https://raw.github.com/wiki/dpinney/omf/images/PNNL Brochure on GridLAB-D and OMF.pdf)
 * [**Strategy Paper on the OMF**](https://raw.github.com/wiki/dpinney/omf/images/Open Modeling Framework Overview.docx)
-* **Feeder Objects** - the [GridLabD powerflow documentation guide](http://sourceforge.net/apps/mediawiki/gridlab-d/index.php?title=Power_Flow_User_Guide) for feeder objects mentioned in the walkthrough.
 * **CVR Example Video** - a [video example](https://raw.github.com/wiki/dpinney/omf/images/OMF_Preview.mp4) of a CVR analysis.
+
+### Press Mentions
+* [**PNNL Brochure on the OMF and GridLAB-D**](https://raw.github.com/wiki/dpinney/omf/images/PNNL Brochure on GridLAB-D and OMF.pdf)
+* ["CRN to Unveil Grid Modeling Tool"](http://www.ect.coop/emerging-technologies/r-d/techadvantage-to-unveil-grid-modeling-tool/52615) - ECT.coop - Derrill Holly - 18 February 2013
+* ["Open Modeling Framework for modeling the smartgrid including cost/benefit analysis"] - Between the Poles Blog - Geoff Zeiss - 25 February 2013
