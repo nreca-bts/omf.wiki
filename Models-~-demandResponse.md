@@ -24,3 +24,65 @@ If you would like to just try out the model, [an example demand file is availabl
 * What are good values for the price elasticities? Many studies have been done that estimate elasticities for given circuits/climates/locations. We have collected [some example elasticities here](./images/DR Elasticity Estimates.xlsx).
 
 * What are the details behind this implementation of PRISM? PNNL contributed an Excel implementation and ported that to Python in support of this effort. The [source spreadsheet](./images/PRISM Model Implementation by PNNL - Basis for prismDR.xls) is available at that link.
+
+### Example Demand Response Program Parameters
+
+CPP days:
+- 18 days (https://www.sdge.com/sites/default/files/documents/cpp_factsheet.pdf)
+- 12 days (https://www.sce.com/NR/rdonlyres/B73F4175-162B-4C4F-B953-4E0A94863390/0/CPPFactSheet0407.pdf)
+- 15 days (http://www.pge.com/en/mybusiness/rates/tvp/peakdaypricing.page?)
+- CPP tariff overview for CA (http://www.ecova.com/media/746011/ecova-cpp-8-27.pdf)
+- 120 hours per season (http://www.alabamapower.com/residential/pricing-rates/pdf/cpp.pdf)
+
+Start time:
+- 11am (https://www.sdge.com/sites/default/files/documents/cpp_factsheet.pdf)
+- 12pm (https://www.sce.com/NR/rdonlyres/B73F4175-162B-4C4F-B953-4E0A94863390/0/CPPFactSheet0407.pdf)
+- 2pm (http://www.pge.com/en/mybusiness/rates/tvp/peakdaypricing.page?)
+- 12pm (http://www.alabamapower.com/residential/pricing-rates/pdf/cpp.pdf)
+
+Stop time:
+- 6pm (https://www.sdge.com/sites/default/files/documents/cpp_factsheet.pdf)
+- 6pm (https://www.sce.com/NR/rdonlyres/B73F4175-162B-4C4F-B953-4E0A94863390/0/CPPFactSheet0407.pdf)
+- 6pm (http://www.pge.com/en/mybusiness/rates/tvp/peakdaypricing.page?)
+- 7pm (http://www.alabamapower.com/residential/pricing-rates/pdf/cpp.pdf)
+
+Start month:
+- June 1 (https://www.sce.com/NR/rdonlyres/B73F4175-162B-4C4F-B953-4E0A94863390/0/CPP
+FactSheet0407.pdf)
+- May 1 (http://www.pge.com/en/mybusiness/rates/tvp/peakdaypricing.page?)
+- June1 (http://www.alabamapower.com/residential/pricing-rates/pdf/cpp.pdf)
+
+Stop month:
+- Oct 1 (https://www.sce.com/NR/rdonlyres/B73F4175-162B-4C4F-B953-4E0A94863390/0/CPPFactSheet0407.pdf)
+- Oct 31 (http://www.pge.com/en/mybusiness/rates/tvp/peakdaypricing.page?)
+- Sept 30 (http://www.alabamapower.com/residential/pricing-rates/pdf/cpp.pdf)
+
+TOU Rates:
+PG&E http://www.pge.com/en/mybusiness/rates/tvp/toupricing.page
+(interesting source, eh)
+Off-peak: $0.223/kWh
+On-peak: $0.260/kWh
+Flat rate: $0.240/kWh
+
+SDG&E http://my.teslamotors.com/forum/forums/tou-electricity-rates
+Off-peak: $0.16/kWh
+On-peak: $0.44/kWh
+
+NYConEd http://my.teslamotors.com/forum/forums/tou-electricity-rates
+Off-peak: $0.03/kWh
+On-peak: $0.33/kWh
+
+NV Energy (N. Nevada)
+https://www.nvenergy.com/home/paymentbilling/timeofuse.cfm
+Plan A
+Off-peak: $0.0616/kWh
+On-peak: $0.365/kWh
+Flat rate: $0.04225
+Plan B
+Off-peak: $0.0628/kWh
+On-peak: $0.505/kWh
+Flat rate: $0.0505
+
+http://www.alabamapower.com/residential/pricing-rates/pdf/cpp.pdf
+CPP: $0.3167/kWh
+On-peak: $0.1417/kWh
