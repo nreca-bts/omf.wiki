@@ -5,8 +5,15 @@ In 2014, the OMF development team was faced with [a feeder where loadflow could 
 #### Step 1: fault_check
 Include a fault_check object in the .glm and run to see if there are any islanding issues.
 
+```
+object fault_check {
+    check_mode ONCHANGE;
+    output_filename youroutput.txt;
+}
+```
+
 #### Step 2: --verbose flag
-Run the glm with verbose: "gridland main.glm --verbose". This give information about blown fuses etc.
+Run the glm with verbose: "gridlabd main.glm --verbose". This give information about blown fuses etc.
 
 Using both the above steps, see for any odd/suspicious messages. If nothing suspicious found:
 
