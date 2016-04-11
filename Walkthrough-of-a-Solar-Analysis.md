@@ -145,6 +145,6 @@ At this point, the analysis has run, the reports may be viewed at any time, and 
 
 ## 4.  Conclusion and Additional Resources
 
-A [video example](https://raw.githubusercontent.com/wiki/dpinney/omf/Videos/OMF%20Tech%20Preview%202.mp4) of a CVR analysis in the OMF is available.
+A [video example](https://raw.github.com/wiki/dpinney/omf/images/OMF_Preview.mp4) of a CVR analysis in the OMF is available.
 
 If you have any further questions or comments please post them to the [OMF forum](https://groups.google.com/forum/?fromgroups#!forum/open-modeling-framework).
