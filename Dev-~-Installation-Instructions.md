@@ -63,6 +63,30 @@ Tested and confirmed to work on Ubuntu 14.04 on 6 May 2015.
 
 4. Test by starting the web server with `python web.py` in the omf directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
+### Mac OS X Installation Instructions
+
+Tested and confirmed on 13 April 2016.
+
+Download and install the [brew package manager](http://brew.sh) and then in Terminal.app execute the following commands:
+
+```
+$ brew install python
+
+$ brew install unixodbc
+
+$ brew link --overwrite python
+
+$ git clone https://github.com/dpinney/omf.git
+
+$ cd omf
+
+$ pip install -r requirements.txt
+
+$ python setup.py develop
+
+$ python web.py
+```
+
 ### Contributing Back
 
 To contribute your changes back to the OMF, follow the above steps on a forked copy of the repo and send us a pull request. Full details on the process are at https://help.github.com/articles/fork-a-repo/.
