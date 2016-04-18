@@ -18,9 +18,7 @@ Run the glm with verbose: "gridlabd main.glm --verbose". This give information a
 Using both the above steps, see for any odd/suspicious messages. If nothing suspicious found:
 
 #### Step 3: volt_dump
-Add volt_dump object that generates a .csv file. Look at nominal voltages and see if those are expected values.
-
-Still found nothing weird:
+Add volt_dump object to the .glm. It will generate a .csv file. Look at the nominal voltages in the output file to see if those are the expected values. Please note that if the model doesn't run (creates errors) then this file will not be created.
 
 #### Step 4: gdb (for advanced users only)
 Run the .glm with a debugger (Example: gdb)
