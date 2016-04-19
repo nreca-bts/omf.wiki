@@ -11,7 +11,7 @@ The default energy storage specifications are based on the Tesla Powerwall 7kWH,
 
 ##### Demand File CSV Format
 
-The demand file must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have 2 columns named "timestamp" and "power". The timestamp values must be ISO-8601 formatted values. The power values must be integer substation demand measurements in **kW**. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
+The demand file must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have 2 columns named "timestamp" and "power". The timestamp values must be **ISO-8601** formatted values. The power values must be integer substation demand measurements in **kW**. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
 
 An example of a valid .csv:
 ```csv
