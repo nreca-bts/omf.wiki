@@ -11,7 +11,7 @@ This model takes in historical demand data (hourly for a year) and calculates wh
 timestamp,power
 01/01/2013 00:00:00,1981
 01/01/2013 01:00:00,1903
-... [8760 rows total] ...
+... [8761 rows total] ...
 12/31/2013 23:00:00,1921
 ```
 
