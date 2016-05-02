@@ -1,6 +1,6 @@
 ### Introduction
 
-The energyStorage model calculates the value of a distribution utility deploying energy storage based on the maximum possible demand cost reduction.  While energy storage systems may have multiple streams of value, this model only calculates direct savings from demand charges. This model uses a perfect dispatch scheme, hence calculating the maximum possible peak reduction.
+The energyStorage model calculates the value of a distribution utility deploying energy storage based on three  possible battery dispatch strategies.  While energy storage systems may have multiple streams of value, this model only calculates direct savings from demand charges. This model uses a perfect dispatch scheme, a daily dispatch scheme, and a custom dispatch scheme. The optimal dispatch scheme calculates the maximum possible peak reduction. The daily dispatch scheme simulates daily dispatch between user selected peak hours. The custom dispatch scheme allows the user to select precisely when they would like the batteries to dispatch. 
 
 ###Walkthrough
 The model requires the energy storage system’s technical specifications and cost, market characteristics (Demand Charge and Electricity Cost), and a Demand data for one year in a .csv file.
@@ -22,6 +22,25 @@ timestamp,power
 ...
 12/31/2013 22:00:00,2436
 12/31/2013 23:00:00,2280
+```
+
+##### Custom Dispatch Strategy File CSV Format
+
+The custom dispatch strategy must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have two columns named "timestamp" and "dispatch". The dispatch column must be either a 1 or 0, 1 when the battery should dispatch and 0 when the battery should not dispatch. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
+
+An example of a valid .csv:
+```csv
+timestamp,dispatch
+01/01/2011 00:00:00,0
+01/01/2011 01:00:00,0
+01/01/2011 02:00:00,0
+...
+02/10/2011 07:00:00,1
+02/10/2011 08:00:00,1
+02/10/2011 09:00:00,1
+02/10/2011 10:00:00,1
+02/10/2011 11:00:00,0
+...
 ```
 
 If you would like to just try out the model, [an example demand file is available here](./images/demandExampleWinterPeak.csv).
