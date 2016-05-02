@@ -45,7 +45,7 @@ timestamp,dispatch
 02/10/2011 11:00:00,0
 ...
 ```
-This file shows multiple hours of dispatch to ensure charging the battery during peak hours is avoided.
+If it is assumed that 2/10/2011 between 7am and 10am will be peak hours the user should put 1's during those hours. This file shows multiple hours of dispatch to ensure charging the batteries during peak hours is avoided.
 
 ##Model Results
 
