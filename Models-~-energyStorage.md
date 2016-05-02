@@ -24,6 +24,7 @@ timestamp,power
 12/31/2013 23:00:00,2280
 ```
 
+If you would like to just try out the model, [an example demand file is available here](./images/demandExampleWinterPeak.csv).
 ##### Custom Dispatch Strategy File CSV Format
 
 The custom dispatch strategy must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have two columns named "timestamp" and "dispatch". The dispatch column must be either a 1 or 0, 1 when the battery should dispatch and 0 when the battery should not dispatch. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
@@ -42,8 +43,6 @@ timestamp,dispatch
 02/10/2011 11:00:00,0
 ...
 ```
-
-If you would like to just try out the model, [an example demand file is available here](./images/demandExampleWinterPeak.csv).
 
 
 ##Model Results
