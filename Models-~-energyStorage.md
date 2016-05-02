@@ -7,6 +7,8 @@ The model requires the energy storage system’s technical specifications and co
 
 The default energy storage specifications are based on the Tesla Powerwall 7kWH, daily cycling unit, and a SolarEdge StorEdge inverter. Unit quantity refers to the number of units in the system at the rated unit capacity.  
 
+The user can select using the Dispatch Strategy dropdown menu to select which dispatch scheme they would like to simulate. The daily dispatch strategy requires the user to input the peak hours that the battery would dispatch. The custom dispatch strategy requires a dispatch strategy csv file. 
+
 ![energyStorageInput](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_Inputs.jpg)
 
 ##### Demand File CSV Format
@@ -43,7 +45,7 @@ timestamp,dispatch
 02/10/2011 11:00:00,0
 ...
 ```
-
+This file shows multiple hours of dispatch to ensure charging the battery during peak hours is avoided.
 
 ##Model Results
 
