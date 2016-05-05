@@ -84,7 +84,9 @@ $ pip install -r requirements.txt
 
 $ python setup.py develop
 
-$ python omf/web.py
+$ cd omf
+
+$ python web.py
 ```
 
 ### Contributing Back
