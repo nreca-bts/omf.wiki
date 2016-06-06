@@ -63,6 +63,8 @@ When a cert expires, it needs to be "regenerated" according to Gandi's terminolo
 4. Translate cert to pem format: `openssl x509 -in sslCert_CERT.crt -out sslCert_CERT.der -outform DER; openssl x509 -in sslCert_CERT.der -inform DER -out sslCert_CERT.pem -outform PEM`.
 5. Put on AWS [via their web interface](http://docs.aws.amazon.com/ElasticLoadBalancing/latest/DeveloperGuide/elb-update-ssl-cert.html). By the way, you can also use their awscli tool to do CRUD tasks to the certs. There's no web interface for those.
 
+Note that updates can now (as of June 2016) be done without regeneration. Just upload a new cert .pem (downloadable from GANDI) and include the private key .pem (David has it) to AWS EC2 Elastic Load Balancer and you're done.
+
 ### Portable Download Version
 
 Manual build process for a version of the OMF that runs off a thumb drive:
