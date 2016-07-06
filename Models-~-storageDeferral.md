@@ -1,0 +1,1 @@
+Documentation will be created shortly. Please see https://github.com/dpinney/omf/wiki/Models-~-energyStorage in the meantime.
