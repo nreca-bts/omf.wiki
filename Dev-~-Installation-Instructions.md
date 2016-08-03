@@ -89,6 +89,8 @@ $ cd omf
 $ python web.py
 ```
 
+You'll also need to install [GridLAB-D](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/).
+
 ### Contributing Back
 
 To contribute your changes back to the OMF, follow the above steps on a forked copy of the repo and send us a pull request. Full details on the process are at https://help.github.com/articles/fork-a-repo/.
