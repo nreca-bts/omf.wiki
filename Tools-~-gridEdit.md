@@ -22,3 +22,6 @@ The edit feature allows the user to edit the specifics of each piece of the impo
 
 <Image of object box and edit button>
 
+After the feeder has been created or imported, and edited to the users satisfaction, they should save the feeder using the "Save" option under the File dropdown.
+
+To exit from the grid edit tool simply close the window.
