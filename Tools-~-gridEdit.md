@@ -1,7 +1,9 @@
+# Overview
+
+The grid editing tool is used to import, edit, and create new feeders for use in the many different simulations on the OMF.
+
 ## Walkthrough
-
-The grid editing tool is used to import, edit, and create new feeders for use in the many different simulations on the OMF. 
-
+ 
 <Image of grid edit page>
 
 The grid edit tool has the capability to import feeders from Milsoft, Gridlab-D, and Cyme. Feeders can be imported under the "File" dropdown menu. These imported feeders are converted to a useable format on the OMF. 
