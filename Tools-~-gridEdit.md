@@ -14,7 +14,7 @@ Users can also create a new blank feeder from scratch using the Blank Feeder opt
 
 <Image of File dropdown menu, with Blank feeder section opened>
 
-Once a feeder is imported or created, the user can edit their feeders using the "Add" buttons. Users can add many different things from new loads and distributed generation, to batteries and electric vehicles.
+Once a feeder is imported or created, the user can edit their feeders using the "Add" button. Users can add many different things from new loads and distributed generation, to batteries and electric vehicles.
 
 <Image of Add dropdown menu>
 
