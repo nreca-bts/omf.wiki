@@ -18,7 +18,7 @@ Once a feeder is imported or created, the user can edit their feeders using the 
 
 <Image of Add dropdown menu>
 
-The edit feature allows the user to edit the specifics of each piece of the imported or created feeder. The edit feature can be found by clicking on the piece of the feeder the user wants to edit and selecting the "Edit" button on the object box that appears.
+The edit feature allows the user to edit the specifics of each piece of the imported or created feeder. The edit feature can be found by clicking on the piece of the feeder the user wants to edit and selecting the "Edit" button on the object box that appears. After editing, click the "Save" button to save your changes. 
 
 <Image of object box and edit button>
 
