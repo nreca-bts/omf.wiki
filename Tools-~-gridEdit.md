@@ -1,3 +1,5 @@
+## Walkthrough
+
 The grid editing tool is used to import, edit, and create new feeders for use in the many different simulations on the OMF. 
 
 <Image of grid edit page>
