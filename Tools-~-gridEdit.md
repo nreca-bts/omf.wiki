@@ -1,6 +1,6 @@
 # Overview
 
-The grid editing tool is used to import, edit, and create new feeders for use in the many different simulations on the OMF.
+The Grid Editor workspace is mainly a white space designing the feeder layout and all of the different objects that comprise it. To navigate the workspace you can you your mouse scroll-wheel to zoom in and out, or double-click to zoom-in and shift+double-click to zoom-out. There are several menus along the top that assist the user with various tasks.The grid editing tool is used to import, edit, and create new feeders for use in the many different simulations on the OMF.
 
 ## Walkthrough
  
@@ -14,13 +14,17 @@ Users can also create a new blank feeder from scratch using the Blank Feeder opt
 
 <Image of File dropdown menu, with Blank feeder section opened>
 
-Once a feeder is imported or created, the user can edit their feeders using the "Add" button. Users can add many different things from new loads and distributed generation, to batteries and electric vehicles.
+Once a feeder is imported or created, the user can edit their feeders using the "Add" button. Users can add many different things from new loads and distributed generation, to batteries and electric vehicles. To add new features, users should select the node to which they want to add a new feature, and click the "Add" button on the toolbar. Then select the feature from the dropdown menu. 
 
 <Image of Add dropdown menu>
 
 The edit feature allows the user to edit the specifics of each piece of the imported or created feeder. The edit feature can be found by clicking on the piece of the feeder the user wants to edit and selecting the "Edit" button on the object box that appears. After editing, click the "Save" button to save your changes. 
 
 <Image of object box and edit button>
+
+Pinning- Applies only to the visual representation of the data. All objects in the Feeder are by default unpinned, if the user moves an object the rest of the objects will move as well according to their defaults and tolerances. The pinning menu allows the user to pin all or select objects, which will then move only when directly by the user. 
+
+Folding- Applies only to the visual representation of the data. This menu is used to simplify the feeder on screen by hiding specified or bottom level objects into the next level up.
 
 After the feeder has been created or imported, and edited to the users satisfaction, they should save the feeder using the "Save" option under the File dropdown.
 
