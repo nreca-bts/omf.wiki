@@ -22,9 +22,13 @@ The edit feature allows the user to edit the specifics of each piece of the impo
 
 <Image of object box and edit button>
 
+##Other Tools
+
 Pinning- Applies only to the visual representation of the data. All objects in the Feeder are by default unpinned, if the user moves an object the rest of the objects will move as well according to their defaults and tolerances. The pinning menu allows the user to pin all or select objects, which will then move only when directly by the user. 
 
 Folding- Applies only to the visual representation of the data. This menu is used to simplify the feeder on screen by hiding specified or bottom level objects into the next level up.
+
+Find- A simple search tool that lets the user find specific elements in the feeder, and inform them of how many instances there are of that word. Layout- Establishes the physical rules of the feeder including Gravity, Theta, Friction, Link Strength, Link Distance, and Charge. All of these values can be changed by the user.
 
 After the feeder has been created or imported, and edited to the users satisfaction, they should save the feeder using the "Save" option under the File dropdown.
 
