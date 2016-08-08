@@ -28,7 +28,9 @@ Pinning- Applies only to the visual representation of the data. All objects in t
 
 Folding- Applies only to the visual representation of the data. This menu is used to simplify the feeder on screen by hiding specified or bottom level objects into the next level up.
 
-Find- A simple search tool that lets the user find specific elements in the feeder, and inform them of how many instances there are of that word. Layout- Establishes the physical rules of the feeder including Gravity, Theta, Friction, Link Strength, Link Distance, and Charge. All of these values can be changed by the user.
+Find- A simple search tool that lets the user find specific elements in the feeder, and inform them of how many instances there are of that word. The user can cycle through the matches using the Next button.
+
+Layout- Establishes the physical rules of the feeder including Gravity, Theta, Friction, Link Strength, Link Distance, and Charge. All of these values can be changed by the user.
 
 After the feeder has been created or imported, and edited to the users satisfaction, they should save the feeder using the "Save" option under the File dropdown.
 
