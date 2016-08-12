@@ -9,7 +9,7 @@ The default energy storage specifications are based on the Tesla Powerwall 7kWH,
 
 The user can select which Dispatch Strategy they would like to simulate using dropdown menu. The daily dispatch strategy requires the user to input the peak hours that the battery would dispatch. The custom dispatch strategy requires a dispatch strategy .csv file. 
 
-![energyStorageInput](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_Inputs.jpg)
+![energyStorageInput](images/energyStorage_Inputs.jpg)
 
 ##### Demand File CSV Format
 
@@ -51,14 +51,14 @@ If it is assumed that on 2/10/2011 between 7am and 10am will be peak hours the u
 
 **Monthly Cost Comparison**- Shows for each month how much demand is reduced by using the battery and the total savings from this reduction.  Uses this information to calculate Net Present Value (NPV) and Simple Payback Period (SPP) for the length for the total length of the project.
 
-![energyStorageMonth](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_MonthlyCost.jpg)
+![energyStorageMonth](images/energyStorage_MonthlyCost.jpg)
 
 
 **Demand Before and After Storage** is a graph showing the system’s demand with and without the energy storage system operating.
 
-![energyStorageDemand](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_DemandGraph.jpg)
+![energyStorageDemand](images/energyStorage_DemandGraph.jpg)
 
 
 **Cash Flow** is a visual reference for the value of the ESS.   The net benefits are calculated on an annual basis while the cumulative return takes into account the entire lifetime of the system.
 
-![energyStorageCash](https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/energyStorage_CashFlow.jpg)
+![energyStorageCash](images/energyStorage_CashFlow.jpg)

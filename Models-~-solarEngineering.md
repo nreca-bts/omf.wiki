@@ -2,7 +2,7 @@
 
 The Solar Engineering model shows users the technical system impacts of solar on a feeder including DG power generated, regulator tap changes, capacitor activation, and meter voltages.  Solar Engineering uses Grid-Lab D as the background engine to calculate these outputs.  Before running this model, be sure that the feeder has solar modeled on it already.  Modifying an existing feeder to simulate solar systems can be done through the feeder editor (steps described below).
 
-![solarEngineering]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering.png)
+![solarEngineering](images/solarEngineering_solarEngineeringFull.png)
 
 ### How to Use the Model
 
@@ -49,27 +49,27 @@ The model will output the results directly below the model inputs. The graphs ca
 
 Power Consumption from Transmission System- Chart showing the amount of power coming from the substation, distributed generation sources, and technical losses in watts.
 
-![solarEngineering_PowerConsumption.png]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_PowerConsumption.png)
+![solarEngineering_PowerConsumption.png](images/solarEngineering_PowerConsumption.png)
 
 Energy Balance- Graph of the total energy (in MWhs) by Source (where does it come from) and Destination (End use)
 
-![solarEngineering_EnergyBalance]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_EnergyBalance.png)
+![solarEngineering_EnergyBalance](images/solarEngineering_EnergyBalance.png)
 
 Regulator Tap Changes- Chart showing how the feeder’s taps change position over the simulation period.  If the model feeder does not include regulator taps then this graph will be hidden.
 
-![solarEngineering_RegTap]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_RegTap.png)
+![solarEngineering_RegTap](images/solarEngineering_RegTap.png)
 
 Cap Bank Activation- Graph showing which cap banks are active at what time.  If the model feeder does not include cap banks then this graph will be hidden.
 
-![solarEngineering_CapBank]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_CapBank.png)
+![solarEngineering_CapBank](images/solarEngineering_CapBank.png)
 
 Triplex Meter Voltages-Graph showing the minimum, mean, and max voltage values for the feeder during the simulation period.
 
-![solarEngineering_MeterVoltage]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_MeterVoltage.png)
+![solarEngineering_MeterVoltage](images/solarEngineering_MeterVoltage.png)
 
 System Voltage Map- Map of the feeder with the calculated voltage at each meter.
 
-![solarEngineering_VoltageMap]( https://raw.githubusercontent.com/wiki/dpinney/omf/Solar_Model_Pictures/solarEngineering_VoltageMap.png)
+![solarEngineering_VoltageMap](images/solarEngineering_VoltageMap.png)
 
 Irradiance- Graph of incoming solar power (global horizontal) in terms of watts/square foot calculated with TMY2 data.
 

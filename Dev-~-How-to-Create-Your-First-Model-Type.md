@@ -58,9 +58,9 @@ This argument must be correct because it is passed to the renderTemplate functio
 
 4. Now test the changes so far before proceeding. Create and run a new model in your web browser ensuring the parameters changed before are correct. For the Integer Sum Model we have been working with so far, the screen will look as follows:
 
-![1](./images/newMod1.png)
-![2](./images/newMod2.png)
-![3](./images/newMod3.png)
+![1](./images/createFirstModel_newMod1.png)
+![2](./images/createFirstModel_newMod2.png)
+![3](./images/createFirstModel_newMod3.png)
 
 ### Add Inputs and Functionality
 
@@ -107,7 +107,7 @@ You may have noticed the output does not mathematically add the sum of the two i
 
 7. Test the model functionality by re-running the integerSum model and confirming the results are now correct. We have now successfully created our first model to add up two numbers!
 
-![4](./images/newMod4.png)
+![4](./images/createFirstModel_newMod4.png)
 
 ### Add a Test Case
 

@@ -7,11 +7,11 @@ Net Energy Metering- All solar production is credited at the retail rate.
 Production- All solar production is credited at the wholesale rate
 Excess Energy Metering- Solar production up to the monthly demand is credited at the retail rate, but any production over the monthly load is credited at the wholesale rate.
 
-![SolarSystemParam](Solar_Model_Pictures/solarConsumer_SolarInputs.jpg)
+![SolarSystemParam](images/solarConsumer_SolarInputs.jpg)
 
 This model examines 3 different solar programs: rooftop solar, 3rd party solar, and community solar as well as a base case with no solar.  For each solar program  the user enters information on the rate they are paid for solar energy, how that rate will increase over time, and if there are any associated charges on a monthly (such as a monthly charge for rooftop solar), or one-time basis (installing the rooftop array).  
 
-![FinancialParam](Solar_Model_Pictures/solarConsumer_FinancialInputs.jpg)
+![FinancialParam](images/solarConsumer_FinancialInputs.jpg)
 
 The two other inputs are the Monthly Demand and Renewables in G&T Fuel Mix.  The monthly demand is 12 comma separated values to represent the member’s monthly load.  The Renewables in fuel mix is the percentage of how much green power the member is already receiving based on the G&T’s renewable portfolio.
 
@@ -19,11 +19,11 @@ The two other inputs are the Monthly Demand and Renewables in G&T Fuel Mix.  The
 
 **Lifetime Energy Costs**- Graph of total cost of each program to the member over the entire simulation.
 
-![Lifetime](Solar_Model_Pictures/solarConsumer_Lifetime.jpg)
+![Lifetime](images/solarConsumer_Lifetime.jpg)
 
 **Cumulative Costs**- Line graph tracking the cumulative cost over time.  Good for showing how the rate increases impact each program’s costs and benefits.
 
-![Cumulative](Solar_Model_Pictures/solarConsumer_Cumulative.jpg)
+![Cumulative](images/solarConsumer_Cumulative.jpg)
 
 **Detailed Costs by Purchase Type**- Table of important metrics for each program including the lifetime costs, amount saved compared to the base case, average monthly bill, average energy cost, simple payback, and percentage of energy from green power.
 

@@ -43,7 +43,7 @@ Assumptions in the model: The savings are shown for zero operation maintenance a
 
 We vary the power factor from 0.5 to 1 and analyze the variation in total savings. We find that there is a **linear increase in savings when power factor is increased** as shown in figure 1. This happens due to a higher decrease in peak demand at a higher power factor leading to higher savings.
 
-![Total savings vs. power factor](https://raw.github.com/wiki/dpinney/omf/images/sri1.jpg)
+![Total savings vs. power factor](images/loadProfileCVR_sri1.jpg)
 
 Fig.1. Total savings vs. power factor
 
@@ -51,7 +51,7 @@ Fig.1. Total savings vs. power factor
 For very high power factors, 0.97 and above we see a jump in savings (from that of 0.5-0.97) which again increases linearly up to 0.99 power factor. There is another jump in savings for power factors (>0.99). This is more clearly depicted in figure 2. One of the reasons that drives higher savings at higher power factors is the greater potential of lowering the voltage, and thus increasing savings. 
 
 
-![Jump in savings](https://raw.github.com/wiki/dpinney/omf/images/sri2.jpg)
+![Jump in savings](images/loadProfileCVR_sri2.jpg)
 
 Fig.2. Jump in savings when the power factor is changed from 0.97 to 1.0
 
@@ -61,10 +61,10 @@ Fig.2. Jump in savings when the power factor is changed from 0.97 to 1.0
 For the purpose of current experiments we assume I ratio to be zero and hence the Z and P ratios are related as: Z= 1-P. The graphs of various savings for different Z ratios are shown in figure 3. Notice that the trend in all these graphs is linear. The total savings are linearly increasing with the Z ratios. **Hence higher Z ratio gives higher savings.** 
 
 
-![Savings vs ZIP variation1](https://raw.github.com/wiki/dpinney/omf/images/sri4.jpg)
+![Savings vs ZIP variation1](images/loadProfileCVR_sri4.jpg)
 
 
-![Savings vs ZIP variation2](https://raw.github.com/wiki/dpinney/omf/images/sri5.jpg)
+![Savings vs ZIP variation2](images/loadProfileCVR_sri5.jpg)
 
 Fig.3. Savings vs ZIP variation (for I% = 0 and Z% = 1- P%)
 
@@ -76,19 +76,19 @@ The most important part of CVR analysis is to record voltage profile for the tes
 
 2. _the load power factors are varied :_ refer to figure 5. The EOL of line voltage is **reducing with increasing load level** for every power factor value, but **there is a slight variation in the EOL voltages due to change in power factors, with lower pfs leading to slightly lower EOL voltages** . 
 
-![EoL vs ZIP variation](https://raw.github.com/wiki/dpinney/omf/images/sri6.jpg)
+![EoL vs ZIP variation](images/loadProfileCVR_sri6.jpg)
 
 
-![EoL vs ZIP variation2](https://raw.github.com/wiki/dpinney/omf/images/sri7.jpg)
+![EoL vs ZIP variation2](images/loadProfileCVR_sri7.jpg)
 
 Fig.4. End of Line voltages for various load levels at different ZIP ratios. 
 (Top: Without CVR, Bottom: With CVR)
 
 
-![EoL vs pf variation](https://raw.github.com/wiki/dpinney/omf/images/sri8.jpg)
+![EoL vs pf variation](images/loadProfileCVR_sri8.jpg)
 
 
-![EoL vs pf variation2](https://raw.github.com/wiki/dpinney/omf/images/sri9.jpg)
+![EoL vs pf variation2](images/loadProfileCVR_sri9.jpg)
 
 Fig.5. End of Line voltages for various load levels at different power factors. 
 (Top: Without CVR, Bottom: With CVR)
@@ -101,19 +101,19 @@ The total losses include the ohmic losses in the feeder conductor, the transform
 
 2. _the load power factors are varied :_ refer to figure 7. Total losses are **increasing with increasing load levels** for every power factor value, **there is minimal variation in the losses due to change in power factors**.
 
-![Losses vs ZIP variation](https://raw.github.com/wiki/dpinney/omf/images/sri10.jpg)
+![Losses vs ZIP variation](images/loadProfileCVR_sri10.jpg)
 
 
-![Losses vs ZIP variation2](https://raw.github.com/wiki/dpinney/omf/images/sri11.jpg)
+![Losses vs ZIP variation2](images/loadProfileCVR_sri11.jpg)
 
 Fig.6. End of Line voltages for various load levels at different ZIP ratios. 
 (Top: Without CVR, Bottom: With CVR)
 
 
-![Losses vs pf variation](https://raw.github.com/wiki/dpinney/omf/images/sri12.jpg)
+![Losses vs pf variation](images/loadProfileCVR_sri12.jpg)
 
 
-![Losses vs pf variation2](https://raw.github.com/wiki/dpinney/omf/images/sri13.jpg)
+![Losses vs pf variation2](images/loadProfileCVR_sri13.jpg)
 
 
 Fig.7. Losses for various load levels at different power factors. 

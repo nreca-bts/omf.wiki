@@ -14,16 +14,16 @@ A longer walkthrough [video](https://www.youtube.com/watch?v=idhf-NytEVM&index=1
 
 The solarSUNDA model has many inputs, it takes in the PV system specs, relevant project costs, and financing information, but the typical user will only need to change a few inputs.  The most important inputs to change are **Zip Code**, **System Array Size** (both kW-DC and kW-AC should be changed proportionately), and **Land Acquisition**.  All other inputs can be changed as well, but we have made a concerted effort to be sure that the numbers and formulae used in it are reasonable and accurate to a sufficient degree to allow the tool to be used for screening and estimating purposes.  This means that the results should only be relied on to be accurate within about 5% and, as with any modeling tool, if you put garbage in you will get garbage out.
 
-![solarSUNDAInput](Solar_Model_Pictures/solarSUNDA_Inputs.jpg)
+![solarSUNDAInput](images/solarSUNDA_Inputs.jpg)
 
 ####Model Results
 The primary output of solarSUNDA is the **Levelized Cost Comparison** that shows the cost per MWh for energy from the PV system over its lifetime under each of the different financing options.  The chart on the right includes a community solar analysis as well for what price members would need to pay to cover the system’s cost.
 
-![solarSUNDAInput](Solar_Model_Pictures/solarSUNDA_LevelizedCost.jpg)
+![solarSUNDAInput](images/solarSUNDA_LevelizedCost.jpg)
 
 The **Cost Breakdown** shows the cost and percentage different system components make of the toal project cost.
 
-![solarSUNDAInput](Solar_Model_Pictures/solarSUNDA_CostBreakdown.jpg)
+![solarSUNDAInput](images/solarSUNDA_CostBreakdown.jpg)
 
 
 We encourage you to modify the model to suit your own needs. Please let us know of any refinements or corrections you make, so we may share these with the broader co-op community.
