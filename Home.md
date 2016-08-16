@@ -13,6 +13,6 @@ Included is a web interface. For NRECA members, access to a production system is
 
 ### Example Screenshots
 
-![Screenshot 1](images/home_screenshot1.jpg)
+![Screenshot1](images/home_screenshot1.jpg)
 
-![Screenshot 2](images/home_screenshot2.JPG)
+![Screenshot2](images/home_screenshot2.JPG)
