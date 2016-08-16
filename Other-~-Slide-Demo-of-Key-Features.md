@@ -1,4 +1,4 @@
-[Powerpoint version with notes.](images/slideDemo_Open Modeling Framework Intro.pptx)
+[Powerpoint version with notes.](images/Open Modeling Framework Intro.pptx)
 
 ![](images/slideDemo_Slide1.JPG)
 ![](images/slideDemo_Slide2.JPG)
