@@ -13,5 +13,5 @@ Included is a web interface. For NRECA members, access to a production system is
 
 ### Example Screenshots
 
-![](images/home_screenshot1.jpg)
+![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/home_screenshot1.jpg)
 ![](images/home_screenshot2.JPG)
