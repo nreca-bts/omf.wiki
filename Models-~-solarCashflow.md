@@ -1,6 +1,6 @@
 ### Introduction
 
-The solarRates model allows a utility to calculate what impact member owned solar systems will have on their costs.  The model takes financial data from the utility as well as information about their members’ typical solar system to determine the average monthly bill for solar and non-solar customers as well as the total cost of power for all consumers. The model uses pvWatts, an NREL model, to calculate how much energy the solar system will produce and Form 7 data to make the economic calculations.
+The solarCashflow model allows a utility to calculate what impact member owned solar systems will have on their costs.  The model takes financial data from the utility as well as information about their members’ typical solar system to determine the average monthly bill for solar and non-solar customers as well as the total cost of power for all consumers. The model uses pvWatts, an NREL model, to calculate how much energy the solar system will produce and Form 7 data to make the economic calculations.
 
 ![solarRates](images/solarRates_solarRates2.png)
 
@@ -12,7 +12,7 @@ Before using this model, be sure that you have your utility’s Form 7, (“Fina
 
 ### Model Results
 
-The model will output the results directly below the model inputs.  The graphs can be dynamically zoomed in and out on the page.  The outputs of the solarRates model are:
+The model will output the results directly below the model inputs.  The graphs can be dynamically zoomed in and out on the page.  The outputs of the solarCashflow model are:
 
 Hourly System Performance- Breakdown of how much power was produced each hour of the simulation in Watts-AC as well as a line indicating the nameplate rating of the array.
 
