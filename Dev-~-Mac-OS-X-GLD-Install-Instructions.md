@@ -30,5 +30,5 @@ In OS X El Capitan, System Integrity Protection prevents any attempts to install
 * /usr/local/bin/gridlabd.bin
 * /usr/local/include/gridlabd
 
-Check if installation was successful by typing in terminal:
+Check installation path by typing in terminal:
 `$ mdfind -name gridlabd -onlyin /usr`
