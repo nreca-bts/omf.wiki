@@ -6,7 +6,7 @@ The Grid Editor workspace is mainly a white space designing the feeder layout an
  
 ![gridEditPage](images/gridEdit_fullPage.png)
 
-The grid edit tool has the capability to import feeders from Milsoft, Gridlab-D, and Cyme. Feeders can be imported under the "File" dropdown menu. These imported feeders are converted to a useable format on the OMF. 
+The grid edit tool has the capability to import feeders from Milsoft, Gridlab-D, and Cyme. Feeders can be imported under the "File" dropdown menu. These imported feeders are converted to a useable format on the OMF. Find more information about Milsoft Windmil [here](https://github.com/dpinney/omf/wiki/Other-~-Windmil-Data-Import), and Gridlab-D [here](http://gridlab-d.sourceforge.net/wiki/index.php/Creating_GLM_Files).
 
 ![gridEditPage](images/gridEdit_milsoftFeeder.png)
 
@@ -31,6 +31,8 @@ Folding- Applies only to the visual representation of the data. This menu is use
 Find- A simple search tool that lets the user find specific elements in the feeder, and inform them of how many instances there are of that word. The user can cycle through the matches using the Next button.
 
 Layout- Establishes the physical rules of the feeder including Gravity, Theta, Friction, Link Strength, Link Distance, and Charge. All of these values can be changed by the user.
+
+Scada Loadshapes - Users can calibrate their feeders using uploaded SCADA data in the form of a csv file. SCADA calibration makes it possible to apply load shapes to node objects in the feeder.
 
 After the feeder has been created or imported, and edited to the users satisfaction, they should save the feeder using the "Save" option under the File dropdown.
 
