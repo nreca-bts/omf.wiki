@@ -89,7 +89,7 @@ $ cd omf
 $ python web.py
 ```
 
-You'll also need to install [GridLAB-D](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/).
+You'll also need to install [GridLAB-D](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/), following these [installation instructions for OS X] (https://github.com/dpinney/omf/wiki/Dev-~-Mac-OS-X-GLD-Install-Instructions).
 
 ### Contributing Back
 
