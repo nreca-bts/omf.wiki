@@ -11,6 +11,7 @@ Tested and confirmed to work on Windows 2k12 on 7 May 2015.
 	* [numpy](http://sourceforge.net/projects/numpy/files/NumPy/1.9.2/)
 	* [matplotlib](http://matplotlib.org/downloads.html)
 	* [pyodbc](https://code.google.com/p/pyodbc/downloads/list)
+	* [ffmpeg](https://ffmpeg.org/download.html)
 
 2. Get the OMF source with git:
 	```
@@ -73,6 +74,8 @@ Download and install the [brew package manager](http://brew.sh) and then in Term
 $ brew install python
 
 $ brew install unixodbc
+
+$ brew install ffmpeg
 
 $ brew link --overwrite python
 
