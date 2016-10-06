@@ -8,11 +8,13 @@ In OS X El Capitan, System Integrity Protection prevents any attempts to install
 
 1. Double-click the DMG file. This will open the file with DiskImageMounter utility. A dialog window will appear, verifying the file and mounting it. Once mounted, the DMG will appear in the Finder sidebar under the "Devices" header along with the hard drive.
 
-1. Open a Finder window (click the "Finder" icon in the dock). Highlight the mounted image file within Finder's sidebar. A list of the files within the DMG will appear in the main Finder window pane.
+1. Open a Finder window (click the "Finder" icon in the dock). Highlight the mounted image file within Finder's sidebar. A file named "gridlabd.mpkg" will appear in the main Finder window pane.
+
+1. Right-click "gridlabd.mpkg" and select "Show Package Contents" on the dropdown menu. A folder named "Contents" will appear in the Finder window. Navigate directory to "Contents" > "Packages".
+
+1. Right-click core.pkg and select "Show Package Contents" on the dropdown menu. Open "Contents" folder. Unzip "Archive.pax.gz" file.
 
 1. Drag the files you wish to extract to the desired destination on your computer.
-
-1. Unmount the DMG after you have extracted all desired files by clicking the small "Eject" icon next to the mounted image in Finder's sidebar. Additionally, you can right-click (Ctrl-click) the mounted DMG icon on the desktop and select "Eject."
 
 ### File List
 
