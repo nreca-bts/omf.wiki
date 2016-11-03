@@ -1,7 +1,7 @@
 ### Introduction
 The Open Modeling Framework (OMF) is a set of Python libraries for simulating power systems behavior with an emphasis on cost-benefit analysis of emerging technologies: distributed generation, storage, networked controls, etc.
 
-Included is a web interface. For NRECA members, access to a production system is available at https://www.omf.coop.
+Included is a web interface. Access to the hosted system is available at https://www.omf.coop.
 
 ### Getting Started
 * [**Try a Sample of the quickPvWatts Model**](https://www.omf.coop/quickNew/pvWatts)
