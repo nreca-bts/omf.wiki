@@ -6,13 +6,17 @@ The Grid Editor workspace is mainly a white space designing the feeder layout an
  
 ![gridEditPage](images/gridEdit_fullPage.png)
 
-The grid edit tool has the capability to import feeders from Milsoft, Gridlab-D, and Cyme. Feeders can be imported under the "File" dropdown menu. These imported feeders are converted to a useable format on the OMF. Find more information about Milsoft Windmil [here](https://github.com/dpinney/omf/wiki/Other-~-Windmil-Data-Import), and Gridlab-D [here](http://gridlab-d.sourceforge.net/wiki/index.php/Creating_GLM_Files).
+The grid edit tool has the capability to import feeders from Milsoft, Gridlab-D, and Cyme. Feeders can be imported under the "File" dropdown menu. 
 
-![gridEditPage](images/gridEdit_milsoftFeeder.png)
+![gridEditPage](images/gridEdit_file.png)
+
+These imported feeders are converted to a useable format on the OMF. Find more information about Milsoft Windmil [here](https://github.com/dpinney/omf/wiki/Other-~-Windmil-Data-Import), and Gridlab-D [here](http://gridlab-d.sourceforge.net/wiki/index.php/Creating_GLM_Files).
+
+![gridEditPage](images/gridEdit_milsoftModal.png)
 
 Users can also create a new blank feeder from scratch using the Blank Feeder option under the File dropdown menu. 
 
-![gridEditPage](images/gridEdit_blankFeeder.png)
+![gridEditPage](images/gridEdit_blankModal.png)
 
 Once a feeder is imported or created, the user can edit their feeders using the "Add" button. Users can add many different things from new loads and distributed generation, to batteries and electric vehicles. To add new features, users should select the node to which they want to add a new feature, and click the "Add" button on the toolbar. Then select the feature from the dropdown menu. 
 
