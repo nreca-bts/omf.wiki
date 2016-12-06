@@ -5,7 +5,9 @@ Included is a web interface. Access to the hosted system is available at https:/
 
 ### Getting Started
 * [**Try a Sample of the quickPvWatts Model**](https://www.omf.coop/quickNew/pvWatts)
-* [**Walkthrough of a Solar Analysis**](https://github.com/dpinney/omf/wiki/Walkthrough of a Solar Analysis)
+* [**Walkthrough of a Solar Analysis**](https://github.com/dpinney/omf/wiki/Other-~-Walkthrough-of-a-Solar-Analysis)
+
+### Advanced Materials
 * [**Installing the Developer Version of the OMF**](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions)
 * [**For developers: extending the OMF with a new model type**](https://github.com/dpinney/omf/wiki/Dev-~-How-to-Create-Your-First-Model-Type)
 * [**Other Resources**](https://github.com/dpinney/omf/wiki/Other-~-Sales-Material)
