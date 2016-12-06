@@ -10,7 +10,6 @@ Included is a web interface. Access to the hosted system is available at https:/
 ### Advanced Materials
 * [**Installing the Developer Version of the OMF**](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions)
 * [**For developers: extending the OMF with a new model type**](https://github.com/dpinney/omf/wiki/Dev-~-How-to-Create-Your-First-Model-Type)
-* [**Other Resources**](https://github.com/dpinney/omf/wiki/Other-~-Sales-Material)
 * **Forum** - If you have any further questions or comments please post them to the [OMF forum](https://groups.google.com/forum/?fromgroups#!forum/open-modeling-framework).
 
 ### Example Screenshots
