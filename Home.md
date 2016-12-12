@@ -14,5 +14,5 @@ Included is a web interface. Access to the hosted system is available at https:/
 
 ### Example Screenshots
 
-![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/home_screenshot1.jpg)
-![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/home_screenshot2.JPG)
+![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/readme_DistributionFeeder.png)
+![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/readme_energyBalance.png)
