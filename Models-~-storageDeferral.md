@@ -9,7 +9,7 @@ The default energy storage specifications are based on the Tesla Powerwall 7kWH,
 
 This model also requires the user to select either substation transformer or transmission line deferral, the capacity threshold of the transformer/line, the replacement cost of the part, time to replacement, and carrying cost percent.
 
-![storageDeferralInput](images/storageDeferral_modelInputs.jpg)
+![storageDeferralInput](images/storageDeferral_modelInputs.png)
 
 ##### Demand File CSV Format
 
