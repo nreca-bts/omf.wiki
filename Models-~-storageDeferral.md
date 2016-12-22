@@ -9,8 +9,6 @@ The default energy storage specifications are based on the Tesla Powerwall 7kWH,
 
 This model also requires the user to select either substation transformer or transmission line deferral, the capacity threshold of the transformer/line, the replacement cost of the part, time to replacement, and carrying cost percent.
 
-![storageDeferralInput](images/storageDeferral_modelInputs.png)
-
 ##### Demand File CSV Format
 
 The demand file must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have 2 columns named "timestamp" and "power". The timestamp values must be **ISO-8601** formatted values. The power values must be integer substation demand measurements in **kW**. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
