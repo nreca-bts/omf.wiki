@@ -2,14 +2,12 @@
 
 Tested and confirmed to work on Windows 2k12 on 7 May 2015.
 
-0. Install the 32-bit version of [Python 2.7.9](https://www.python.org/downloads/).
+0. Install the 32-bit version of [Python 2.7.13](https://www.python.org/downloads/).
 
 1. Some requirements need to be installed before running the OMF installation script. For the Python libraries, make sure you choose the 32-bit version built for Python 2.7. Requirements:
 	* [git](https://www.git-scm.com/download/win)
 	* [Gridlab-D version 3.0](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/)
 	* [Visual C++ Redistributable packages](http://www.microsoft.com/en-us/download/details.aspx?id=30679#), specifically the **vcredist_x86.exe** version.
-	* [numpy](http://sourceforge.net/projects/numpy/files/NumPy/1.9.2/)
-	* [matplotlib](http://matplotlib.org/downloads.html)
 	* [pyodbc](https://code.google.com/p/pyodbc/downloads/list)
 	* [ffmpeg](https://ffmpeg.org/download.html)
 
