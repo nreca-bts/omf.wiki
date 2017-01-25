@@ -1,6 +1,6 @@
 ### Windows Installation Instructions
 
-Tested and confirmed to work on Windows 2k12 on 7 May 2015.
+Tested and confirmed to work on Windows 2k12 on 25 January 2017.
 
 0. Install the 32-bit version of [Python 2.7.13](https://www.python.org/downloads/).
 
