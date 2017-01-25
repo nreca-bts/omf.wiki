@@ -8,7 +8,6 @@ Tested and confirmed to work on Windows 2k12 on 7 May 2015.
 	* [git](https://www.git-scm.com/download/win)
 	* [Gridlab-D version 3.0](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/)
 	* [Visual C++ Redistributable packages](http://www.microsoft.com/en-us/download/details.aspx?id=30679#), specifically the **vcredist_x86.exe** version.
-	* [pyodbc](https://code.google.com/p/pyodbc/downloads/list)
 	* [ffmpeg](https://ffmpeg.org/download.html)
 
 2. Get the OMF source with git:
