@@ -64,15 +64,3 @@ When a cert expires, it needs to be "regenerated" according to Gandi's terminolo
 5. Put on AWS [via their web interface](http://docs.aws.amazon.com/ElasticLoadBalancing/latest/DeveloperGuide/elb-update-ssl-cert.html). By the way, you can also use their awscli tool to do CRUD tasks to the certs. There's no web interface for those.
 
 Note that updates can now (as of June 2016) be done without regeneration. Just upload a new cert .pem (downloadable from GANDI) and include the private key .pem (David has it) to AWS EC2 Elastic Load Balancer and you're done.
-
-### Portable Download Version
-
-Manual build process for a version of the OMF that runs off a thumb drive:
-
-1. Create a folder OMFport.
-2. Pull the entire source tree (omf/.*) and put it inside OMFport.
-3. Take runPortable.bat from OMF source and put it in OMFport.
-4. Add GoogleChromePortable to OMFport.
-5. Add ppython27 to OMFport.
-6. Take flask, jinja2 and werkzeug folders from their places in a normal system python install and put them in OMFport/ppython27/App/Lib/site-packages/.
-7. Zip up OMFport and you're done.
