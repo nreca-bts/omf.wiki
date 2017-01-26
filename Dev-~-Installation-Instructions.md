@@ -68,11 +68,7 @@ Tested and confirmed on 13 April 2016.
 Download and install the [brew package manager](http://brew.sh) and then in Terminal.app execute the following commands:
 
 ```
-$ brew install python
-
-$ brew install unixodbc
-
-$ brew install ffmpeg
+$ brew install python unixodbc ffmpeg
 
 $ brew link --overwrite python
 
