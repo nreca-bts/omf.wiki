@@ -4,7 +4,7 @@ The Open Modeling Framework (OMF) is a set of Python libraries for simulating po
 Included is a web interface. Access to the hosted system is available at https://www.omf.coop.
 
 ### Getting Started
-* [**Try a Sample of the quickPvWatts Model**](https://www.omf.coop/quickNew/pvWatts)
+* [**Try a Sample of the quickPvWatts Model (click on request access and choose pvWatts in the dropdown)**](https://www.omf.coop/)
 * [**Walkthrough of a Solar Analysis**](https://github.com/dpinney/omf/wiki/Other-~-Walkthrough-of-a-Solar-Analysis)
 
 ### Advanced Materials
