@@ -28,12 +28,11 @@ Production bare bones Apache+mod-swgi config:
 <VirtualHost *:80>
     ServerName omfwsgi
     WSGIDaemonProcess omf user=omfwsgi group=omfwsgi threads=5
-    WSGIScriptAlias / /omf/omf.wsgi
+    WSGIScriptAlias / /omf/omf/omf.wsgi
     <Directory /omf/>
         WSGIProcessGroup omf
         WSGIApplicationGroup %{GLOBAL}
-        Order deny,allow
-        Allow from all
+        Require all granted
     </Directory>
     ModPagespeedEnableFilters trim_urls
     RewriteEngine On
