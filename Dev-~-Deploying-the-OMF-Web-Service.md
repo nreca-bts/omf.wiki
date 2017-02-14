@@ -17,9 +17,9 @@ Note: on Linux, we hard link our own binaries. If you want to build your own, no
 
 We'll also need apache set up with mod-wsgi for serving large loads. Requires two apt packages: apt-get install apache2 libapache2-mod-wsgi.
 
-Then we need a new user: useradd omfwsgi. Give him a password.
+Then we need a new user: useradd omfwsgi. Give him a password with passwd omfwsgi.
 
-Change the owners because we sure as hell aren't running apache as root. chown -R omfwsgi /omf; chgrp -R omfwsgi /omf; chmod -R g+w /omf.
+Change the owners because we sure aren't running apache as root. chown -R omfwsgi /omf; chgrp -R omfwsgi /omf; chmod -R g+w /omf.
 
 Oh, and we need mod_rewrite. Enable it with a2enmod rewrite.
 
