@@ -35,7 +35,7 @@ Tested and confirmed to work on Ubuntu 14.04 on 6 May 2015.
 	```bash
 	sudo apt-get install python-pip git unixodbc-dev libfreetype6-dev \
 	pkg-config python-dev python-numpy alien python-pygraphviz \
-	python-pydot ffmpeg
+	python-pydot ffmpeg mdbtools
 	```
 
 	You'll also need to install [GridLAB-D](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/) from an RPM. On apt-based systems after downloading the 3.1 release:
@@ -68,7 +68,7 @@ Tested and confirmed on 13 April 2016.
 Download and install the [brew package manager](http://brew.sh) and then in Terminal.app execute the following commands:
 
 ```
-$ brew install python unixodbc ffmpeg
+$ brew install python unixodbc ffmpeg mdbtools
 
 $ brew link --overwrite python
 
