@@ -2,7 +2,7 @@ Please note that these instructions in this document might refer to omf.coop-spe
 
 ### Dev Deployment 
 
-See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Developer-Installation-Instructions).
+See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions).
 
 ### Production Quick Update
 
@@ -12,6 +12,8 @@ See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Developer-
 4. ./cloudDeploy.sh
 
 ### Production Deployment
+
+First, complete the [developer installation](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions) production server.
 
 Note: on Linux, we hard link our own binaries. If you want to build your own, note that make install doesn’t work so great for gridlabd and the prereqs are not documented as far as I can tell. They do offer a redhat package of 2.2 which can be converted to an apt package. Note that the library versions they want are old, so you need to get libicu38_3.8-6ubuntu0.2_amd64.deb and libxerces27_2.7.0-5_amd64.deb and libcppunit-1.12 first.
 
