@@ -1,5 +1,5 @@
 ### Marketing Material
-* [**Slide Demo of the Project**](https://raw.github.com/wiki/dpinney/omf/images/Open Modeling Framework Intro.pptx)
+* **[Slide Demo of the Project](https://raw.github.com/wiki/dpinney/omf/images/Open Modeling Framework Intro.pptx)**
 * [**Poster Session Poster**](https://raw.github.com/wiki/dpinney/omf/images/OMF (DOE) Poster.pdf)
 * [**Strategy Paper on the OMF**](https://raw.github.com/wiki/dpinney/omf/images/Open Modeling Framework Overview.docx)
 * **CVR Example Video** - a [video example](https://raw.github.com/wiki/dpinney/omf/images/OMF_Preview.mp4) of a CVR analysis.
