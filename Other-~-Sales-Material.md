@@ -6,5 +6,5 @@
 
 ### Press Mentions
 * [**PNNL Brochure on the OMF and GridLAB-D**](https://raw.github.com/wiki/dpinney/omf/images/PNNL%20Brochure%20on%20GridLAB-D%20and%20OMF.pdf)
-* ["CRN to Unveil Grid Modeling Tool"](http://www.ect.coop/emerging-technologies/r-d/techadvantage-to-unveil-grid-modeling-tool/52615) - ECT.coop - Derrill Holly - 18 February 2013
+* ["CRN to Unveil Grid Modeling Tool"](http://ectarchive.coop/emerging-technologies/r-d/techadvantage-to-unveil-grid-modeling-tool/52615) - ECT.coop - Derrill Holly - 18 February 2013
 * ["Open Modeling Framework for modeling the smartgrid including cost/benefit analysis"](http://geospatial.blogs.com/geospatial/2013/02/nreca-techadvantage-open-modeling-framework-for-modeling-the-electricity-grid-including-costbenefit-.html) - Between the Poles Blog - Geoff Zeiss - 25 February 2013
