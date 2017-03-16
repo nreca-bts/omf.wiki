@@ -5,6 +5,6 @@
 * **CVR Example Video** - a [video example](https://raw.github.com/wiki/dpinney/omf/images/OMF_Preview.mp4) of a CVR analysis.
 
 ### Press Mentions
-* [**PNNL Brochure on the OMF and GridLAB-D**](https://raw.github.com/wiki/dpinney/omf/images/PNNL Brochure on GridLAB-D and OMF.pdf)
+* [**PNNL Brochure on the OMF and GridLAB-D**](https://raw.github.com/wiki/dpinney/omf/images/PNNL-Brochure-on-GridLAB-D-and-OMF.pdf)
 * ["CRN to Unveil Grid Modeling Tool"](http://www.ect.coop/emerging-technologies/r-d/techadvantage-to-unveil-grid-modeling-tool/52615) - ECT.coop - Derrill Holly - 18 February 2013
 * ["Open Modeling Framework for modeling the smartgrid including cost/benefit analysis"](http://geospatial.blogs.com/geospatial/2013/02/nreca-techadvantage-open-modeling-framework-for-modeling-the-electricity-grid-including-costbenefit-.html) - Between the Poles Blog - Geoff Zeiss - 25 February 2013
