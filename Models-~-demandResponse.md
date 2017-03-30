@@ -23,7 +23,7 @@ If you would like to just try out the model, [an example demand file is availabl
 
 * What are good values for the price elasticities? Many studies have been done that estimate elasticities for given circuits/climates/locations. We few collected [some example elasticities here](./images/DR%20Elasticity%20Estimates.xlsx).
 
-* What are the details behind this implementation of PRISM? PNNL contributed an Excel implementation and ported that to Python in support of this effort. The [source spreadsheet](./images/PRISM Model%20Implementation%20by%20PNNL%20-%20Basis%20for%20prismDR.xls) is available at that link.
+* What are the details behind this implementation of PRISM? PNNL contributed an Excel implementation and ported that to Python in support of this effort. The [source spreadsheet](./images/PRISM%20Model%20Implementation%20by%20PNNL%20-%20Basis%20for%20prismDR.xls) is available at that link.
 
 ### Example Demand Response Program Parameters
 
