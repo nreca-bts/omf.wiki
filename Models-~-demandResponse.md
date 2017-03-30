@@ -21,7 +21,7 @@ If you would like to just try out the model, [an example demand file is availabl
 
 * How are commercial and industrial loads handled? The PRISM model does not support industrial and commercial loads. In general, each C&I load is unique, so modeling them is prone to error unless there is lots of data on their behavior. If you input hourly demand data that includes C&I loads, you can exclude them (approximately) from the analysis by reducing the "Load Managed by the Program" input by the amount that those loads contribute to the data set. The best approach, if detailed metering data is available, is to only input demand data from residential loads.
 
-* What are good values for the price elasticities? Many studies have been done that estimate elasticities for given circuits/climates/locations. We have collected [some example elasticities here](./images/DR Elasticity Estimates.xlsx).
+* What are good values for the price elasticities? Many studies have been done that estimate elasticities for given circuits/climates/locations. We few collected [some example elasticities here](./images/DR-Elasticity-Estimates.xlsx).
 
 * What are the details behind this implementation of PRISM? PNNL contributed an Excel implementation and ported that to Python in support of this effort. The [source spreadsheet](./images/PRISM Model Implementation by PNNL - Basis for prismDR.xls) is available at that link.
 
