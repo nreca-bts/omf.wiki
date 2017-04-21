@@ -26,7 +26,7 @@ timestamp,power
 
 If you would like to just try out the model, [an example demand file is available here](./images/demandExampleWinterPeak.csv).
 
-##Model Results
+## Model Results
 
 **Demand Before and After Storage** is a graph showing the system’s demand with and without the energy storage system operating.
 
