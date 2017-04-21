@@ -2,7 +2,7 @@
 
 The storageArbitrage model calculates the costs and benefits of using energy storage to buy energy in times of low prices and sell that energy at times of high prices.
 
-###Walkthrough
+### Walkthrough
 
 The model requires the energy storage system’s technical specifications and cost, market characteristics (Demand Charge and Electricity Cost), and Price curve data for one year in a .csv file.
 
@@ -38,7 +38,7 @@ timestamp,power
 12/31/2013 23:00:00,0.17
 ```
 
-##Model Results
+## Model Results
 
 **Monthly Cost Comparison**- Shows for each month how much demand is reduced by using the battery and the total savings from this reduction.  Uses this information to calculate Net Present Value (NPV) and Simple Payback Period (SPP) for the length for the total length of the project.
 
