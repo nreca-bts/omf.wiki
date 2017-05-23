@@ -36,7 +36,7 @@ Find- A simple search tool that lets the user find specific elements in the feed
 
 Layout- Establishes the physical rules of the feeder including Gravity, Theta, Friction, Link Strength, Link Distance, and Charge. All of these values can be changed by the user.
 
-###Scada Loadshapes
+Scada Loadshapes
 Users can calibrate their feeders using uploaded SCADA data in the form of a csv file. SCADA calibration makes it possible to apply load shapes to node objects in the feeder. The CSV should be formatted like the image below.
 
 ![gridEditPage](images/gridEdit_validCSV.png)
