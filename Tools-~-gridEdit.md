@@ -41,6 +41,12 @@ Users can calibrate their feeders using uploaded SCADA data in the form of a csv
 
 ![gridEditPage](images/gridEdit_validCSV.png)
 
+AMI Load Modeling
+
+Users can attach AMI load models to their feeders using uploaded AMI data in the form of a csv file. AMI load modeling makes it possible to apply load shapes to objects in the feeder. The CSV should be formatted like the image below.
+
+![gridEditPage](images/gridEdit_AmiLoadModeling.png)
+
 After the feeder has been created or imported, and edited to the users satisfaction, they should save the feeder using the "Save" option under the File dropdown.
 
 To exit from the grid edit tool simply close the window.
