@@ -41,8 +41,8 @@ Tested and confirmed to work on Ubuntu 14.04 on 6 May 2015.
 	You'll also need to install [GridLAB-D](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/) from an RPM. On apt-based systems after downloading the 3.1 release:
 	
 	```bash
-	sudo alien gridlabd-3.1.0-1.x86_64.rpm
-	sudo dpkg -i gridlabd-3.1.0-1.x86_64.deb
+	sudo alien gridlabd-3.2.0-1.x86_64.rpm
+	sudo dpkg -i gridlabd-3.2.0-1.x86_64.deb
 	sudo apt-get install -f
 	```
 
