@@ -21,8 +21,6 @@ Tested and confirmed to work on Windows 2k12 on 25 January 2017.
 	c:\Python27\python.exe setup.py develop
 	```
 
-	The "develop" option leaves the files where they are. If you prefer to have them moved to your python site packages directory, use "install".
-
 4. Test by starting the web server with ```c:\Python27\python.exe web.py``` in the omf/omf/directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
 ### Unix (apt-based) Installation Instructions
@@ -56,8 +54,6 @@ Tested and confirmed to work on Ubuntu 14.04 on 6 May 2015.
 	```
 	sudo python setup.py develop
 	```
-
-	The "develop" option leaves the files where they are. If you prefer to have them moved to your python site packages directory, use "install".
 
 4. Test by starting the web server with `python web.py` in the omf directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
@@ -99,4 +95,4 @@ Both Windows and Linux OMF can be uninstalled by running the following command i
 python setup.py uninstall
 ```
 
-If you installed in develop mode, the link in the site-packages (Windows) or dist-packages (Linux) folder will be removed. The code will remain where you cloned it until you delete it.
+The link in the site-packages (Windows) or dist-packages (Linux) folder will be removed. The code will remain where you cloned it until you delete it.
