@@ -59,9 +59,11 @@ Tested and confirmed to work on Ubuntu 14.04 on 6 May 2015.
 
 ### Mac OS X Installation Instructions
 
-Tested and confirmed on 13 April 2016.
+Tested and confirmed on 5 August 2017 (on macOS Sierra 10.12.6).
 
 Download and install the [brew package manager](http://brew.sh) and then in Terminal.app execute the following commands:
+
+You'll need to install [pygraphviz](http://www.alexandrejoseph.com/blog/2016-02-10-install-pygraphviz-mac-osx.html) separately, before running setup.py.
 
 ```
 $ brew install python unixodbc ffmpeg mdbtools
@@ -73,7 +75,7 @@ $ git clone https://github.com/dpinney/omf.git
 $ cd omf
 
 $ pip install -r requirements.txt
-
+***
 $ python setup.py develop
 
 $ cd omf
