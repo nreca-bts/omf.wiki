@@ -75,7 +75,7 @@ $ git clone https://github.com/dpinney/omf.git
 $ cd omf
 
 $ pip install -r requirements.txt
-***
+
 $ python setup.py develop
 
 $ cd omf
