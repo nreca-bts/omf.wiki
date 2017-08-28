@@ -9,6 +9,7 @@ Tested and confirmed to work on Windows 2k12 on 25 January 2017.
 	* [Gridlab-D version 3.0](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/)
 	* [Visual C++ Redistributable packages](http://www.microsoft.com/en-us/download/details.aspx?id=30679#), specifically the **vcredist_x86.exe** version.
 	* [ffmpeg](https://ffmpeg.org/download.html)
+	* [Microsoft Visual C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 
 2. Get the OMF source with git:
 	```
@@ -19,6 +20,8 @@ Tested and confirmed to work on Windows 2k12 on 25 January 2017.
 
 	```
 	c:\Python27\python.exe setup.py develop
+	#if this^ does not work try:
+	'omfpath' setup.py develop
 	```
 
 4. Test by starting the web server with ```c:\Python27\python.exe web.py``` in the omf/omf/directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
