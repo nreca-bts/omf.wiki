@@ -11,6 +11,9 @@ Tested and confirmed to work on Windows 2k12 on 25 January 2017.
 	* [ffmpeg](https://ffmpeg.org/download.html)
 	* [Microsoft Visual C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 
+1.1 Installs you may require:
+	* Graphviz using pip install (Note: if pip does not work make sure to add to path)
+	* [Pygraphviz](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygraphviz), make sure you get pygraphviz‑1.3.1‑cp27‑none‑win32.whl
 2. Get the OMF source with git:
 	```
 	git clone https://github.com/dpinney/omf.git
