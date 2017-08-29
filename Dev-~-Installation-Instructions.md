@@ -11,6 +11,11 @@ Tested and confirmed to work on Windows 2k12 on 25 January 2017.
 	* [ffmpeg](https://ffmpeg.org/download.html)
 	* [Microsoft Visual C++ Compiler for Python 2.7](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 	* [Freetype](https://pypi.python.org/pypi/freetype-py/)
+	* go to line 60 in setup.py and change (make sure to use double \ or single /)
+	```
+	install_requires = open('C:\\Users\\...\\omf\\requirements.txt').readlines(), 
+
+	```
 	* ******Installs you may require:******
 	* pip install Graphviz (Note: if pip does not work make sure to add to path)
 	* [Pygraphviz](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pygraphviz), make sure you get pygraphviz‑1.3.1‑cp27‑none‑win32.whl
