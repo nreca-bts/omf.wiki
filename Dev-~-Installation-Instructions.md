@@ -74,6 +74,27 @@ Tested and confirmed to work on Ubuntu 14.04 on 6 May 2015.
 
 4. Test by starting the web server with `python web.py` in the omf directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
+### Red Hat/CentOS Installation Instructions
+
+```
+$ mkdir NRECA
+$ cd NRECA
+$ yum install git
+$ git clone https://github.com/dpinney/omf.git
+$ pip install -r requirements.txt
+$ sudo yum install graphviz
+$ sudo yum install gcc
+$ pip install pygraphviz
+$ python setup.py develop
+download gridlab rpm
+$ yum install xerces-c
+$ install gridlab rpm: rpm -Uvh gridlab.rpm
+$ sudo rpm --import http://li.nux.ro/download/nux/RPM-GPG-KEY-nux.ro
+$ sudo rpm -Uvh http://li.nux.ro/download/nux/dextop/el7/x86_64/nux-dextop-release-0-5.el7.nux.noarch.rpm
+$ sudo yum install ffmpeg ffmpeg-devel -y
+```
+
+
 ### Mac OS X Installation Instructions
 
 Tested and confirmed on 5 August 2017 (on macOS Sierra 10.12.6).
