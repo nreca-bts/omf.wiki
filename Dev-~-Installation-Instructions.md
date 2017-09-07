@@ -86,7 +86,9 @@ $ sudo yum install graphviz
 $ sudo yum install gcc
 $ pip install pygraphviz
 $ python setup.py develop
-download gridlab rpm
+```
+Download Gridlab-D rpm
+```
 $ yum install xerces-c
 $ install gridlab rpm: rpm -Uvh gridlab.rpm
 $ sudo rpm --import http://li.nux.ro/download/nux/RPM-GPG-KEY-nux.ro
