@@ -81,13 +81,14 @@ $ mkdir NRECA
 $ cd NRECA
 $ yum install git
 $ git clone https://github.com/dpinney/omf.git
+$ cd omf
 $ pip install -r requirements.txt
 $ sudo yum install graphviz
 $ sudo yum install gcc
 $ pip install pygraphviz
 $ python setup.py develop
 ```
-Download Gridlab-D rpm
+Download Gridlab-D rpm from Gridlab website
 ```
 $ yum install xerces-c
 ```
