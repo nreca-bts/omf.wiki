@@ -69,6 +69,7 @@
 4. Test by starting the web server with `python web.py` in the omf directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
 ### Mac OS X Installation Instructions
+*These installation instructions are not thoroughly tested, please reach out to us if you run into any issues and we will walk you through the installation and improve our install script.
 1. Install Git
 
 2. Get the OMF source with git:
