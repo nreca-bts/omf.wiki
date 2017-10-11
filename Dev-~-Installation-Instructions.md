@@ -69,30 +69,19 @@
 4. Test by starting the web server with `python web.py` in the omf directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
 ### Mac OS X Installation Instructions
+1. Install Git
 
-Download and install the [brew package manager](http://brew.sh) and then in Terminal.app execute the following commands:
+2. Get the OMF source with git:
+	```
+	git clone https://github.com/dpinney/omf.git
+	```
+3. Run the installation script in the omf directory
 
-You'll need to install [pygraphviz](http://www.alexandrejoseph.com/blog/2016-02-10-install-pygraphviz-mac-osx.html) separately, before running setup.py.
+	```
+	python install.py 
+	```
 
-```
-$ brew install python unixodbc ffmpeg mdbtools
-
-$ brew link --overwrite python
-
-$ git clone https://github.com/dpinney/omf.git
-
-$ cd omf
-
-$ pip install -r requirements.txt
-
-$ python setup.py develop
-
-$ cd omf
-
-$ python web.py
-```
-
-You'll also need to install [GridLAB-D](http://sourceforge.net/projects/gridlab-d/files/gridlab-d/Last%20stable%20release/), following these [installation instructions for OS X](https://github.com/dpinney/omf/wiki/Dev-~-Mac-OS-X-GLD-Install-Instructions).
+4. Test by starting the web server with `python web.py` in the omf directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
 ### Contributing Back
 
