@@ -70,7 +70,8 @@
 
 ### Mac OS X Installation Instructions
 *These installation instructions are not thoroughly tested, please reach out to us if you run into any issues and we will walk you through the installation and improve our install script.
-1. Install Git
+1. Some requirements need to be installed before running the OMF installation script.
+	* [git](https://git-scm.com/download/mac)
 
 2. Get the OMF source with git:
 	```
