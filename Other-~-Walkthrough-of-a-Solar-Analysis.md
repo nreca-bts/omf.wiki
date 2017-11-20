@@ -4,7 +4,9 @@ This tutorial is designed to help a first time user navigate the [Open Modeling 
 
 The OMF is a tool for simulating power systems behavior in order to provide a cost benefit analysis of potential technologies. For example, the OMF can be used to model how the addition of 15% solar generation on a target feeder will affect your operations. The OMF tool is highly flexible and gives users the advantage of being able to customize the model to reflect their own feeder network, technological inputs, weather variations, and other factors. Reporting output can include feeder power consumption, detailed power flow and monetization. Analyses are run on a computer cluster hosted by NRECA and typically take less than an hour to complete; some models run in as little as a minute.
 
-This tutorial will lead the user through an ad hoc solar analysis model, and showcase the other solar models that are available on the OMF. 
+This tutorial will lead the user through an ad hoc solar analysis model, and showcase the other solar models that are available on the OMF.
+
+**Please note that there have been some interface changes since this tutorial was written, so some of the menu options and button locations will look different.**
 
 **System Requirements**: The OMF is compatible with Chrome. There are no hardware requirements as the model is run in the cloud.
 
