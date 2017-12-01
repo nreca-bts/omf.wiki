@@ -13,46 +13,17 @@ See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Dev-~-Inst
 
 ### Production Deployment
 
-First, complete the [developer installation](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions) production server.
+1. Bring up an Ubuntu machine.
 
-Note: on Linux, we hard link our own binaries. If you want to build your own, note that make install doesn’t work so great for gridlabd and the prereqs are not documented as far as I can tell. They do offer a redhat package of 2.2 which can be converted to an apt package. Note that the library versions they want are old, so you need to get libicu38_3.8-6ubuntu0.2_amd64.deb and libxerces27_2.7.0-5_amd64.deb and libcppunit-1.12 first.
+2. First, complete the [developer installation](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions) production server.
 
-We'll also need apache set up with mod-wsgi for serving large loads. Requires two apt packages: apt-get install apache2 libapache2-mod-wsgi.
+3. Enable the service by copying /omf/omf.service to /lib/systemd/system.
 
-Then we need a new user: useradd omfwsgi. Give him a password with passwd omfwsgi.
+4. Add the SSL certificates to /omf/omf/omfDevCert.pem and /omf/omf/omfDevKey.pem.
 
-Change the owners because we sure aren't running apache as root. chown -R omfwsgi /omf; chgrp -R omfwsgi /omf; chmod -R g+w /omf.
+5. Add the emailCredentials.key to /omf/omf/ (ask David for it).
 
-Oh, and we need mod_rewrite. Enable it with a2enmod rewrite.
-
-Production bare bones Apache+mod-swgi config:
-```
-<VirtualHost *:80>
-    ServerName omfwsgi
-    WSGIDaemonProcess omf user=omfwsgi group=omfwsgi threads=5
-    WSGIScriptAlias / /omf/omf/omf.wsgi
-    <Directory /omf/>
-        WSGIProcessGroup omf
-        WSGIApplicationGroup %{GLOBAL}
-        Require all granted
-    </Directory>
-    ModPagespeedEnableFilters trim_urls
-    RewriteEngine On
-    RewriteCond %{HTTP:X-Forwarded-Proto} !https
-    RewriteCond %{HTTP_USER_AGENT} !^ELB-HealthChecker
-    RewriteRule . https://%{SERVER_NAME}%{REQUEST_URI} [NE, =L,R]
-</VirtualHost>
-```
-
-Create this with pico /etc/apache2/sites-available/omfwsgi.
-
-Symbolic link to define the site: ln -s /etc/apache2/sites-available/omfwsgi /etc/apache2/sites-enabled/omfwsgi.
-
-We also want to set up mod-pagespeed. Download the [relevant .deb](https://developers.google.com/speed/pagespeed/module/download) and follow the install instructions. Keep the default filters.
-
-To setup cluster support, hit the /omf/cloudDeploy.sh and pass it the S3 key. Ask David for it.
-
-Also, for cluster support, we need a recent version of the python-boto library. 2.9 or thereabout. This is available in Debian testing, not stable. Use dpkg to directly install it.
+6. Start the service by running `systemctl start omf`
 
 ### SSL Certificate Regeneration
 
