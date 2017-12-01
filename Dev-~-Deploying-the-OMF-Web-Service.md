@@ -4,13 +4,6 @@ Please note that these instructions in this document might refer to omf.coop-spe
 
 See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions).
 
-### Production Quick Update
-
-1. `ssh watt` to get to the machine.
-2. sudo su to become root.
-3. cd /omf/
-4. ./cloudDeploy.sh
-
 ### Production Deployment
 
 1. Bring up an Ubuntu machine.
@@ -24,6 +17,8 @@ See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Dev-~-Inst
 5. Add the emailCredentials.key to /omf/omf/ (ask David for it).
 
 6. Start the service by running `systemctl start omf`
+
+7. Updates to prod can be done by running the cloudDeploy.sh script.
 
 ### SSL Certificate Regeneration
 
