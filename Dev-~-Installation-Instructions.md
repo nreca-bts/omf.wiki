@@ -11,7 +11,7 @@
 	git clone https://github.com/dpinney/omf.git
 	```
 
-3. Run the installation script in the omf directory
+3. With your cmd or powershell application run as administrator, run the installation script in the omf directory:
 
 	```
 	python install.py
