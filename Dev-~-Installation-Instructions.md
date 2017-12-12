@@ -1,6 +1,6 @@
 ### Windows Installation Instructions
 
-0. Install the 32-bit version of [Python 2.7.13](https://www.python.org/downloads/). Make sure you add Python to your PATH system variable.
+0. Install the 32-bit version of [Python 2.7.13](https://www.python.org/downloads/). Make sure you select the one optional installation component that adds Python to the path.
 
 1. Some requirements need to be installed before running the OMF installation script.
 	* [git](https://www.git-scm.com/download/win)
@@ -16,13 +16,7 @@
 	```
 	python install.py
 	```
-4. In some cases, the Windows command prompt does not refresh the newly install environment variables(namely git). If you see the error:```'pip' is not recognized as an internal or external command, operable program or batch file.```. The following commands will refresh the environment variables and re-run the installation script.
 
-	```
-	refreshenv
-	python install.py
-	```
-	
 4. Test by starting the web server with ```python web.py``` in the omf/omf/directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
 ### Unix (apt-based) Installation Instructions
