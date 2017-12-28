@@ -6,8 +6,8 @@ inputs
 default values
 user's control
 csv format
-
-![VBATinputs](images/VBATinputs.JPG)
+![VBAT_inputs](images/VBATinputs.jpg)
+![VBATinputs]()
 
 
 ##### Demand File CSV Format
