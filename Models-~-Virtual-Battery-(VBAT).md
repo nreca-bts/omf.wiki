@@ -24,13 +24,12 @@ This file is a .csv file with 8760 points organized in a column. There are no co
 
 An example of a valid .csv:
 ```csv
-power
-1981
-1903
-1917
+12.8
+13.2
+14.3
 ...
-2436
-2280
+19.5
+20.1
 ```
 
 ### Model Results
