@@ -4,7 +4,7 @@ The VBAT model calculates the energy potential for a set of thermal loads, an en
 
 inputs
 
-![energyStorageInput](images/VBATinputs.png)
+![VBATinputs](images/VBATinputs.JPG)
 default values
 user's control
 csv format
