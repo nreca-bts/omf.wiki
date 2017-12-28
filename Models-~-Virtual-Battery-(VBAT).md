@@ -33,3 +33,6 @@ An example of a valid .csv:
 ```
 
 ### Model Results
+##### VBAT Power Available - Shows an hourly breakdown of VBAT power potential. Any area of the plot can be selected to zoom in. The zoom is reset by a button that appears on the upper right corner.
+![PowerAvailable](VBATPowerAvailable.jpg)
+
