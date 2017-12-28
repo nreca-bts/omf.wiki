@@ -33,3 +33,4 @@ An example of a valid .csv:
 ```
 
 ### Model Results
+![VBAT_Power_Available](images/VBAT_Power_Available.JPG)
