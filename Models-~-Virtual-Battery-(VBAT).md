@@ -33,8 +33,12 @@ An example of a valid .csv:
 ```
 
 ### Model Results
-**VBAT Power Available** - Shows an hourly breakdown of VBAT power potential. Any area of the plot can be selected to zoom in. The zoom is reset by a button that appears on the upper right corner.
+**Power Available** - Shows an hourly breakdown of VBAT power potential. Any area of the plot can be selected to zoom in. The zoom is reset by a button that appears on the upper right corner.
 
 ![PowerAvailable](images/VBATPowerAvailable.jpg)
 
-##### VBAT Demand Impact
+**Demand Impact** - Shows an hourly breakdown of the demand without VBAT applied in purple and with VBAT applied in red.
+
+![MonthlyCostComparison](images/VBATMonthlyCostComparison.jpg)
+
+**Monthly Cost Comparison** - Shows a table of monthly breakdown of the demand, energy, energy cost, demand charge, and total cost without and with VBAT. The last row is the savings generated from VBAT.
