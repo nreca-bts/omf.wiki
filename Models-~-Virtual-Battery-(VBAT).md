@@ -39,6 +39,8 @@ An example of a valid .csv:
 
 **Demand Impact** - Shows an hourly breakdown of the demand without VBAT applied in purple and with VBAT applied in red.
 
-![MonthlyCostComparison](images/VBATMonthlyCostComparison.JPG)
+![DemandImpact](images/VBATDemandImpact.JPG)
 
 **Monthly Cost Comparison** - Shows a table of monthly breakdown of the demand, energy, energy cost, demand charge, and total cost without and with VBAT. The last row is the savings generated from VBAT.
+
+![MonthlyCostComparison](images/VBATMonthlyCostComparison.JPG)
