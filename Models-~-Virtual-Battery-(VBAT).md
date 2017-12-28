@@ -3,15 +3,12 @@ The VBAT model calculates the energy potential for a set of thermal loads, an en
 ### Walkthrough
 The model requires the user to select the load type, each load type loads a set of default values which can be adjusted as well as the number of devices. Default values for the temperature settings are automatically loaded based on the device used but can be changed. The next six parameters are for the financial analysis.
 
-
-inputs
-default values
-user's control
-csv format
 ![VBAT_inputs](images/VBATinputs.jpg)
-![VBATinputs]()
-
 
 ##### Demand File CSV Format
+This file needs to be a .csv file with 8760 data points organized in a column. The title of this column needs to be 'power' all lowercase.
+
+##### Temperature Curve File CSV Format
+This file is a .csv file with 8760 points organized in a column. There are no column(s) titles, and no timestamps.
 
 ### Model Results
