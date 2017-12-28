@@ -6,9 +6,31 @@ The model requires the user to select the load type, each load type loads a set 
 ![VBAT_inputs](images/VBATinputs.jpg)
 
 ##### Demand File CSV Format
-This file needs to be a .csv file with 8760 data points organized in a column. The title of this column needs to be 'power' all lowercase.
+The demand file must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have 2 columns named "timestamp" and "power". The timestamp values must be **ISO-8601** formatted values. The power values must be integer substation demand measurements in **kW**. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
+
+An example of a valid .csv:
+```csv
+timestamp,power
+01/01/2013 00:00:00,1981
+01/01/2013 01:00:00,1903
+01/01/2013 02:00:00,1917
+...
+12/31/2013 22:00:00,2436
+12/31/2013 23:00:00,2280
+```
 
 ##### Temperature Curve File CSV Format
 This file is a .csv file with 8760 points organized in a column. There are no column(s) titles, and no timestamps.
+
+An example of a valid .csv:
+```csv
+power
+1981
+1903
+1917
+...
+2436
+2280
+```
 
 ### Model Results
