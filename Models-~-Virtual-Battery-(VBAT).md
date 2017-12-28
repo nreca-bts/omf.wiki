@@ -44,3 +44,7 @@ An example of a valid .csv:
 **Monthly Cost Comparison** - Shows a table of monthly breakdown of the demand, energy, energy cost, demand charge, and total cost without and with VBAT. The last row is the savings generated from VBAT.
 
 ![MonthlyCostComparison](images/VBATMonthlyCostComparison.JPG)
+
+**CashFlowProjection** - Shows a graph that looks at the yearly cash flows (in blue) over the user specified duration and the cumulation of cash flows in black. The lower right corner displays the Net Present Value (NPV) and Simple Payback Period (SPP).
+
+![CashFlowProjection](images/VBATCashFlowProjection.JPG)
