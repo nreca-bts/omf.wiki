@@ -14,5 +14,7 @@ The OMF has an easy-to-use web frontend. You can run it yourself or use the free
 
 ### Example Screenshots
 
-![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/readme_DistributionFeeder.png)
-![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/readme_energyBalance.png)
+![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/readme_circuitEditor.png)
+![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/readme_distributionPower.png)
+![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/readme_financialModeling.png)
+![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/readme_transmissionPowerflow.png)
