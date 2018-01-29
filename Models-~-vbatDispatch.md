@@ -10,7 +10,6 @@ This file is a .csv file with 8760 points organized in a column. There are no co
 
 An example of a valid .csv:
 ```csv
-power
 1981
 1903
 1917
