@@ -26,15 +26,6 @@ to “0.155”. This corresponds to a 1.4 MW installation. Warning: Gridlab-D cr
 7. Save the feeder via the option in the Grid dropdown menu.
 8. Create a new solarEngineering model with this feeder.
 
-
-**XX Percent Distributed Solar**
-
-1. Open the newly imported Feeder in gridEdit. Using the grid dropdown menu, choose duplicate, and
-name the duplicated feeder.
-2. Using the edit dropdown menu, put <XX> in the input box there, and click go on the “solar at meters” option.  This number represents the number of meters with a typical residential rooftop solar array.
-3. Save the feeder.
-4. Create a new solarEngineering model with this feeder.
-
 Once you have a feeder with the desired solar systems on it, run the model.
 
 
