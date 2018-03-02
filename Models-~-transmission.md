@@ -16,24 +16,10 @@ The transmission feeder model can be modified in real-time using a graphical int
 
 ### Model Results
 
-**Total Loads and Losses**- Bar graph of total loads and losses with and without CVR on the feeder.
-
-**Powerflow at Substation**- Line graph comparing the amount of power being used by the feeder with and without CVR implemented during the simulation.
+**Power Voltage Map**- Graphical visualization of components and corresponding voltage levels on the feeder.
 
 ![cvrDynamic_Powerflow](images/cvrDynamic_Powerflow.jpg)
 
-**Voltages at All Meters**- Graph comparing the mean, minimum and maximum voltages at the feeder’s meters with and without CVR.
-
-**Regulator Tap Positions**- Shows regulator tap position every hour during the simulation.
+**Detailed Powerflow Results**- Tabular display of individual components and their Voltage, Reactive Power, and Real Power levels.
 
 ![cvrDynamic_Taps](images/cvrDynamic_Tap.jpg)
-
-**Capacitor Switch Positions**- Shows position of capacitor switches during the simulation.
-
-**Substation Voltages**- Shows the substation voltages of the feeder during the simulation.
-
-**Projected Savings from CVR by Month**- Table of savings from CVR.  Will display more months depending on the number of hours simulated.  Energy reduction is given as a negative value because the utility will be losing some revenue to decreased energy sales.
-
-![cvrDynamic_Savings](images/cvrDynamic_Savings.jpg)
-
-**Projected Savings from CVR over System Lifetime**- Uses the projected savings to forecast 30 years into the future total savings.
