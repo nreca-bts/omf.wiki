@@ -11,13 +11,14 @@
 	git clone https://github.com/dpinney/omf.git
 	```
 
-3. With your cmd or powershell application run as administrator, run the installation script in the omf directory:
+3. With your cmd or powershell application run as administrator, cd to the /omf/omf directory, and run the installation script:
 
 	```
+	cd omf
 	python install.py
 	```
 
-4. Test by starting the web server with ```python web.py``` in the omf/omf/directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
+4. Test by starting the web server with ```python web.py```. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
 ### Unix (apt-based) Installation Instructions
 
