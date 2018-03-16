@@ -31,43 +31,13 @@ Once you have a feeder with the desired solar systems on it, run the model.
 
 ### Model Results
 
-The model will output the results directly below the model inputs. The graphs can be dynamically zoomed in and out on the page. The outputs of the solarEngineering model are:
+The model will output the results directly below the model inputs. The graphs can be dynamically zoomed in and out on the page. The outputs of the resilientDist model are:
 
-Power Consumption from Transmission System- Chart showing the amount of power coming from the substation, distributed generation sources, and technical losses in watts.
+Design Solution - Describes the model's recommendations for component resiliency within the model.
+Scenario Solution - Describes the model's recommendations for line redundancy reduction. 
 
-![solarEngineering_PowerConsumption.png](images/solarEngineering_PowerConsumption.png)
+![resDistSolutionOutput.png](images/resDistSolutionOutput.png)
 
-Energy Balance- Graph of the total energy (in MWhs) by Source (where does it come from) and Destination (End use)
+Download Output Data - Gives users the option of downloading the outputs of the component binaries of the Resilient Distribution Model.
 
-![solarEngineering_EnergyBalance](images/solarEngineering_EnergyBalance.png)
-
-Regulator Tap Changes- Chart showing how the feeder’s taps change position over the simulation period.  If the model feeder does not include regulator taps then this graph will be hidden.
-
-![solarEngineering_RegTap](images/solarEngineering_RegTap.png)
-
-Cap Bank Activation- Graph showing which cap banks are active at what time.  If the model feeder does not include cap banks then this graph will be hidden.
-
-![solarEngineering_CapBank](images/solarEngineering_CapBank.png)
-
-Triplex Meter Voltages-Graph showing the minimum, mean, and max voltage values for the feeder during the simulation period.
-
-![solarEngineering_MeterVoltage](images/solarEngineering_MeterVoltage.png)
-
-System Voltage Map- Map of the feeder with the calculated voltage at each meter.
-
-![solarEngineering_VoltageMap](images/solarEngineering_VoltageMap.png)
-
-Irradiance- Graph of incoming solar power (global horizontal) in terms of watts/square foot calculated with TMY2 data.
-
-Other Climate Variables- Graph of the rainfall, wind speed, temperature, and snow depth for every day of the simulation based on TMY2 data.
-
-Study Details- Map showing location of the model simulation and table of model data.
-
-### GridLAB-D Solar Object Conversion
-
-GridLAB-D requires efficiency and area (sqft) ratings for its solar panel objects. Solar spec sheets report kW. To map from kW to the solar object's preferred inputs:
-
-```
-efficiency = 0.155
-area = 75 ft^2/kW
-```
+![resDistOutputDL.png](images/resDistOutputDL.png)
