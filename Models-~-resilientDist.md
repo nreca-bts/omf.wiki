@@ -32,6 +32,6 @@ Scenario Solution - Describes which of the components in the model were damaged 
 
 ![resDistSolutionOutput.png](images/resDistSolutionOutput.png)
 
-Download Output Data - Gives users the option of downloading the raw output from of the Resilient Distribution Model.
+Download Output Data - Gives users the option of downloading the raw outputs from the Resilient Distribution Model.
 
 ![resDistOutputDL.png](images/resDistOutputDL.png)
