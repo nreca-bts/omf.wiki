@@ -22,4 +22,4 @@ The transmission feeder model can be modified in real-time using a graphical int
 
 **Detailed Powerflow Results**- Tabular display of individual components and their Voltage, Reactive Power, and Real Power levels.
 
-![cvrDynamic_Taps](images/cvrDynamic_Tap.jpg)
+![transmissionPowerflowResults](images/transmissionPowerflowResults.jpg)
