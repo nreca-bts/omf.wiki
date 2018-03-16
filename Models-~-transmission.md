@@ -1,9 +1,9 @@
 ### Overview
-The transmission model calculates the expected powerflow voltage results per node on a given feeder circuit.  
+The transmission model calculates the expected powerflow voltage results per bus on a given transmission circuit. The underlying calculations are handled by [MATPOWER](http://www.pserc.cornell.edu/matpower/).
 
 ### Walkthrough
-The transmission feeder model can be modified in real-time using a graphical interface by pressing the green 'Open Editor' button to the right of the name.  Users are able to add, delete, relocate, or modify the information of each of the components.  Once the feeder has been changed to your requirements, the simulation can be further customized using the following inputs:
- 
+The transmission model can be modified in real-time using a graphical interface by pressing the green 'Open Editor' button to the right of the name. Users are able to add, delete, relocate, or modify the information of each of the components.  Once the feeder has been changed to your requirements, the simulation can be further customized using the following inputs:
+
 * Algorithm: The MATPOWER powerflow solver method. Can be set to NR (Newton Raphson), FDXB (Fast-Decoupled XB Version), FDBX (Fast-Decoupled BX Version) or GS (Gauss Seidel). These are the solution algorithms supported by MATPOWER.
 
 * Model: The powerflow formulation, set to AC or DC.
