@@ -34,6 +34,6 @@ Scenario Solution - Describes the model's recommendations for line redundancy re
 
 ![resDistSolutionOutput.png](images/resDistSolutionOutput.png)
 
-Download Output Data - Gives users the option of downloading the outputs of the component binaries of the Resilient Distribution Model.
+Download Output Data - Gives users the option of downloading the raw outputs of the component binaries of the Resilient Distribution Model.
 
 ![resDistOutputDL.png](images/resDistOutputDL.png)
