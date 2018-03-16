@@ -16,17 +16,13 @@ This is optional. You can start with a pre-imported feeder on omf.coop.
 
 **Modifying the Feeder**
 
-1. Open your Feeder in gridEdit. Using the grid dropdown menu, choose duplicate, and name the duplicated feeder.
-2. Select a node in the model that isn’t the substation.
-3. Add a meter via the add dropdown menu.
-4. Select the meter, then add an inverter to the meter.
-5. Select the inverter, then add a solar object to the inverter.
-6. With the solar object still selected, click edit, and set area to “105000 sf” and the efficiency
-to “0.155”. This corresponds to a 1.4 MW installation. Warning: Gridlab-D crashes and gives cryptic error messages if even a single variable is specified incorrectly. Type carefully.
-7. Save the feeder via the option in the Grid dropdown menu.
-8. Create a new solarEngineering model with this feeder.
+1. Open your Feeder in the feeder editor. Import a feeder using the 'File' dropdown or create a new feeder from scratch
+2. Add any desired components using the 'Add' dropdown menu.
+3. Modify any components by clicking on them then clicking the 'Edit' button that is located on the pop-up menu.
+4. Save the model using the 'File' dropdown menu.
+5. Exit the feeder editor.
 
-Once you have a feeder with the desired solar systems on it, run the model.
+Once you have a feeder with the desired systems on it, run the model.
 
 
 ### Model Results
