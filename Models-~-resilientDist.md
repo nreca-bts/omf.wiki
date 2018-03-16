@@ -2,7 +2,7 @@
 
 The Resilient Distribution model simulates the effect of weather hazards on the structure of an electrical distribution network.  Users are able to compare the results and cost of hardening various individual components with the integrity of the network.  The model uses General Fragility Model, GridlabD, and Resilient Distribution Tool as part of the data pipeline.
 
-![solarEngineering](images/solarEngineering_solarEngineeringFull.png)
+![resDistInputs](images/resDistInputs.png)
 
 ### How to Use the Model
 
