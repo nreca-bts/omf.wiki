@@ -18,8 +18,8 @@ The transmission feeder model can be modified in real-time using a graphical int
 
 **Power Voltage Map**- Graphical visualization of components and corresponding voltage levels on the feeder.
 
-![cvrDynamic_Powerflow](images/cvrDynamic_Powerflow.jpg)
+![transmissionPUMap](images/transmissionPUMap.jpg)
 
 **Detailed Powerflow Results**- Tabular display of individual components and their Voltage, Reactive Power, and Real Power levels.
 
-![cvrDynamic_Taps](images/cvrDynamic_Tap.jpg)
+![transmissionPowerflowResults](images/transmissionPowerflowResults.jpg)
