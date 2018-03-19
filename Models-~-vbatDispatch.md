@@ -34,7 +34,7 @@ An example of a valid .csv:
 ### Model Results
 **VBAT Energy Available & Demand Impact** - Shows an hourly breakdown of how much power(red), charge(purple), dispatched power(green), demand(grey), and demand with vbat dispatched(blue). Any area of the plot can be selected to zoom in. The zoom is reset by a button that appears on the upper right corner. By default dispatched power is toggled off. Any series can be toggled on/off by single clicking it's name.
 
-![EnergyAndDemand](images/VBATEnergyAndDemand.jpg)
+![EnergyAndDemand](images/VBATEnergyAndDemand.JPG)
 
 **Monthly Cost Comparison** - Shows a table of the monthly breakdown of the demand, energy, energy cost, demand charge, and total cost without and with VBAT. The last row is the savings generated from VBAT.
 
