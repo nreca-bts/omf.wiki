@@ -1,12 +1,13 @@
 ### Introduction
 The VBAT model calculates the energy potential for thermal loads, an energy demand, and temperature settings. It returns the financial viability of using VBAT based on financial parameters. The results are outputed in three parts: the first, the _VBAT Energy Available & Demand Impact_, shows a range of how much power could be saved over a year long period, the state of charge of the virtual battery, the unadulterated demand, demand after vbat reductions to achieve monthly peak shaving, and power actually dispatched; the second, _Monthly Cost Comparison_, shows a breakdown of demand, energy, energy cost, demand charge, total cost, and savings on a monthly basis to compare cost and performance of the system without and with VBAT; the third, _Cash Flow Projection_ shows the yearly cashflows as well as the overall balance.
+
 ### Walkthrough
 The model requires the user to select the load type. Each load type loads a set of default values as well as the number of devices, which can both be adjusted. Default values for the temperature settings are automatically loaded based on the device used, but can be changed. The next six parameters are for the financial analysis.
 
 ![VBAT_inputs](images/VBATinputs.jpg)
 
 ##### Demand File CSV Format
-This file is a .csv file with 8760 points organized in a column. There are no column(s) titles, and no timestamps.
+This file is a .csv file with 8760 hourly demand values in kW in a single column. Do not add a column title.
 
 An example of a valid .csv:
 ```csv
@@ -19,7 +20,7 @@ An example of a valid .csv:
 ```
 
 ##### Temperature Curve File CSV Format
-This file is a .csv file with 8760 points organized in a column. There are no column(s) titles, and no timestamps.
+This file is a .csv file with 8760 hourly temperature measurements in Celsius in a single column. Do not add a column title.
 
 An example of a valid .csv:
 ```csv
