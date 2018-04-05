@@ -5,14 +5,13 @@ This model takes in historical demand data (hourly for a year) and calculates wh
 ### Walkthrough
 
 1. Fill in the inputs that are blank. The rest are reasonable defaults. You can change them if you want.
-2. The demand curve file must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have 2 columns named "timestamp" and "power". The timestamp values must be **ISO-8601** formatted values. The power values must be integer substation demand measurements in **kW**. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
+2. The demand curve file must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have 1 column with no title. The power values must be integer substation demand measurements in **kW**. The power values must be a full year of data with measurements every 1 hour. There should be a total of 8760 rows in a single column.
 
 ```csv
-timestamp,power
-01/01/2013 00:00:00,1981
-01/01/2013 01:00:00,1903
-... [8761 rows total] ...
-12/31/2013 23:00:00,1921
+1981
+1903
+... [8760 rows total] ...
+1921
 ```
 
 If you would like to just try out the model, [an example demand file is available here](./images/demandExampleWinterPeak.csv).
