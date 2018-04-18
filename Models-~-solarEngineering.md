@@ -1,12 +1,13 @@
 ### Introduction
 
-The Solar Engineering model shows users the technical system impacts of solar on a feeder including DG power generated, regulator tap changes, capacitor activation, and meter voltages.  Solar Engineering uses Grid-Lab D as the background engine to calculate these outputs.  Before running this model, be sure that the feeder has solar modeled on it already.  Modifying an existing feeder to simulate solar systems can be done through the feeder editor (steps described below).
+The Solar Engineering model shows users the technical system impacts of solar on a feeder including the amount of distributed power generated, regulator tap changes, capacitor activation, and meter voltages. Solar Engineering uses GridLAB-D as the engine to calculate these outputs. Before running this model, be sure that the feeder you are using has solar modeled on it already.  Modifying an existing feeder to simulate solar systems can be done through the feeder editor (steps described below).
 
 ![solarEngineering](images/solarEngineering_solarEngineeringFull.png)
 
 ### How to Use the Model
 
-There are relatively few inputs for this model.  The user only needs to enter a model name, the feeder (select by drop-down), climate, simulation length, and simulation start date.  The most important input is the feeder and the model results are dictated by solar system/s on the feeder.   For general Feeder Editing information go to ((wiki link to feeder editing walkthrough)), keep reading here for a specific guide on editing feeders for solar:
+There are relatively few inputs for this model.  The user only needs to enter a model name, the feeder (select by drop-down), location for weather data, simulation length, and simulation start date. The most important input is the feeder, and the model results are dictated by solar system/s on the feeder. For general feeder editing information go to ((wiki link to feeder editing walkthrough)), keep reading here for a specific guide on editing feeders for solar:
+
 **Getting the Feeder Imported**
 This is optional. You can start with a pre-imported feeder on omf.coop.
 
