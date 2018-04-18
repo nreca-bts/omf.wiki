@@ -1,14 +1,17 @@
 ### Introduction
 
-The Solar Engineering model shows users the technical system impacts of solar on a feeder including the amount of distributed power generated, regulator tap changes, capacitor activation, and meter voltages. Solar Engineering uses GridLAB-D as the engine to calculate these outputs. Before running this model, be sure that the feeder you are using has solar modeled on it already.  Modifying an existing feeder to simulate solar systems can be done through the feeder editor (steps described below).
+The Solar Engineering model calculates the technical system impacts of solar on a feeder including the amount of distributed power generated, regulator tap changes, capacitor activation, current flows, and meter voltages. Solar Engineering uses GridLAB-D as the engine to calculate these outputs.
+
+You can [try the model on omf.coop](https://omf.coop/newModel/solarEngineering/linkedFromWiki) by following that link.
 
 ![solarEngineering](images/solarEngineering_solarEngineeringFull.png)
 
 ### How to Use the Model
 
-There are relatively few inputs for this model.  The user only needs to enter a model name, the feeder (select by drop-down), location for weather data, simulation length, and simulation start date. The most important input is the feeder, and the model results are dictated by solar system/s on the feeder. For general feeder editing information go to ((wiki link to feeder editing walkthrough)), keep reading here for a specific guide on editing feeders for solar:
+Before running this model, be sure that the feeder you are using has solar modeled on it already. Modifying an existing feeder to simulate solar systems can be done through the feeder editor (steps described below). There are relatively few inputs for this model. The user only needs to enter a model name, the feeder, location for weather data, simulation length, and simulation start date. The most important input is the feeder, and the model results are dictated by solar system(s) on the feeder. For general feeder editing information go to the [gridEdit wiki article](https://github.com/dpinney/omf/wiki/Tools-~-gridEdit), or keep reading here for a specific guide on editing feeders for solar:
 
 **Getting the Feeder Imported**
+
 This is optional. You can start with a pre-imported feeder on omf.coop.
 
 1. Get the Windmil .std and .seq files for your feeder.
@@ -18,7 +21,6 @@ This is optional. You can start with a pre-imported feeder on omf.coop.
 1. In the edit menu dropdown, choose “Static Loads to Houses”.
 1. Save the feeder using the command in the grid dropdown menu.
 1. Use either the Substation 1.4 MW template or the XX Percent Solar Template to simulate different types of solar systems.
-
 
 **Substation 1.4 MW Template System (SUNDA Design)**
 
@@ -32,8 +34,7 @@ to “0.155”. This corresponds to a 1.4 MW installation. Warning: Gridlab-D cr
 7. Save the feeder via the option in the Grid dropdown menu.
 8. Create a new solarEngineering model with this feeder.
 
-
-**XX Percent Distributed Solar**
+**X% Distributed Solar**
 
 1. Open the newly imported Feeder in gridEdit. Using the grid dropdown menu, choose duplicate, and
 name the duplicated feeder.
@@ -42,7 +43,6 @@ name the duplicated feeder.
 4. Create a new solarEngineering model with this feeder.
 
 Once you have a feeder with the desired solar systems on it, run the model.
-
 
 ### Model Results
 
