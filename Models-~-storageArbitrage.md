@@ -6,6 +6,8 @@ The storageArbitrage model calculates the costs and benefits of using energy sto
 
 The model requires the energy storage system’s technical specifications and cost, market characteristics (Demand Charge and Electricity Cost), and Price curve data for one year in a .csv file.
 
+When the value entered in the Price Threshold for Discharge input is reached or exceeded in the price curve data, the model discharges the battery. Similarly, when the price drops below the Price Threshold for Charge input, the model charges the battery.
+
 ##### Demand File CSV Format
 
 The demand file must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have 1 columns for power values. The power values must be hourly integer substation demand measurements in **kW** for every hour of one year.The result should be 1 column of 8760 rows.
