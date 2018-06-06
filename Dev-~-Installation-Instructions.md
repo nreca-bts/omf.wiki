@@ -5,6 +5,7 @@
 1. Some requirements need to be installed before running the OMF installation script.
 	* [git](https://www.git-scm.com/download/win)
 	* [Chocolatey](https://chocolatey.org/install)
+	* [VCPython27](https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 
 2. Get the OMF source with git:
 	```
