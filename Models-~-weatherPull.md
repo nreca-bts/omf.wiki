@@ -7,5 +7,5 @@ There are four parameters required to run this model. The first is a drop down l
 Note: there may not be any data available for certain years, stations, or weather parameters. If this is the case try a different parameter, nearby station, year, or source to find data close to what you are looking for.
 
 ### Useful Links
-Iowa State University's Iowa Environmental [Mesonet](https://mesonet.agron.iastate.edu/request/download.phtml?network=MD_ASOS)
-NOAA's USCRN hourly [dataset](https://www1.ncdc.noaa.gov/pub/data/uscrn/products/hourly02/) and [readme](https://www1.ncdc.noaa.gov/pub/data/uscrn/products/hourly02/README.txt)
+* Iowa State University's Iowa Environmental [Mesonet](https://mesonet.agron.iastate.edu/request/download.phtml?network=MD_ASOS)
+* NOAA's USCRN hourly [dataset](https://www1.ncdc.noaa.gov/pub/data/uscrn/products/hourly02/) and [readme](https://www1.ncdc.noaa.gov/pub/data/uscrn/products/hourly02/README.txt)
