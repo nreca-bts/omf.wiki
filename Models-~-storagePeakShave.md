@@ -28,23 +28,23 @@ An example of a valid .csv:
 If you would like to just try out the model, [an example demand file is available here](./images/demandExampleWinterPeak.csv).
 ##### Custom Dispatch Strategy File CSV Format
 
-The custom dispatch strategy must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have two columns named "timestamp" and "dispatch". The dispatch column must be either a 1 or 0, 1 when the battery should dispatch and 0 when the battery should not dispatch. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
+The custom dispatch strategy must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have ones column named "dispatch". The dispatch column must be either a 1 or 0, 1 when the battery should dispatch and 0 when the battery should not dispatch. The time stamps must be a full year of data with measurements every 1 hour. The result should be 8761 rows.
 
 An example of a valid .csv:
 ```csv
 timestamp,dispatch
-01/01/2011 00:00:00,0
-01/01/2011 01:00:00,0
-01/01/2011 02:00:00,0
+0
+0
+0
 ...
-02/10/2011 07:00:00,1
-02/10/2011 08:00:00,1
-02/10/2011 09:00:00,1
-02/10/2011 10:00:00,1
-02/10/2011 11:00:00,0
+1
+1
+1
+1
+0
 ...
 ```
-If it is assumed that on 2/10/2011 between 7am and 10am will be peak hours the user should put 1's during those hours. This file shows multiple hours of 'dispatch' to ensure charging the batteries during peak hours is avoided.
+If it is assumed that (for example) on 2/10/2011 between 7am and 10am will be peak hours the user should put 1's during those hours. This file shows multiple hours of 'dispatch' to ensure charging the batteries during peak hours is avoided.
 
 ### Model Results
 
