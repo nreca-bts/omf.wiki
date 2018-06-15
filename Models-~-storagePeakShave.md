@@ -32,7 +32,7 @@ The custom dispatch strategy must be a comma separated value file (.csv). Micros
 
 An example of a valid .csv:
 ```csv
-timestamp,dispatch
+dispatch
 0
 0
 0
