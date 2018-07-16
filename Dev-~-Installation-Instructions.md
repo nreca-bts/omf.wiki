@@ -22,11 +22,9 @@
 
 ### Unix (apt-based) Installation Instructions
 
-0. Make sure you have Python 2.7.1 or later.
-
 1. Install the pre-requisite packages:
 	```
-	sudo apt-get install git
+	sudo apt-get install git python
 	```
 
 2. Get the OMF source with git:
