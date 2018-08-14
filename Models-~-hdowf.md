@@ -24,7 +24,7 @@ For certain specific edge cases this forecasting method does not work. In these 
 **Data Forecasted Plot**
 This plot shows a year long graph of the actual data that the user input and in blue the forecasted data.
 
-![hdowf_outputs](images/hdowf.jpg)
+![hdowf_outputs](images/hdowf.JPG)
 
 **Mean Absolute Error (MAE)**
 This metric is shown to indicate what the error is throughout the year. Note: The hours for which the forecasted demand is set to 0 are included in this calculation.
