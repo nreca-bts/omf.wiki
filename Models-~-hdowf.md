@@ -21,10 +21,10 @@ An example of a valid .csv:
 For certain specific edge cases this forecasting method does not work. In these cases the projected values sometimes exceed the historical peak by two times or are very low. To maintain this erroneous behavior, users can set upper and lower bounds where all of the values outside of those bounds will be set to 0.
 
 ### Model Results
-**Data Forecasted Plot**
+**Data Forecasted Plot** -
 This plot shows a year long graph of the actual data that the user input and in blue the forecasted data.
 
 ![hdowf_outputs](images/hdowf.JPG)
 
-**Mean Absolute Error (MAE)**
+**Mean Absolute Error (MAE)** -
 This metric is shown to indicate what the error is throughout the year. Note: The hours for which the forecasted demand is set to 0 are included in this calculation.
