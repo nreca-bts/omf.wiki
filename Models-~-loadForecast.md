@@ -1,6 +1,6 @@
 ### Introduction
 
-The Hourly Day Of Week Forecasting (hdowf) model takes the forecasted temperature, time, and day of week, to do a linear regression for the last four weeks to predict the next week's demand.
+The Hourly Day Of Week Forecasting (shortened loadForecast) model takes the forecasted temperature, time, and day of week, to do a linear regression for the last four weeks to predict the next week's demand.
 
 ### Walkthrough
 The model requires a .csv file containing historical demand and temperature as well as upper and lower bounds which are set as constraints to limit highly unlikely projected values.
