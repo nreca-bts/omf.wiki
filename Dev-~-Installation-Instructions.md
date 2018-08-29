@@ -35,7 +35,7 @@
 3. Run the installation script in the omf directory
 
 	```
-	python install.py 
+	sudo python install.py 
 	```
 
 4. Test by starting the web server with `python web.py` in the omf directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
@@ -57,7 +57,7 @@
 3. Run the installation script in the omf directory
 
 	```
-	python install.py 
+	sudo python install.py 
 	```
 4. Test by starting the web server with `python web.py` in the omf directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
