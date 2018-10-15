@@ -26,23 +26,23 @@ An example of a valid .csv:
 ```
 
 If you would like to just try out the model, [an example demand file is available here](./images/demandExampleWinterPeak.csv).
+
 ##### Custom Dispatch Strategy File CSV Format
 
 The custom dispatch strategy must be a comma separated value file (.csv). Microsoft Excel can output this format. It must have one column. The column values must be either a 1 or 0, 1 when the battery should dispatch and 0 when the battery should not dispatch. The time stamps must be a full year of data with measurements every 1 hour. The result should be 1 column with 8760 rows.
 
 An example of a valid .csv:
 ```csv
-\0
 0
 0
-...
-1
-1
-1
 1
 0
+1
+1
+1
 ...
 ```
+
 If it is assumed that (for example) on 2/10/2011 between 7am and 10am will be peak hours the user should put 1's during those hours. This file shows multiple hours of 'dispatch' to ensure charging the batteries during peak hours is avoided.
 
 ### Model Results
@@ -51,11 +51,9 @@ If it is assumed that (for example) on 2/10/2011 between 7am and 10am will be pe
 
 ![energyStorageMonth](images/energyStorage_MonthlyCost.jpg)
 
-
 **Demand Before and After Storage** is a graph showing the system’s demand with and without the energy storage system operating.
 
 ![energyStorageDemand](images/energyStorage_DemandGraph.jpg)
-
 
 **Cash Flow** is a visual reference for the value of the ESS.   The net benefits are calculated on an annual basis while the cumulative return takes into account the entire lifetime of the system.
 
