@@ -1,6 +1,6 @@
 ### Windows Installation Instructions
 
-0. Install the 32-bit version of [Python 2.7.13](https://www.python.org/downloads/). Make sure you select the one optional installation component that adds Python to the path.
+0. Install the 32-bit version of [Python 2.7.13 or later](https://www.python.org/downloads/). Make sure you select the one optional installation component that adds Python to the path.
 
 1. Some requirements need to be installed before running the OMF installation script.
 	* [git](https://www.git-scm.com/download/win)
@@ -62,7 +62,7 @@
 4. Test by starting the web server with `python web.py` in the omf directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
 
 ### Mac OS X Installation Instructions
-*These installation instructions are not thoroughly tested, please reach out to us if you run into any issues and we will walk you through the installation and improve our install script.
+
 1. Some requirements need to be installed before running the OMF installation script.
 	* [git](https://git-scm.com/download/mac)
 
