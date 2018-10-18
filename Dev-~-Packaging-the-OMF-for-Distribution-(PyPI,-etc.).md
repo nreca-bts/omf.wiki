@@ -1,7 +1,6 @@
 ### A quick instructions:
 
-1. A proper layout of omf project
-	A proper layout of omf is suggested for packaging distribution.
+1. A proper layout of omf is suggested for packaging distribution.
 
 	```bash
 	│
