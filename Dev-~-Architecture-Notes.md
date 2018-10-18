@@ -33,7 +33,7 @@ longDict = {
 
 **/omf/data/** - All the OMF data used for testing. Feeders, users, weather, saved model results, etc., etc. In the omf.coop production system, this data is kept on a database. Each data objects is a json file.
 
-**/omf/reports/** - Each report takes model output data and turn it into charts and graphs. The html files are templates for rendering via the matching .py.
+**/omf/reports/** - Each report takes model output data and turns it into charts and graphs. The html files are templates for rendering via the matching .py.
 
 **/omf/running/** - Directory for writing temporary files that processes need. When we run Gridlab, for example, each run gets its own directory in here. After the execution is complete, if there are no errors, we persist the results we need to disk/database and then delete the working directory.
 
