@@ -52,3 +52,11 @@ When preparing a Milsoft WindMil model of a feeder for export to NRECA’s Open 
 5. Check phase load balance & consider using Load Balance analysis if unbalance is greater than 10%
 
 The model export should then be run using the options described above in the [ASCII Format Import](#ascii-format-import) section.
+
+### Transforming to Latitude and Longitude Coordinates.
+
+Windmil models usually have their components located in the state plane coordinate system. To translate to latitude and longitude for mapping:
+
+1. Find the state plane your model is using by going to Preferences > Choose Coordinate System and note the zone.
+2. In the OMF source code, omf.geo.shortToEpsg will let you translate between the zone and the corresponding EPSG code.
+3. You can use the EPSG code to translate the coordinate system via omf.milToGridlab.mapFeetToLatLon
