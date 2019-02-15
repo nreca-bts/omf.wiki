@@ -67,10 +67,11 @@ For a complete review of parameters that can be specified for `peakSize`,  `peak
 
 
 ### Model Results
-**Data Forecasted Plot** -
-This plot shows a year long graph of the actual data that the user input and in blue the forecasted data.
 
-![hdowf_outputs](images/hdowf.JPG)
+Hourly Day of Week Forecasted Plot - This plot shows a graph of the actual data that the user input and in blue the forecasted data using the Hourly Day of Week Forecast.
 
-**Mean Absolute Error (MAE)** -
-This metric is shown to indicate what the error is throughout the year. Note: The hours for which the forecasted demand is set to 0 are included in this calculation.
+Mean Absolute Error (MAE) - This metric is shown to indicate what the error is throughout the year for the Hourly Day of Week Forecast. Note: The hours for which the forecasted demand is set to 0 are included in this calculation.
+
+Daily Peak Demand Forecasted Plot - This plot shows a graph of the actual data that the user input and in blue the forecasted peak demand at the forecasted time for each day.
+
+Prophet Forecasted Plot - This plot shows a graph of the actual data that the user input and in blue the forecasted data using the Prophet Forecast.
