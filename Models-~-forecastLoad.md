@@ -72,6 +72,12 @@ Hourly Day of Week Forecasted Plot - This plot shows a graph of the actual data 
 
 Mean Absolute Error (MAE) - This metric is shown to indicate what the error is throughout the year for the Hourly Day of Week Forecast. Note: The hours for which the forecasted demand is set to 0 are included in this calculation.
 
+![](https://raw.githubusercontent.com/kilofarad/omf/41d3b95d6bc06aad299515b3b7d5eb1c1e6752e2/hourlyDayofWeek.png)
+
 Daily Peak Demand Forecasted Plot - This plot shows a graph of the actual data that the user input and in blue the forecasted peak demand at the forecasted time for each day.
 
+![](https://raw.githubusercontent.com/kilofarad/omf/41d3b95d6bc06aad299515b3b7d5eb1c1e6752e2/dailyPeakDemand.png)
+
 Prophet Forecasted Plot - This plot shows a graph of the actual data that the user input and in blue the forecasted data using the Prophet Forecast.
+
+![](https://raw.githubusercontent.com/kilofarad/omf/41d3b95d6bc06aad299515b3b7d5eb1c1e6752e2/prophet.png)
