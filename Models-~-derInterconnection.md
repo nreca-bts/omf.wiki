@@ -5,6 +5,8 @@ The DE Interconnection model carries out the key modelling and analysis steps in
 
 # Walkthrough 
 The inputs to the model are used to identify the locations at which to induce faults, as well as the conditions under which to perform the analysis. The pre-assigned values in the inputs are default values that are expected to be updated by the user. The Olin Barre Geo Modified DER public feeder has been setup to run with this model, but the user can utilize their own model if they choose.
+
+![inputs](./images/derInterconnection_modelInput.png)
  
 Once a feeder has been selected, the user must identify the added DER in the feeder with respect to which the analysis will be run, and copy its name property from the editor to the **Added System Name** input box. Similarly, the user must identify the transformer and the fuse for the added DER and populate the **Generation Step-up Transformer Name** and the **Generation Breaker Name** inputs respectively. 
 
@@ -25,26 +27,47 @@ The **Peak Load** and **Min load** file upload options allow the user to provide
 The Load Flow Analysis radio buttons determine the scenario for which the load flow plots will be generated.
 
 # Model Results
+
+![load flow plots](./images/derInterconnection_loadFlowPlots.png)
+
 **Load Flow Analysis:** A visualization of Voltage, Current, and Thermal Loading values under all combinations of the DER (on/off) and load type(peak/min) settings, as well as the Flicker values under the two load types. The user can toggle between the load flow scenarios using the radio buttons, and toggle between visualizations by clicking on the tabs corresponding to the desired property.
+
+![max and min volts](./images/derInterconnection_maxMinVolts.png)
 
 **Maximum and Minimum Voltages:** Max and Min voltages as well as the corresponding location under all four DER and Load combinations.
 
+![max flicker](./images/derInterconnection_maxFlicker.png)
+
 **Maximum Voltage Flicker when DER is turned off:** Max flicker and flicker location under the 2 different loads. Flicker is computed as 100*(1-(DER off volts/DER on volts)).
+
+![volt table](./images/derInterconnection_volts.png)
 
 **Voltage Values:** Voltage values at every node in the feeder under all four DER and Load combinations. Percent change reflects the change from the nominal value as a percent of the nominal value. Voltage values non-compliant with ANSI C84.1 Range A Service voltages are displayed in red.
 
+![flicker table](./images/derInterconnection_flicker.png)
+
 **Voltage Flicker when DER is turned off:** Voltage flicker at every node in the feeder under the two load conditions. Flicker is computed as 100*(1-(DER off volts/DER on volts)). Negative values mean the voltage when the DER was turned off were higher than when the DER was on. Flicker values greater than or equal to the input **Max Voltage Flicker** are displayed in red.
+
+![thermal loading table](./images/derInterconnection_thermal.png)
 
 **Thermal Loading:** Thermal Loading at each link in the feeder under all four DER and Load combinations. Values greater than or equal to the input **Max Thermal Loading** are displayed in red.
 
+![regulator power flow table](./images/derInterconnection_reversePowerFlow.png)
+
 **Regulator Power Flow:** Power flow values at each regulator in the feeder under all four DER and Load combinations. Regulators with reverse power flow are displayed in red.
+
+![tap changes table](./images/derInterconnection_tapChanges.png)
 
 **Tap Changes:** Tap positions for each regulator under all four DER and Load combinations as well as the difference in position between DER on and DER off scenarios. Difference greater than or equal to the input **Max Tap Position Difference** are displayed in red.
 
+![short circuit tables](./images/derInterconnection_shortCircuit.png)
+
 **Short Circuit Analysis:** Fault are induced, and current values are measured, at the user provided **Generation Step-up Transformer Name** and the **Generation Breaker Name** under all four DER and Load combinations for all 3 Single line-to-ground faults (SLG) and the triple line-to-ground faults (TLG) as well as the difference in current values between the DER on and DER off scenarios. 
+
+![fault current table](./images/derInterconnection_faultCurrent.png)
 
 **Fault Current Violations with DER On:** Fault current values at every link in the feeder under both load conditions with the DER on for all 3 Single line-to-ground faults (SLG) and the triple line-to-ground faults (TLG) as well as the percent change in pre-fault and post-fault conditions. Faults are induced at the user provided **Generation Step-up Transformer Name** and the **Generation Breaker Name**. Fault current percent changes greater than or equal to the user provided input **Max Fault Current Difference** are displayed in red. 
 
+![fault volts at POI table](./images/derInterconnection_groundingScreening.png)
+
 **Effective Grounding Screening:** Fault voltage values at the point of interconnection for the DER under all four DER and Load combinations on for all 3 Single line-to-ground faults (SLG) and the triple line-to-ground faults (TLG) as well as the percent change in pre-fault and post-fault conditions. Faults are induced at the user provided **Generation Step-up Transformer**. Fault current percent changes greater than or equal to the user provided input **Max Fault Voltage at POI** are displayed in red. 
-
-
