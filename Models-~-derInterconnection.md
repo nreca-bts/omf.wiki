@@ -1,7 +1,5 @@
-_Note: reference images coming soon_
-
 # Overview
-The DE Interconnection model carries out the key modelling and analysis steps involved in a DER impact study including Load Flow computations, Short Circuit Analysis, and Effective Grounding Screenings. This analysis is presented in a static point-of-view of a 24hr simulation period, and not as a time series analysis.
+The Distributed Energy Resource (DER) Interconnection model carries out the key modelling and analysis steps involved in a DER impact study including Load Flow computations, Short Circuit Analysis, and Effective Grounding Screenings. This analysis is presented in a static point-of-view of a 24hr simulation period, and not as a time series analysis.
 
 # Walkthrough 
 The inputs to the model are used to identify the locations at which to induce faults, as well as the conditions under which to perform the analysis. The pre-assigned values in the inputs are default values that are expected to be updated by the user. The Olin Barre Geo Modified DER public feeder has been setup to run with this model, but the user can utilize their own model if they choose.
@@ -10,7 +8,7 @@ The inputs to the model are used to identify the locations at which to induce fa
  
 Once a feeder has been selected, the user must identify the added DER in the feeder with respect to which the analysis will be run, and copy its name property from the editor to the **Added System Name** input box. Similarly, the user must identify the transformer and the fuse for the added DER and populate the **Generation Step-up Transformer Name** and the **Generation Breaker Name** inputs respectively. 
 
-The **Added System Insolation** input is a value between 0 and 1000 that represents the solar insolation at the added DER; values greater than 1000 will be converted to 1000 and values lower than 0 will be converted to 0. 
+The **Added System Insolation** input is a value between 0 and 1000 that represents the solar insolation at the added DER; values greater than 1000 will be converted to 1000 and values lower than 0 will be converted to 0. The default value of 30 W/sf (~7 KWh/m2/day) is a slight overestimation of the highest solar insolation in the US for an average year. We encourage the user to experiment with values they think are suitable for their feeder; a good reference for insolation values in the US can be found [here](https://www.nrel.gov/gis/solar.html). The reference provides values in units of KWh/m2/day which can be converted to W/sf by multiplying by a thousand and dividing by 24 to get W/m2, and the dividing by 10.764 to get W/sf. For example 7 Kwh/m2/day = 291.67 W/m2 = 27.10 W/sf.
 
 The **Max Thermal Loading** input is the percentage of current above which values will be highlighted as violations in the results. 
 
@@ -22,7 +20,7 @@ The **Max Thermal Loading** input is the percentage of current above which value
 
 **Max Fault Voltage at POI** is the post-fault voltage as a percentage of the pre-fault voltage above which measured values will be highlighted as violations. 
 
-The **Peak Load** and **Min load** file upload options allow the user to provide csv files such that each row contains a node name and load value separated by commas to be used to perform the analysis. If a file is not provided, the peak load value will be determined from the provided feeder and the min load value will be calculated as (peak load / 3) + noise, where noise is a uniformly sample value between +- 10% of the peak load value. 
+The **Peak Load** and **Min load** file upload options allow the user to provide csv files such that each row in the file contains the key of a node in the .omd file followed by a comma and the corresponding load value for the given node. If a file is not provided, the peak load value will be determined from the provided feeder and the min load value will be calculated as (peak load / 3) + noise, where noise is a uniformly sample value between +- 10% of the peak load value. 
 
 The Load Flow Analysis radio buttons determine the scenario for which the load flow plots will be generated.
 
