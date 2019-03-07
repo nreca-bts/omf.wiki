@@ -3,7 +3,7 @@ Every .py file shall define a _tests() function. When that file is executed from
 
 To run all the tests in the project, ```python /omf/omf/runAllTests.py```
 
-#### Coding Style Guide
+## Coding Style Guide
 
 1. Spaces or tabs? Tabs.
 2. Single quotes or double? Single.
