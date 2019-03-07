@@ -27,32 +27,22 @@ longDict = {
     'end':6 }
 ```
 
-## Library Overview
+## System Architecture
 
-**/omf/calibration/** - Code for calibrating load models on feeders to SCADA data.
+**/omf/** - Packaging and installation files.
 
-**/omf/data/** - All the OMF data used for testing. Feeders, users, weather, saved model results, etc., etc. In the omf.coop production system, this data is kept on a database. Each data objects is a json file.
-
-**/omf/reports/** - Each report takes model output data and turns it into charts and graphs. The html files are templates for rendering via the matching .py.
-
-**/omf/running/** - Directory for writing temporary files that processes need. When we run Gridlab, for example, each run gets its own directory in here. After the execution is complete, if there are no errors, we persist the results we need to disk/database and then delete the working directory.
-
-**/omf/scratch/** - Prototypes and tests for future development.
-
-**/omf/solvers/** - Python libraries to execute different models. As on 1 Jan 2014 includes NREL's SAM and Gridlab-D. We also keep binaries for the models in here so we know exactly what code we executed to get what results.
-
-**/omf/static/** - Static resources for our web app: images, icons, css, etc.
-
-**/omf/studies/** - Each study module defines user inputs and expected outputs for simulating a certain kind of  behavior. So, for example, there's gridlabd.py that contains functions for specifying things needed from the user, setting up gridlab runs for the solver library, getting that into a glm with the right objects, and turning the output from the resulting bunch of .csv files on disk into clean data for the reporting modules.
-
-**/omf/templates/** - HTML templates that are rendered by the web server to provide the web interface.
-
-**/omf/uploads/** - User uploads stored here until they get put into the database.
-
-**/omf/feeder.py** - Code for creating in-memory representations of feeders. Heavily influenced by Gridlab GLM format. Can manipulate feeder objects, graph them, etc.
-
-**/omf/milToGridlab.py** - Converts a pair of Milsoft Windmil .seq and .std files into a feeder object.
+**/omf/omf/** - Libraries used across multiple modules. Weather, geospatial, load modeling, forecasting, circuit conversion, etc.
 
 **/omf/web.py** - The web server code. Each function maps a url (e.g. omf.coop/listAnalayses) to python code that generates the result.
 
-**/omf/work.py** - Code for sending jobs to the queue so they can be picked up by servers in our production cluster at omf.coop. Also has a mode for running all jobs locally for testing during development.
+**/omf/omf/templates** - HTML templates for shared interfaces e.g. the home screen, the login screen, the circuit editor.
+
+**/omf/omf/static** - Static files served by the web server, test files, CSS, and javascript libraries.
+
+**/omf/solvers/** - Python libraries to execute different models. As on 7 Mar 2019 includes NREL's SAM, PNNL's Gridlab-D, Cornell's MATPOWER, and 6 other lesser-known solvers. We also keep binaries for the models in here so we know exactly what code we executed to get what results.
+
+**/omf/scratch/** - Prototypes and tests for future development.
+
+**/omf/data/** - The main OMF data store. Feeders, users, weather, saved model results, etc., etc. Each data objects is typically a .json file.
+
+**/omf/models/** - Code for each of the models built on top of the framework. Each model is defined in a pair of files: one .html for the frontend, and one .py for the backend.
