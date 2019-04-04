@@ -8,6 +8,8 @@ The Daily Peak Demand model uses forecasted temperature and previous day's deman
 
 The Prophet Forecaster uses only historical demand and date to predict future demand.  
 
+More on the Neural Network model can be read [here](https://towardsdatascience.com/using-neural-nets-to-predict-tomorrows-electric-consumption-cc1ae3ae7cc2).
+
 ### Walkthrough
 The model requires a .csv file containing historical demand and temperature as well as upper and lower bounds which are set as constraints to limit highly unlikely projected values.
 
