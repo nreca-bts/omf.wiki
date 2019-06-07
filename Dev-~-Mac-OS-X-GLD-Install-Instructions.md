@@ -1,6 +1,6 @@
 # GridLAB-D Installation for OS X
 
-In OS X El Capitan, System Integrity Protection prevents any attempts to install GridLAB-D (latest version 3.2.0) using the official dmg. A successful workaround is to manually extract the files from the dmg and move them into the appropriate local directories.
+In OS X El Capitan and later, System Integrity Protection prevents any attempts to install GridLAB-D (latest version 4.0.0) using the official dmg. A successful workaround is to manually extract the files from the dmg and move them into the appropriate local directories.
 
 ## Extracting files from official GridLAB-D .dmg
 
