@@ -7,8 +7,8 @@ In coordination with the Pacific Northwest National Laboratory (PNNL), the OMF h
 #### Input CSV
 Requires 8760 rows with the following columns (It is important to name the columns properly. They are case sensitive.)
 * "Load (kW)": Demand curve in kW
-* "Reg-dn Price ($/kWh)": Hourly regulation down pricing in dollars per kWh
-* "Reg-up Price ($/kWh)": Hourly regulation up pricing in dollars per kWh
+* "Reg-dn Price ($/MW)": Hourly regulation down pricing in dollars per kWh
+* "Reg-up Price ($/MW)": Hourly regulation up pricing in dollars per kWh
 
 #### Temperature Curve
 An 8760 temperature curve in degrees Celcius. Include no header.
