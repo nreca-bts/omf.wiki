@@ -1,5 +1,5 @@
 # Overview
-The Disaggregation model breaks down provided power consumptions data from a given meter into the constituent appliances. This models relies on traiing data to make accurate predicitons and returns both an overall appliance level disaggreagation and a disaggregation over time.
+The Disaggregation model breaks down provided power consumption data from a given meter into the constituent appliances. This models relies on traiing data to make accurate predicitons and returns both an overall appliance level disaggreagation and a disaggregation over time.
 
 # Model Inputs 
 The inputs to the model are related to the training and test sets, as well as the algorithm to use for the analysis
