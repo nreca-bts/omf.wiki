@@ -2,7 +2,7 @@
 
 This model identifies the phase of AMI meters based on voltage correlation with the substation.
 
-The model is based on code and results developed by [Jeremy Keen](https://www.linkedin.com/in/jeremy-keen-71765125/). Those results are expansions of earlier results by Tom Short [Short](#short).
+The model is based on code and results developed by [Jeremy Keen](https://www.linkedin.com/in/jeremy-keen-71765125/). Those results are expansions of earlier results by Tom Short [[Short]](#short).
 
 ## Details
 
