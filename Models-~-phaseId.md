@@ -4,9 +4,9 @@ This model identifies the phase of AMI meters based on voltage correlation with 
 
 The model is based on code and results developed by [Jeremy Keen](https://www.linkedin.com/in/jeremy-keen-71765125/). Those results are expansions of earlier results by Tom Short [[Short]](#short).
 
-## Details
+## Input Format
 
-Additional documentation coming soon.
+The substation meter data must conform to [this format](https://github.com/dpinney/omf/blob/master/omf/static/testFiles/rec_sub_meter.csv). The AMI meter data must conform to [this format](https://github.com/dpinney/omf/blob/master/omf/static/testFiles/combined.csv).
 
 ## References
 
