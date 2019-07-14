@@ -4,7 +4,7 @@ Please note that these instructions in this document refer to hosts and director
 
 See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions).
 
-### Production Deployment
+### Prod Deployment
 
 1. Bring up an Ubuntu machine.
 2. Complete the [developer installation](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions) production server.
@@ -18,6 +18,12 @@ See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Dev-~-Inst
 
 1. Create a key pair with `openssl genrsa -des3 -out sslCert_KEY.pem 4096`
 2. CSR request creation with `openssl req -new -key .\sslCert_KEY.pem -out sslCert_CSR.pem`
-3. Upload CSR text to the CA. We use Thawte. Do their email verification. Download completed cert as sslCert_CERT.cert and chain of vertification as sslCert_CHAIN.pem.
+3. Upload CSR text to the CA. We use Thawte via thesslstore.com. Do their email verification. Download completed cert as sslCert_CERT.cert and chain of vertification as sslCert_CHAIN.pem.
 4. Translate cert to pem format: `openssl x509 -in sslCert_CERT.crt -out sslCert_CERT.der -outform DER; openssl x509 -in sslCert_CERT.der -inform DER -out sslCert_CERT.pem -outform PEM`.
 5. Put on server as described above.
+
+If you are testing SSL on a test instance, you can generate self-signed keys via the instructions in webProd.py.
+
+### Backup
+
+We use [AWS backup](https://aws.amazon.com/backup/) to store weekly snapshots of the production instance.
