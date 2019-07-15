@@ -27,3 +27,9 @@ If you are testing SSL on a test instance, you can generate self-signed keys via
 ### Backup
 
 We use [AWS backup](https://aws.amazon.com/backup/) to store weekly snapshots of the production instance.
+
+Restoration process:
+1. Create a volume from the EBS snapshot. Make sure it's in the same region as the EC2 instance you will attach it to.
+2. Attach the volume to an instance. Choose (e.g.) /dev/xvdb as the device ID.
+3. SSH in to the instance you attached it to, and as root do (e.g.) `mkdir /backup; mount /dev/xvdb1 /backup`. The 1 indicates first partition.
+4. When you're done, `umount /dev/xvdb1`
