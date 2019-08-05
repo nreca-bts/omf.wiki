@@ -46,7 +46,7 @@
 
 1. Install the pre-requisite packages:
 	```
-	sudo yum install git
+	sudo yum install git python
 	```
 
 2. Get the OMF source with git:
