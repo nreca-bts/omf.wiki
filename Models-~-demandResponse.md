@@ -1,6 +1,6 @@
 ### Introduction
 
-This model takes in historical demand data (hourly for a year) and calculates what demand changes in residential customers could be expected due to demand response programs. Program types the model can calculate are time of use pricing (TOU), peak time rebates (PTR), direct load control (DLC) or critical peak pricing (CPP). These calculations are done using the Brattle Group's PRISM model.
+This model takes in historical demand data (hourly for a year) and calculates what demand changes in residential customers could be expected due to demand response programs. Program types the model can calculate are time of use pricing (TOU), peak time rebates (PTR), direct load control (DLC) or critical peak pricing (CPP). These calculations are done using the Brattle Group's [PRISM](https://brattlefiles.blob.core.windows.net/files/5645_prism_simulating_the_impact_of_demand_charges_in_the_absence_of_empirical_data.pdf) model.
 
 ### Walkthrough
 
