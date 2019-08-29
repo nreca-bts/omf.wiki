@@ -14,20 +14,20 @@ Recloser Diagram - A diagram showing the feeder system with the recloser highlig
 
 Outage Cost Comparison - Shows the initial outage cost (with data generated from the system without the recloser) and the final outage cost (with data generated from the system with the recloser). It also shows the initial and final customer costs, restoration costs, and hardware costs.
 
-![](images/smartSwitching.image6.png)
+![outage stats](https://user-images.githubusercontent.com/54141633/63951589-057e4f80-ca4c-11e9-9b5e-0b47a5fcfe7c.png)
 
 Change in SAIDI/SAIFI and MAIFI Values - Chart comparing SAIDI/SAIFI/MAIFI metrics on the system with and without the recloser, taking into account the Sustained Outage Threshold (user input).
 
-![](images/smartSwitching.image5.png)
+![saidi chart](https://user-images.githubusercontent.com/54141633/63951633-19c24c80-ca4c-11e9-85ad-c0af0469c1e0.png)
 
 Outage Distribution Data - Graphical representations of the distributions used to generate the random faults. The independent variable is seconds until a given event (the fault or restoration) occurs, and the dependent variable is the probability distribution function associated with each event.
 
-![](distributions.png)
+![distributions](https://user-images.githubusercontent.com/54141633/63951528-e7b0ea80-ca4b-11e9-9ed2-f70f416dff0a.png)
 
 Outage Timeline Without Recloser - GANTT timeline showing all the faults generated over the period of a year for the system without the additional.
 
-![](images/smartSwitching.image1.png)
+![without recloser](https://user-images.githubusercontent.com/54141633/63951667-2ba3ef80-ca4c-11e9-94bf-defef5246a1b.png)
 
 Outage Timeline With Recloser - GANTT timeline showing all the faults generated over the period of a year for the system with the additional recloser.
 
-![](images/smartSwitching.image4.png)
+![with recloser](https://user-images.githubusercontent.com/54141633/63951690-35c5ee00-ca4c-11e9-895c-81f3525aecb8.png)
