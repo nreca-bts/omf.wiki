@@ -10,7 +10,7 @@ The model takes in a feeder system in the form of a .glm file. Random faults wil
 
 Recloser Diagram - A diagram showing the feeder system with the recloser highlighted as hot pink.
 
-![](smartSwitching/feeder chart.png)
+![feeder chart](https://user-images.githubusercontent.com/54141633/63951420-b6d0b580-ca4b-11e9-9820-6e66a80b37a2.png)
 
 Outage Cost Comparison - Shows the initial outage cost (with data generated from the system without the recloser) and the final outage cost (with data generated from the system with the recloser). It also shows the initial and final customer costs, restoration costs, and hardware costs.
 
