@@ -4,7 +4,7 @@ The smartSwitching model takes in a feeder system and the line location for a ne
 
 ## Walkthrough
 
-The model takes in a feeder system in the form of a .glm file. Random faults will be generated over the period of a year on lines 'Line for Faults' and the additional recloser will be added in 'Recloser Location.' The 'Failure Distribution' and  'Restoration Distribution' inputs as well as the associated parameters and 'Maximum Fault Length' determine the probability distributions with  which faults are generated and how long each fault occurs. For more  information, see the Reliability Module Wiki. For the calculation of the outage cost, the user must provide the input 'KWH Cost' which is used to calculate customer cost, 'Restoration Cost' (in the form of dollars per hour) which is used to calculate restoration cost, and  'Average Hardware Cost' which is used to find the overall hardware cost. The 'Simulation Start Time' is the date and time at which the simulation is run. 'Fault Type' specifies the type of fault which will occur on the designated line type. The 'Sustained Outage Threshold' is the minimum length (in seconds)  of an outage for it to be considered a sustained outage. Every sustained outage is considered in the outage cost calculation and SAIDI/SAIFI metrics. Every temporary outage (occurring for a time below this threshold) is considered as a part of the MAIFI metric.
+The model takes in a feeder system in the form of a .glm file. Random faults will be generated over the period of a year on lines 'Line for Faults' and the additional recloser will be added in 'Recloser Location.' The 'Failure Distribution' and  'Restoration Distribution' inputs as well as the associated parameters and 'Maximum Fault Length' determine the probability distributions with which faults are generated and how long each fault occurs. For more information, see the Reliability Module Wiki. For the calculation of the outage cost, the user must provide the input 'KWH Cost' which is used to calculate customer cost, 'Restoration Cost' (in the form of dollars per hour) which is used to calculate restoration cost, and  'Average Hardware Cost' which is used to find the overall hardware cost. The 'Simulation Start Time' is the date and time at which the simulation is run. 'Fault Type' specifies the type of fault which will occur on the designated line type. The 'Sustained Outage Threshold' is the minimum length (in seconds)  of an outage for it to be considered a sustained outage. Every sustained outage is considered in the outage cost calculation and SAIDI/SAIFI metrics. Every temporary outage (occurring for a time below this threshold) is considered as a part of the MAIFI metric.
 
 ## Model Results
 
@@ -24,10 +24,10 @@ Outage Distribution Data - Graphical representations of the distributions used t
 
 ![distributions](https://user-images.githubusercontent.com/54141633/63951528-e7b0ea80-ca4b-11e9-9ed2-f70f416dff0a.png)
 
-Outage Timeline Without Recloser - GANTT timeline showing all the faults generated over the period of a year for the system without the additional.
+Outage Timeline Without Recloser - Bar graph timeline showing all the faults generated over the period of a year for the system without the additional.
 
 ![without recloser](https://user-images.githubusercontent.com/54141633/63951667-2ba3ef80-ca4c-11e9-94bf-defef5246a1b.png)
 
-Outage Timeline With Recloser - GANTT timeline showing all the faults generated over the period of a year for the system with the additional recloser.
+Outage Timeline With Recloser - Bar graph timeline showing all the faults generated over the period of a year for the system with the additional recloser.
 
 ![with recloser](https://user-images.githubusercontent.com/54141633/63951690-35c5ee00-ca4c-11e9-895c-81f3525aecb8.png)
