@@ -4,6 +4,7 @@ In coordination with the Pacific Northwest National Laboratory (PNNL), the OMF h
 ### Inputs
 #### Input CSV
 Requires 8760 rows with the following columns (It is important to name the columns properly. They are case sensitive.)
+* "Hour": integers 1 - 8760
 * "Load (kW)": Demand curve in kW
 * "Reg-dn Price ($/MW)": Hourly regulation down pricing
 * "Reg-up Price ($/MW)": Hourly regulation up pricing
