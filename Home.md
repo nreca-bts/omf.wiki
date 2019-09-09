@@ -10,7 +10,7 @@ The OMF has an easy-to-use web frontend. You can run it yourself or use the free
 ### Advanced Materials
 * [**Installing your own instance of the OMF**](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions)
 * [**Extending the OMF with a new model type**](https://github.com/dpinney/omf/wiki/Dev-~-How-to-Create-Your-First-Model-Type)
-* **Forum** - If you have any further questions or comments please post them to the [OMF forum](https://groups.google.com/forum/?fromgroups#!forum/open-modeling-framework).
+* **Forum** - If you have any further questions or comments please post them to the [OMF forum](https://groups.google.com/forum/#!forum/open-modeling-framework-forum).
 
 ### Example Screenshots
 
