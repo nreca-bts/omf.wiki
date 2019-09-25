@@ -6,7 +6,7 @@ This model generates a communications network on top of a feeder. It calculates 
 
 ##### Defining the inputs:
 
-![](commsBandwidthInputs.png)
+![](images/commsBandwidthInputs.png)
 
 Select a feeder to generate a communications map on top of. See here for information on selecting a feeder and using the grid editing tool : https://github.com/dpinney/omf/wiki/Tools-~-gridEdit
 
@@ -38,7 +38,7 @@ https://broadbandusa.ntia.doc.gov/sites/default/files/resource-files/networkcost
 
 ##### Outputs:
 
-![](commsBandwidthOutput.png)
+![](images/commsBandwidthOutput.png)
 
 Fiber status: Displays whether there is sufficient fiber bandwidth to handle traffic from collectors to the substation.
 Overloaded Fiber: List of fiber where the bandwidth is less than the aggregate size of packets.
@@ -58,17 +58,17 @@ Fiber lines are highlighted in yellow.
 RF connections between RF collectors and smart meters are dotted red lines.
 
 Click the show full grid option to display components on the grid that are non comms objects. They will show up semi transparent.
-![](commsBandwidth_full_grid.png)
+![](images/commsBandwidth_full_grid.png)
 
 Click Show comms gird to display only objects that are a part of the grid.
-![](commsBandwidth_comms_grid.png)
+![](images/commsBandwidth_comms_grid.png)
 
 Redisplay grid. This will redraw the grid with any edits you made.
 Fiber will connect substation to all the RF Collectors.
 Smart meters will connect to nearest RF Collector with RF lines.
 
 Search Enter in the name of a node and click find object. This will trigger the popup
-![](commsBandwidth_find_node.png)
+![](images/commsBandwidth_find_node.png)
 
 Change values in the object popup and click save updates. 
 The placement of a node and it's properties will update immediately. You must click Redisplay grid to rerun the calculation to add or remove fiber and RF lines when objects on the grid change.
