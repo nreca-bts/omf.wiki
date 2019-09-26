@@ -1,8 +1,8 @@
 # Overview
-The multiSiteMicroGridDesign model uses a 1yr load profile to determine the most economical combination of solar, wind, and storage technologies to use in a microgrid. The model also provides basic resiliency analysis. The financial and resiliency optimization is performed using the [NREL reOpt API]: https://developer.nrel.gov/docs/energy-optimization/reopt-v1/
+The multiSiteMicrogridDesign model uses a 1yr load profile to determine the most economical combination of solar, wind, and storage technologies to use in a microgrid. The model also provides basic resiliency analysis. The financial and resiliency optimization is performed using the [NREL reOpt API]: https://developer.nrel.gov/docs/energy-optimization/reopt-v1/
 
 # Inputs 
-![inputs](./images/multiSiteMicroGridDesign_inputs.png)
+![inputs](./images/multiSiteMicrogridDesign_inputs.png)
 
 ### Technologies
 The **hourly load shape** input is a multi-column csv with exactly 8760 rows. Each row in the csv corresponds to 1 hour in the year, and each column corresponds to a single site to be analyzed. Results are provided both for the scenario where each site is treated as a separate microgrid and where a single microgrid is expected to support all sites.
@@ -27,18 +27,18 @@ The **generator size** input allows the user to specify whether a pre-existing d
 The **minimnum generator loading** is the percentage of load that must be met by the generator during a power outage.
 
 # Outputs
-![inputs](./images/multiSiteMicroGridDesign_overview.png)
+![overview](./images/multiSiteMicrogridDesign_overview.png)
 
-![tabs](./images/multiSiteMicroGridDesign_tabs.png)
+![tabs](./images/multiSiteMicrogridDesign_tabs.png)
 
-![financial](./images/multiSiteMicroGridDesign_financial.png)
+![financial](./images/multiSiteMicrogridDesign_financial.png)
 
-![load](./images/multiSiteMicroGridDesign_load.png)
+![load](./images/multiSiteMicrogridDesign_load.png)
 
-![generation](./images/multiSiteMicroGridDesign_solar.png)
+![generation](./images/multiSiteMicrogridDesign_solar.png)
 
-![battery](./images/multiSiteMicroGridDesign_battery.png)
+![battery](./images/multiSiteMicrogridDesign_battery.png)
 
-![resilience](./images/multiSiteMicroGridDesign_resilience.png)
+![resilience](./images/multiSiteMicrogridDesign_resilience.png)
 
 
