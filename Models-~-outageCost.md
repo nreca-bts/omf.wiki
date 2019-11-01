@@ -20,15 +20,21 @@ Cause - the cause of the fault, must be in the format of a string (ex: bird)
 
 (optional) Component Type - the component affected by the fault (ex: overhead_line)
 
-The 'Generate Faults?' input dictates whether or not a new set of faults will be generated with the set of input data from the .csv file. This input also dictates whether the simple method will be used, in which locations of new faults will be generated from the set of pre-existing fault locations, or the lattice method will be used, in which the 2-dimensional space the feeder system occupies is split up into an NxN grid, allowing for many more potential locations depending on the size of N.
-
-The 'Number of Grid Lines' input is the number of grid lines to be used in the lattice method. Note: the larger the input, the more possibilities for locations of new faults, but the more time the model will take to run. The "Number of Nearest Neighbors' input is also used by the lattice method to generate new fault data. This argument dictates how many of the closest faults around the selected position in the grid should be considered when constructing a heat map for how frequently this position will occur (relative to other positions in the grid). If this number is small, few outages are needed to be considered a trend; if this number is large, many outages are needed to classify as a trend. The 'Number of Faults Generated' argument specifies how many new faults will be generated.
-
 The 'Data to be Graphed' input dictates whether all faults (both original and newly generated) will be graphed on the leaflet map, or if only the old or only the new faults will be graphed.
 
 'Sustained Outage Threshold' is the minimum length (in seconds)  of an outage for it to be considered a sustained outage. Every sustained outage is considered in the outage cost calculation and SAIDI/SAIFI metrics. Every temporary outage (occurring for a time below this threshold) is considered as a part of the MAIFI metric. The 'Number of Customers' is the total number of meters in the feeder system being considered.
 
 It is possible to filter the data shown on the leaflet map with the other 'Filter' inputs, limiting things like cause, component type, fault type, time in which the fault occurs, duration of the fault, and the number of meters affected. These filters are all inputs for the model.
+
+## Synthetic Fault Generation
+
+The model is capable of generating a new set of outage data that is derived statistically from the input outages. This allows for generating statistics and performing engineering analysis with larger test sets.
+
+The 'Generate Faults?' input dictates whether or not a new set of faults will be generated with the set of input data from the .csv file. This input also dictates whether the simple method will be used, in which locations of new faults will be generated from the set of pre-existing fault locations, or the lattice method will be used, in which the 2-dimensional space the feeder system occupies is split up into an NxN grid, allowing for many more potential locations depending on the size of N.
+
+The 'Number of Grid Lines' input is the number of grid lines to be used in the lattice method. Note: the larger the input, the more possibilities for locations of new faults, but the more time the model will take to run. The "Number of Nearest Neighbors' input is also used by the lattice method to generate new fault data. This argument dictates how many of the closest faults around the selected position in the grid should be considered when constructing a heat map for how frequently this position will occur (relative to other positions in the grid). If this number is small, few outages are needed to be considered a trend; if this number is large, many outages are needed to classify as a trend. The 'Number of Faults Generated' argument specifies how many new faults will be generated.
+
+The 'Duration Distribution Generator' option determines how to find a distribution to generate new durations. 
 
 ## Model Results
 
