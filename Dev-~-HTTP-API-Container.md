@@ -17,7 +17,7 @@ The major functionality available via the API is:
 * /gridlabdToGfm - convert a GridLAB-D to a LANL ANSI General Fragility Model file.
 * /runGfm - calculate distribution damage using a LANL ANSI General Fragility Model file.
 * /samRun - run NREL SAM with JSON inputs/outputs.
-* /transmissionMatToOmt - convert a .mat input in to a JSON .omt transmission circuit format.
+* /transmissionMatToOmt - convert a .mat or .m input in to a JSON .omt transmission circuit format.
 * /transmissionPowerflow - run ACOPF for a .omt transmission circuit.
 * /transmissionViz - generate an interactive and editable one line diagram of a transmission network.
 * /distributionViz - generate an interactive and editable one line diagram of a distribution network.
