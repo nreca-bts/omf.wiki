@@ -26,7 +26,7 @@ The edit feature allows the user to edit the specifics of each piece of the impo
 
 ![gridEditPage](images/gridEdit_editBox.png)
 
-##Other Tools
+## Other Tools
 
 Pinning- Applies only to the visual representation of the data. All objects in the Feeder are by default unpinned, if the user moves an object the rest of the objects will move as well according to their defaults and tolerances. The pinning menu allows the user to pin all or select objects, which will then move only when directly by the user. 
 
@@ -36,12 +36,12 @@ Find- A simple search tool that lets the user find specific elements in the feed
 
 Layout- Establishes the physical rules of the feeder including Gravity, Theta, Friction, Link Strength, Link Distance, and Charge. All of these values can be changed by the user.
 
-Scada Loadshapes
+### Scada Loadshapes
 Users can calibrate their feeders using uploaded SCADA data in the form of a csv file. SCADA calibration makes it possible to apply load shapes to node objects in the feeder. The CSV should be formatted like the image below.
 
 ![gridEditPage](images/gridEdit_validCSV.png)
 
-AMI Load Modeling
+### AMI Load Modeling
 
 Users can attach AMI load models to their feeders using uploaded AMI data in the form of a csv file. AMI load modeling makes it possible to apply load shapes to objects in the feeder. The CSV should be formatted like the image below.
 
