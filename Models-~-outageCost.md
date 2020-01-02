@@ -31,10 +31,15 @@ It is possible to filter the data shown on the leaflet map with the other 'Filte
 The model is capable of generating a new set of outage data that is derived statistically from the input outages. This allows for generating statistics and performing engineering analysis with larger test sets.
 
 The 'Generate Faults?' input dictates whether or not a new set of faults will be generated with the set of input data from the .csv file. This input also dictates whether the simple method will be used, in which locations of new faults will be generated from the set of pre-existing fault locations, or the lattice method will be used, in which the 2-dimensional space the feeder system occupies is split up into an NxN grid, allowing for many more potential locations depending on the size of N. 
+
 ![lattice1](https://user-images.githubusercontent.com/54141633/71652615-09fd9200-2ce4-11ea-9112-cf12abdccd00.png)
-A heat map is created, where the associated likelihood of any lattice point being selected is inversely proportional to the distance from the lattice point to the fourth nearest input outage. 
+
+A heat map is created, where the associated likelihood of any lattice point being selected is inversely proportional to the distance from the lattice point to the fourth nearest input outage. Note that, in the example below, the yellow lattice point will be assigned a higher probability in the heat map since it is nearer to its fourth nearest neighbor than the red lattice point.
+
 ![lattice2](https://user-images.githubusercontent.com/54141633/71652618-0c5fec00-2ce4-11ea-8c02-0719e5324e22.png)
-Then, a lattice point is selected based on the heat map and the nearest point on a line of the input component type is where the new synthetic outage location will be.
+
+Once the heat map is created, a lattice point is selected based on the heat map and the nearest point on a line of the input component type is where the new synthetic outage location will be. In the picture below, we assume the red lattice point has been selected and show the point on the line where the synthetic fault will be.
+
 ![lattice3](https://user-images.githubusercontent.com/54141633/71652621-0e29af80-2ce4-11ea-8cf6-30f77bcbe65a.png)
 
 The 'Number of Grid Lines' input is the number of grid lines to be used in the lattice method. Note: the larger the input, the more possibilities for locations of new faults, but the more time the model will take to run. The 'Number of Faults Generated' argument specifies how many new faults will be generated.
