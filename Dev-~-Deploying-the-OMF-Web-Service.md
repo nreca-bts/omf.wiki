@@ -8,7 +8,7 @@ See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Dev-~-Inst
 
 1. Bring up an Ubuntu machine.
 2. Complete the [developer installation](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions) production server.
-3. Enable the service by copying /omf/omf.service to /lib/systemd/system.
+3. Enable the service by symlinking /omf/omf.service to /lib/systemd/system/.
 4. Add the SSL certificates to /omf/omf/omfDevCert.pem, /omf/omf/omfDevKey.pem, and /omf/omf/certChain.ca-bundle (ask David for it).
 5. Add the emailCredentials.key to /omf/omf/ (ask David for it).
 6. Start the service by running `systemctl start omf`.
