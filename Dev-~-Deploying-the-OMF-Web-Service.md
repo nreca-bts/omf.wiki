@@ -8,11 +8,12 @@ See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Dev-~-Inst
 
 1. Bring up an Ubuntu machine.
 2. Complete the [developer installation](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions) production server.
-3. Enable the service by symlinking /omf/omf.service to /etc/systemd/system/omf.service.
-4. Add the SSL certificates to /omf/omf/omfDevCert.pem, /omf/omf/omfDevKey.pem, and /omf/omf/certChain.ca-bundle (ask David for it).
-5. Add the emailCredentials.key to /omf/omf/ (ask David for it).
-6. Start the service by running `systemctl start omf`.
-7. Updates to prod can be done by running the cloudDeploy.sh script.
+3. Enable the service by `ln -s /omf/omf.service /etc/systemd/system/omf.service`.
+4. Make sure we're starting on boot via `sudo systemctl enable omf`.
+5. Add the SSL certificates to /omf/omf/omfDevCert.pem, /omf/omf/omfDevKey.pem, and /omf/omf/certChain.ca-bundle (ask David for it).
+6. Add the emailCredentials.key to /omf/omf/ (ask David for it).
+7. Start the service by running `systemctl start omf`.
+8. Updates to prod can be done by running the cloudDeploy.sh script.
 
 ### SSL Certificate Generation
 
