@@ -6,6 +6,7 @@ The OMF has an easy-to-use web frontend. You can run it yourself or use the free
 ### Getting Started
 * [**Create an account on omf.coop and look at the example models**](https://www.omf.coop/)
 * [**Walkthrough of a solar analysis**](https://github.com/dpinney/omf/wiki/Other-~-Walkthrough-of-a-Solar-Analysis)
+* All model documentation: see pages on the right with "Model ~ ..." in the title.
 
 ### Advanced Materials
 * [**Installing your own instance of the OMF**](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions)
