@@ -1,9 +1,11 @@
 ### Windows Installation Instructions
 
+Note that you need to run these commands in a terminal with administrator privileges (right-click + run as administrator).
+
 1. Some requirements need to be installed before running the OMF installation script.
 	* [git](https://www.git-scm.com/download/win)
 	* [Chocolatey](https://chocolatey.org/install)
-	* [Python 3.6 or later](https://www.python.org/downloads/). Make sure you select the one optional installation component that adds Python to the path.
+	* [Python 3.6.8](https://www.python.org/downloads/). Make sure you select the one optional installation component that adds Python to the path.
 
 2. Get the OMF source with git:
 	```
