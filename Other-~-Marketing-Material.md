@@ -4,7 +4,8 @@
 * [**Poster Session Poster**](https://raw.github.com/wiki/dpinney/omf/images/OMF%20(DOE)%20Poster.pdf)
 * [**Strategy Paper on the OMF**](https://raw.github.com/wiki/dpinney/omf/images/Open%20Modeling%20Framework%20Overview.docx)
 * **CVR Example Video** - a [video example](https://raw.github.com/wiki/dpinney/omf/images/OMF_Preview.mp4) of a CVR analysis.
-* [**Video briefing**](https://vimeo.com/nrecaeducation/review/217673099/b8d303a62e) on the OMF.
+* [**Video briefing (2017)**](https://vimeo.com/nrecaeducation/review/217673099/b8d303a62e) on the OMF.
+* [**Video briefing (2020) with development workflow**](https://drive.google.com/file/d/1vBv2nmYjUtIiBgowrpg0An68QHd0p3GL/view)
 
 ### Press Mentions
 * [**PNNL Brochure on the OMF and GridLAB-D**](https://raw.github.com/wiki/dpinney/omf/images/PNNL%20Brochure%20on%20GridLAB-D%20and%20OMF.pdf)
