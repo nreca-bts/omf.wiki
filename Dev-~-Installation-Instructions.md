@@ -1,7 +1,5 @@
 ### Windows Installation Instructions
 
-Note that you need to run these commands in a terminal with administrator privileges (right-click + run as administrator).
-
 1. Some requirements need to be installed before running the OMF installation script.
 	* [git](https://www.git-scm.com/download/win)
 	* [Chocolatey](https://chocolatey.org/install)
@@ -12,7 +10,7 @@ Note that you need to run these commands in a terminal with administrator privil
 	git clone https://github.com/dpinney/omf.git
 	```
 
-3. With your cmd or powershell application run as administrator, run the installation script:
+3. With your cmd or powershell application run as administrator (right-click + run as administrator), run the installation script:
 
 	```
 	python install.py
