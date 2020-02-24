@@ -20,3 +20,7 @@ The OMF has an easy-to-use web frontend. You can run it yourself or use the free
 ![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/readme_distributionPower.png)
 ![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/readme_financialModeling.png)
 ![](https://raw.githubusercontent.com/wiki/dpinney/omf/images/readme_transmissionPowerflow.png)
+
+### Support
+
+The core OMF framework was built with the help of the DOE Office of Electricity (OE). Since then it has been used to support research by the DOE Office of Energy Efficiency and Renewable Energy (EERE), Advanced Research Projects Agency - Energy (ARPA-E) NODES, GRIDDATA and OPEN2013 programs, and multiple projects in the DOE Grid Modernization Laboratory Consortium (GMLC).
