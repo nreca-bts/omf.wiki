@@ -8,6 +8,7 @@
 * [**Video briefing (2020) aimed at researchers and developers.**](https://drive.google.com/file/d/1vBv2nmYjUtIiBgowrpg0An68QHd0p3GL/view)
 
 ### Press Mentions
-* [**PNNL Brochure on the OMF and GridLAB-D**](https://raw.github.com/wiki/dpinney/omf/images/PNNL%20Brochure%20on%20GridLAB-D%20and%20OMF.pdf)
+* [Cleantechnica: "USA Braces For Tsunami Of Microgrids As Defense Dept. Wades In"](https://cleantechnica.com/2020/02/22/usa-braces-for-tsunami-of-microgrids-as-defense-dept-wades-in-cleantechnica-exclusive-interview/) - CleanTechnica - Tina Casey - 22 February 2020
+* ["NRECA builds open and powerful modeling tool around GridLAB-DTM"](https://raw.github.com/wiki/dpinney/omf/images/PNNL%20Brochure%20on%20GridLAB-D%20and%20OMF.pdf) - PNNL - Jason Fuller - 1 September 2013
 * ["CRN to Unveil Grid Modeling Tool"](http://ectarchive.coop/emerging-technologies/r-d/techadvantage-to-unveil-grid-modeling-tool/52615) - ECT.coop - Derrill Holly - 18 February 2013
 * ["Open Modeling Framework for modeling the smartgrid including cost/benefit analysis"](http://geospatial.blogs.com/geospatial/2013/02/nreca-techadvantage-open-modeling-framework-for-modeling-the-electricity-grid-including-costbenefit-.html) - Between the Poles Blog - Geoff Zeiss - 25 February 2013
