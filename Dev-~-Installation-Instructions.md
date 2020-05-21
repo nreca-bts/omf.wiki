@@ -64,7 +64,7 @@ Make sure your distro has Python 3.6 or later.
 
 1. Some requirements need to be installed before running the OMF installation script.
 	* [git](https://git-scm.com/download/mac)
-	* [Xcode Command-line Tools] (https://developer.apple.com/xcode/)
+	* [Xcode Command-line Tools](https://developer.apple.com/xcode/)
 
 2. Get the OMF source with git:
 	```
