@@ -7,6 +7,9 @@ The second parameter is the location. For some data sources, the location is the
 
 The fourth parameter is the weather parameter itself. Each source has a different set of weather parameters.  
 
+### Results
+The data is displayed on hourly intervals for the period of one year. Currently there is no functionality to manually change the date range, but the user can click and zoom on a particular portion of the display. The user can also download the data to .csv. 
+
 Note: there may not be any data available for certain years, stations, or weather parameters. If this is the case try a different parameter, nearby station, year, or source to find data close to what you are looking for.
 
 ### Useful Links
