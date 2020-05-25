@@ -67,11 +67,16 @@ Make sure your distro has Python 3.6 or later.
 	* [Xcode Command-line Tools](https://developer.apple.com/xcode/)
 	* [homebrew](https://brew.sh)
 
-2. Get the OMF source with git:
+2. Install the homebrew version of python 3:
+	```
+	brew install python3
+	```
+
+3. Get the OMF source with git:
 	```
 	git clone https://github.com/dpinney/omf.git
 	```
-3. Run the installation script in the omf directory
+4. Run the installation script in the omf directory
 
 	```
 	python3 install.py 
