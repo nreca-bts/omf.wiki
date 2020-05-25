@@ -65,6 +65,7 @@ Make sure your distro has Python 3.6 or later.
 1. Some requirements need to be installed before running the OMF installation script.
 	* [git](https://git-scm.com/download/mac)
 	* [Xcode Command-line Tools](https://developer.apple.com/xcode/)
+	* [homebrew](https://brew.sh)
 
 2. Get the OMF source with git:
 	```
@@ -73,7 +74,7 @@ Make sure your distro has Python 3.6 or later.
 3. Run the installation script in the omf directory
 
 	```
-	sudo python install.py 
+	sudo python3 install.py 
 	```
 
 4. Test by starting the web server with `python web.py` in the omf directory. You should then be able to access the login page at http://127.0.0.1:5000/. The default user/pass is admin/admin.
