@@ -2,6 +2,8 @@
 
 The forecastTool model attempts to predict the next day’s electric consumption. Furthermore, it attempts to place tomorrow's peak in a monthly context, giving the statistical likelihood that tomorrow will be the monthly peak.
 
+Detailed information on the model implementation and results: https://towardsdatascience.com/an-electric-utilitys-3-part-guide-to-peak-shaving-with-neural-networks-de5c7752d946
+
 ### Inputs
 
 * Epochs: some integer 1 - 100. One should expect ~ 30 seconds per epoch, but typically more epochs means a higher accuracy. If no improvement is seen within 20 epochs, the model will stop training
