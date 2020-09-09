@@ -5,7 +5,7 @@ The multiSiteMicrogridDesign model uses a 1yr load profile to determine the most
 ![inputs](./images/multiSiteMicrogridDesign_inputs.png)
 
 ### Technologies
-The **hourly load shape** input is a multi-column csv with exactly 8760 rows. Each row in the csv corresponds to 1 hour in the year, and each column corresponds to a single site to be analyzed. Results are provided both for the scenario where each site is treated as a separate microgrid and where a single microgrid is expected to support all sites.
+The **hourly load shape** input is a multi-column csv with exactly 8760 rows. Each row in the csv corresponds to 1 hour in the year, and each column corresponds to a single site to be analyzed. Values are kWh consumed during that hour. Results are provided both for the scenario where each site is treated as a separate microgrid and where a single microgrid is expected to support all sites.
 
 The **latitude** and **longitude** correspond to the location at which the microgrid is to be deployed. This information is used to determine local solar and wind data. 
 
