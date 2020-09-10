@@ -8,6 +8,10 @@ The model is based on code and results developed by [Jeremy Keen](https://www.li
 
 We have validated this model against a meter dataset collected from an African utility, and a set of synthetic meter readings generated from GridLAB-D and the [PNNL Taxonomic Feeders](https://pdfs.semanticscholar.org/b7d2/946e73aa2cba6c321f7802aefb375112439d.pdf) augmented with an NREL AMI meter data set. In each case, the model identified 100% of true phases on meters whose labels were changed as part of the test.
 
+## Presence of Solar
+
+Large amounts of distributed solar generation could interfere with this technique. It might be possible to correct for that by zero'ing out the meter readings for the daylight hours and only running the model during times with zero solar output. There has also been some work on alternative approaches by [[Padullaparti et al.]](#padullaparti).
+
 ## Input Format
 
 The model requires two main inputs files:
@@ -33,3 +37,5 @@ A detailed plot of all voltages for the "AMI check meter" identified in the inpu
 ## References
 
 [[Short](#short)] Short, Tom. (2013). [Advanced Metering for Phase Identification, Transformer Identification, and Secondary Modeling](http://distributionhandbook.com/papers/ieee_smart_grid_tshort_AMI_for_phase_identification_accepted_draft_2012-07-11.pdf). IEEE Transactions on Smart Grid. 4. 651-8. 10.1109/TSG.2012.2219081.
+
+[[Padullaparti et al.]](#padullaparti). Padullaparti, Harsha, Santosh Veda, Surya Dhulipala, Murali Baggu, Tom Bialek, and Martha Symko-Davies. 2019. [Considerations for AMI-Based Operations for Distribution Feeders: Preprint](https://www.nrel.gov/docs/fy19osti/72773.pdf). Golden, CO: National Renewable Energy Laboratory. NREL/CP-5D00-72773.
