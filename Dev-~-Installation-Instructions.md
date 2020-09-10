@@ -1,3 +1,7 @@
+### Docker
+
+Because our list of [required python packages](https://github.com/dpinney/omf/blob/master/requirements.txt) and [operating system packages](https://github.com/dpinney/omf/blob/master/install.py) is extensive, the easiest approach to running the OMF is via Docker. Here is our [Docker file](https://github.com/dpinney/omf/blob/master/Dockerfile) with instructions on usage embedded.
+
 ### Windows Installation Instructions
 
 1. Some requirements need to be installed before running the OMF installation script.
