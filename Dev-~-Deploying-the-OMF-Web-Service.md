@@ -6,7 +6,7 @@ See the [Developer Documentation](https://github.com/dpinney/omf/wiki/Dev-~-Inst
 
 ### Prod Deployment
 
-1. Bring up an Ubuntu machine.
+1. Bring up an Ubuntu 18.04 LTS machine.
 2. Complete the [developer installation](https://github.com/dpinney/omf/wiki/Dev-~-Installation-Instructions) production server.
 3. Enable the service by `ln -s /omf/omf.service /etc/systemd/system/omf.service`.
 4. Make sure we're starting on boot via `sudo systemctl enable omf`.
