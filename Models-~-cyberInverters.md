@@ -1,9 +1,6 @@
 ### Introduction
 
-The [cyberInverters model](https://www.omf.coop/quickNew/cyberInverters) shows the impacts of inverter hacks on a feeder including system voltages, regulator actions, and capacitor responses. It leverages PyCIGAR, which is a computational framework for deep Reinforcement Learning and control experiments for distributed grid, developed by LBNL (share any links?).
-
--caveats/compromises of the model
--modes of the model
+The [cyberInverters model](https://www.omf.coop/quickNew/cyberInverters) shows the impacts of inverter hacks on a feeder including system voltages, regulator actions, and capacitor responses. It leverages PyCIGAR, which is a computational framework for deep Reinforcement Learning and control experiments for the distributed grid, developed by LBNL (share any links?).
 
 ### Installation of pycigar for local OMF instances
 Install pycigar module by following [these instructions](). You may need to do the following:
@@ -28,10 +25,6 @@ if you receive an error indicating "no module named 'tree' ", try
     pip install dm-tree
 
 ### Walkthrough
-
--model input requirements
--description of default values, if applicable
--how to select different model modes and how each set of inputs is different, with units and explanation of what it represents in the real world.
 
 Inputs:
 Simulation start date: The date and time at which the simulation begins, in ISO (?) format YYYY-MM-DDTHH:mm:SSZ
