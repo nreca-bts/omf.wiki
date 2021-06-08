@@ -13,7 +13,7 @@ Requires 8760 rows with the following columns (It is important to name the colum
 Other standard direct load control inputs are required in addition to price structure information.
 
 #### Temperature Curve
-An 8760 temperature curve in degrees Celcius. Include no header.
+An 8760 temperature curve in degrees Celsius. Include no header.
 
 #### G&T Curve (Option: G&T Peak)
 An 8760 demand curve of the utility's G&T.
