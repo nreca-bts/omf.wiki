@@ -3,6 +3,8 @@ Every .py file shall define a _tests() function. When that file is executed from
 
 To run all the tests in the project, ```python /omf/omf/runAllTests.py```
 
+We run all tests on every commit. **If the build breaks, the code must be fixed or the changes rolled back within 24 hours**.
+
 ## Coding Style Guide
 
 1. Spaces or tabs? Tabs.
