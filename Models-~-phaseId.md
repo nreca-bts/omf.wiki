@@ -1,12 +1,12 @@
 ## Overview
 
-Meter phases can change due to transformer maintenance and load balancing. If the phase changes aren't recorded correctly, it makes future load balancing difficult. This model identifies the true phase of AMI meters based on voltage correlation with the substation. While power line carrier meter reading systems can typically identify meter phase automatically, radio frequency meter reading systems, which are now being widely deployed, cannot.
+Meter phases can change due to transformer maintenance and load balancing. If the phase changes aren't recorded correctly, it makes future load balancing difficult. This model identifies the true phase of AMI meters based on clustering the meters based on voltage correlation. While power line carrier meter reading systems can typically identify meter phase automatically, radio frequency meter reading systems, which are now being widely deployed, cannot.
 
-You can create and run a new instance of the model via our web interface here: http://omf.coop/newModel/phaseId/fromWiki 
+You can create and run a new instance of the model via our web interface here: http://omf.coop/newModel/phaseId/fromWiki
 
-The model is based on code and results developed by [Jeremy Keen](https://www.linkedin.com/in/jeremy-keen-71765125/). Those results are expansions of earlier results by Tom Short [Short].
+The model is based on code and results developed by [Logan Blakely](https://energy.sandia.gov/programs/electric-grid/advanced-grid-modeling/key-personnel/logan-blakely/) and [Matthew Reno](https://energy.sandia.gov/programs/electric-grid/advanced-grid-modeling/key-personnel/matthew-j-reno/) at Sandia National Laboratory. For a full overview of the method, please see [the published methodology](https://ietresearch.onlinelibrary.wiley.com/doi/pdf/10.1049/iet-stg.2019.0280) and the [accuracy results](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9382379) or access the [open source code](https://github.com/sandialabs/distribution-system-model-calibration/tree/main/PhaseIdentification).
 
-We have validated this model against a meter dataset collected from an African utility, and a set of synthetic meter readings generated from GridLAB-D and the [PNNL Taxonomic Feeders](https://pdfs.semanticscholar.org/b7d2/946e73aa2cba6c321f7802aefb375112439d.pdf) augmented with an NREL AMI meter data set. In each case, the model identified 100% of true phases on meters whose labels were changed as part of the test.
+A prior version of this model relied The model is based on code and results developed by [Jeremy Keen](https://www.linkedin.com/in/jeremy-keen-71765125/). Those results are expansions of earlier results by Tom Short [Short]. That model was validated against a meter dataset collected from an African utility, and a set of synthetic meter readings generated from GridLAB-D and the [PNNL Taxonomic Feeders](https://pdfs.semanticscholar.org/b7d2/946e73aa2cba6c321f7802aefb375112439d.pdf) augmented with an NREL AMI meter data set. In each case, the model identified 100% of true phases on meters whose labels were changed as part of the test.
 
 ## Presence of Solar
 
@@ -14,11 +14,9 @@ Large amounts of distributed solar generation could interfere with this techniqu
 
 ## Input Format
 
-The model requires two main inputs files:
+The model requires one main input file:
 
-1. A .csv file with substation voltage reads for each phase. Each reading must be identified by an ISO 8601 timestamp. For an example of the format, please see [this example substation input](https://github.com/dpinney/omf/blob/master/omf/static/testFiles/rec_sub_meter.csv).
-
-2. A .csv file with readings from each AMI meter whose true phase you want to identify. The first column should contain timestamps matching those in the substation input file. Each meter should be represented by 3 columns, one for each phase where readings are available, with column name "[meter_name]-V_[x]" where [meter_name] is a name or ID for the meter and [x] is the phase (A, B, or C). For an example of the format, please see [this example AMI input](https://github.com/dpinney/omf/blob/master/omf/static/testFiles/combined.csv).
+2. A .csv file with readings from AMI meters. The first row should contain the names you would like to use to identity each meter. The second row should contain the current best-known phase, expressed as 1, 2 or 3. The rest of the rows should include voltage readings for each of the meters over time. The read resolution For an example of the format, please see [this example AMI input](https://github.com/dpinney/omf/blob/master/omf/solvers/sandia_ami_phase_id/sandia_test_data_2k_readings.csv).
 
 ## Model Outputs
 
@@ -29,10 +27,6 @@ A confusion matrix, showing any meters whose label did not match the predicted t
 A list of all meters with their input phases and identified true phases:
 
 ![](images/phaseId_out_table.png)
-
-A detailed plot of all voltages for the "AMI check meter" identified in the inputs and each of the substation per-phase voltage. This allows for visual inspection of the results for specific meters to verify the correlation:
-
-![](images/phaseId_volt_plot.png)
 
 ## References
 
