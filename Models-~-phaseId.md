@@ -6,17 +6,17 @@ You can create and run a new instance of the model via our web interface here: h
 
 The model is based on code and results developed by [Logan Blakely](https://energy.sandia.gov/programs/electric-grid/advanced-grid-modeling/key-personnel/logan-blakely/) and [Matthew Reno](https://energy.sandia.gov/programs/electric-grid/advanced-grid-modeling/key-personnel/matthew-j-reno/) at Sandia National Laboratory. For a full overview of the method, please see [the published methodology](https://ietresearch.onlinelibrary.wiley.com/doi/pdf/10.1049/iet-stg.2019.0280) and the [accuracy results](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9382379) or access the [open source code](https://github.com/sandialabs/distribution-system-model-calibration/tree/main/PhaseIdentification).
 
+The current model is able to detect phasing correctly even in the present of multiple voltage regulators and distributed solar generation. Prior versions based on older results struggled with phasing these types of systems.
+
 A prior version of this model relied The model is based on code and results developed by [Jeremy Keen](https://www.linkedin.com/in/jeremy-keen-71765125/). Those results are expansions of earlier results by Tom Short [Short]. That model was validated against a meter dataset collected from an African utility, and a set of synthetic meter readings generated from GridLAB-D and the [PNNL Taxonomic Feeders](https://pdfs.semanticscholar.org/b7d2/946e73aa2cba6c321f7802aefb375112439d.pdf) augmented with an NREL AMI meter data set. In each case, the model identified 100% of true phases on meters whose labels were changed as part of the test.
 
-## Presence of Solar
-
-Large amounts of distributed solar generation could interfere with this technique. It might be possible to correct for that by zero'ing out the meter readings for the daylight hours and only running the model during times with zero solar output. There has also been some work on alternative approaches by [Padullaparti et al.].
-
-## Input Format
+## Input Format and Requirements
 
 The model requires one main input file:
 
-2. A .csv file with readings from AMI meters. The first row should contain the names you would like to use to identity each meter. The second row should contain the current best-known phase, expressed as 1, 2 or 3. The rest of the rows should include voltage readings for each of the meters over time. The read resolution For an example of the format, please see [this example AMI input](https://github.com/dpinney/omf/blob/master/omf/solvers/sandia_ami_phase_id/sandia_test_data_2k_readings.csv).
+0. A .csv file with readings from AMI meters. The first row should contain the names you would like to use to identity each meter. The second row should contain the current best-known phase, expressed as 1, 2 or 3. The rest of the rows should include voltage readings for each of the meters over time. The read resolution For an example of the format, please see [this example AMI input](https://github.com/dpinney/omf/blob/master/omf/solvers/sandia_ami_phase_id/sandia_test_data_2k_readings.csv).
+
+A data length of at least 8640 datapoints (3 months with 15-min interval data) is recommended.  The algorithm works as an ensemble, thus more data is likely to produce better results, particularly in the case of common data quality issues
 
 ## Model Outputs
 
@@ -30,6 +30,14 @@ A list of all meters with their input phases and identified true phases:
 
 ## References
 
+[Therrien] Therrien, Francis, Logan Blakely, and Matthew J. Reno. ["Assessment of Measurement-Based Phase Identification Methods."](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9382379) IEEE Open Access Journal of Power and Energy 8 (2021): 128-137.
+
+[Blakely 2021] Blakely, Logan, et al. ["Leveraging Additional Sensors for Phase Identification in Systems with Voltage Regulators."](https://www.researchgate.net/profile/Matthew-Reno-2/publication/350845178_Leveraging_Additional_Sensors_for_Phase_Identification_in_Systems_with_Voltage_Regulators/links/6075a128a5c0b34b72ace9cc/Leveraging-Additional-Sensors-for-Phase-Identification-in-Systems-with-Voltage-Regulators.pdf) 2021 IEEE Power and Energy Conference at Illinois (PECI). IEEE, 2021.
+
+[Blakely 2020] Blakely, Logan, and Matthew J. Reno. ["Phase identification using co-association matrix ensemble clustering."](https://ietresearch.onlinelibrary.wiley.com/doi/pdf/10.1049/iet-stg.2019.0280) IET Smart Grid 3.4 (2020): 490-499.
+
+[Pena] Pena, Bethany D., Logan Blakely, and Matthew J. Reno. ["Parameter tuning analysis for phase identification algorithms in distribution system model calibration."](https://ieeexplore.ieee.org/document/9446218) 2021 IEEE Kansas Power and Energy Conference (KPEC). IEEE, 2021.
+
 [Short] Short, Tom. (2013). [Advanced Metering for Phase Identification, Transformer Identification, and Secondary Modeling](http://distributionhandbook.com/papers/ieee_smart_grid_tshort_AMI_for_phase_identification_accepted_draft_2012-07-11.pdf). IEEE Transactions on Smart Grid. 4. 651-8. 10.1109/TSG.2012.2219081.
 
-[Padullaparti et al.] Padullaparti, Harsha, Santosh Veda, Surya Dhulipala, Murali Baggu, Tom Bialek, and Martha Symko-Davies. 2019. [Considerations for AMI-Based Operations for Distribution Feeders: Preprint](https://www.nrel.gov/docs/fy19osti/72773.pdf). Golden, CO: National Renewable Energy Laboratory. NREL/CP-5D00-72773.
+[Padullaparti] Padullaparti, Harsha, Santosh Veda, Surya Dhulipala, Murali Baggu, Tom Bialek, and Martha Symko-Davies. 2019. [Considerations for AMI-Based Operations for Distribution Feeders: Preprint](https://www.nrel.gov/docs/fy19osti/72773.pdf). Golden, CO: National Renewable Energy Laboratory. NREL/CP-5D00-72773.
