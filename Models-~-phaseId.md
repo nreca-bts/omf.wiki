@@ -12,11 +12,9 @@ A prior version of this model relied The model is based on code and results deve
 
 ## Input Format and Requirements
 
-The model requires one main input file:
+The model requires one main input file, a .csv file with readings from AMI meters. The first row should contain the names you would like to use to identity each meter. The second row should contain the current best-known phase, expressed as 1, 2 or 3. The rest of the rows should include voltage readings for each of the meters over time. For an example of the format, please see [this example AMI input](https://github.com/dpinney/omf/blob/master/omf/solvers/sandia_ami_phase_id/sandia_test_data_2k_readings.csv).
 
-0. A .csv file with readings from AMI meters. The first row should contain the names you would like to use to identity each meter. The second row should contain the current best-known phase, expressed as 1, 2 or 3. The rest of the rows should include voltage readings for each of the meters over time. The read resolution For an example of the format, please see [this example AMI input](https://github.com/dpinney/omf/blob/master/omf/solvers/sandia_ami_phase_id/sandia_test_data_2k_readings.csv).
-
-A data length of at least 8640 datapoints (3 months with 15-min interval data) is recommended.  The algorithm works as an ensemble, thus more data is likely to produce better results, particularly in the case of common data quality issues
+A data length of at least 2880 datapoints (1 month of 15 minute reads) is recommended.  The algorithm works as an ensemble, thus more data is likely to produce better results, particularly in the case of common data quality issues.
 
 ## Model Outputs
 
