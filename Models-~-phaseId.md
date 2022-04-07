@@ -20,11 +20,15 @@ A data length of at least 2880 datapoints (1 month of 15 minute reads) is recomm
 
 A confusion matrix, showing any meters whose label did not match the predicted true phase in the off-diagonal entries:
 
-![](images/phaseId_conf_matrix.png)
+<img width="1136" alt="Screen Shot 2022-04-07 at 9 22 30 AM" src="https://user-images.githubusercontent.com/2131438/162208855-33f02b2e-2adc-4bdd-820b-a4943f869ec3.png">
 
-A list of all meters with their input phases and identified true phases:
+An overview of the confidence scores for each of the predictions, and the percentage of meters that change:
 
-![](images/phaseId_out_table.png)
+<img width="1136" alt="Screen Shot 2022-04-07 at 9 22 38 AM" src="https://user-images.githubusercontent.com/2131438/162208902-13bc5f9e-567c-4c07-9cb7-7c422fab04c1.png">
+
+A list of all meters with their input phases and predicted true phases:
+
+<img width="1136" alt="Screen Shot 2022-04-07 at 9 22 44 AM" src="https://user-images.githubusercontent.com/2131438/162208999-27d3b578-bfa7-4e67-aacd-38a744f7d33a.png">
 
 ## References
 
