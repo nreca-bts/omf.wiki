@@ -14,47 +14,48 @@ Every OMF model is described in a pair of files: a .py file that does the calcul
 
 2. Open the python file (integerSum.py) and modify the html template filename at line 16 to the name of your template. The previous path should contain modelSkeleton.html and be changed to integerSum.html.
 
-	```
-	with open(pJoin(__metaModel__._myDir,"modelSkeleton.html"),"r") as tempFile:
-	template = Template(tempFile.read())
-	```
+```
+with open(pJoin(__metaModel__._myDir,"modelSkeleton.html"),"r") as tempFile:
+template = Template(tempFile.read())
+```
 
-	Becomes:
+Becomes:
 
-	```
-	with open(pJoin(__metaModel__._myDir,"integerSum.html"),"r") as tempFile:
-	template = Template(tempFile.read())
-	```
+```
+with open(pJoin(__metaModel__._myDir,"integerSum.html"),"r") as tempFile:
+template = Template(tempFile.read())
+```
 
 This argument must be correct because it is passed to the renderTemplate function, which is responsible for loading all the inputs, outputs and other variables required by the user interface. The renderTemplate function is specifically used in the OMF for passing the input and output after the model successfully runs to the metaModel, the master controller of the OMF containing the functions common to all models which then loads the user interface on the web page.
 
 3. Open the template file integerSum.html, and change the title text on line 23 and modelType text on lines 30-31 to match the new model. 
-	```
-	<p id="titleText">A barebones skeleton of a new model</p>
-	```
 
-	Becomes:
+```
+<p id="titleText">A barebones skeleton of a new model</p>
+```
 
-	```
-	<p id="titleText">New Integer Sum Model</p>
-	```
+Becomes:
 
-	And
+```
+<p id="titleText">New Integer Sum Model</p>
+```
 
-	```
+And
+
+```
 <div class="shortInput">
 	<label>Model Type <a href="https://github.com/dpinney/omf/wiki/Models:-modelSkeleton" target="blank">Help?</a></label>
 	<input type="text" id="modelType" name="modelType" value="modelSkeleton" readonly/>
 </div>
-	```
-	Becomes:
+```
+Becomes:
 
-	```
+```
 <div class="shortInput">
 	<label>Model Type <a href="https://github.com/dpinney/omf/wiki/Models:-integerSum" target="blank">Help?</a></label>
 	<input type="text" id="modelType" name="modelType" value="integerSum" readonly/>
 </div>
-	```
+```
 
 4. Now test the changes so far before proceeding. Create and run a new model in your web browser ensuring the parameters changed before are correct. For the Integer Sum Model we have been working with so far, the screen will look as follows:
 
