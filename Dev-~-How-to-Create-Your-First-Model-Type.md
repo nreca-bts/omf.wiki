@@ -69,42 +69,42 @@ You may have noticed the output does not mathematically add the sum of the two i
 
 5. Go to the section “Model operations goes here” at line 43. Modify the lines after line 43. For the integer sum model, the prior code from the skeleton will only have to be slightly modified to achieve the functionality desired. 
 
-	```
-	# Model operations goes here.
-	inputOne = inputDict.get("input1", 123)
-	inputTwo = inputDict.get("input2", 867)
-	output = inputOne + inputTwo
-	outData["output"] = output
-	# Model operations typically ends here.
-	```
+```
+# Model operations goes here.
+inputOne = inputDict.get("input1", 123)
+inputTwo = inputDict.get("input2", 867)
+output = inputOne + inputTwo
+outData["output"] = output
+# Model operations typically ends here.
+```
 
-	Becomes:
+Becomes:
 
-	```
-	# Model operations goes here.
-	Num1 = inputDict.get("integer1", 123)
-	Num2 = inputDict.get("integer2", 867)
-	output = float(Num1) + float(Num2)
-	outData["output"] = output
-	# Model operations typically ends here.
-	```
+```
+# Model operations goes here.
+Num1 = inputDict.get("integer1", 123)
+Num2 = inputDict.get("integer2", 867)
+output = float(Num1) + float(Num2)
+outData["output"] = output
+# Model operations typically ends here.
+```
 
 6. For function changes such as input name changes or additional inputs we'll have to add the inputs to the html template. For the integer model, we'll only have to modify the previous inputs input1 and input2 to integer 1 and integer 2 an (lines 55 and 59):
 
-	```
-	<label class="tooltip">Integer 1<span class="classic">Enter an input of any kind.</span></label>
+```
+<label class="tooltip">Integer 1<span class="classic">Enter an input of any kind.</span></label>
 <input type="text" id="integer1" name="integer1" required="required"/>
 <label class="tooltip">Integer 2<span class="classic">Enter an input of another kind.</span></label>
 <input type="text" id="integer2" name="integer2" required="required"/>
-	```
+```
 
-	We'll also add input validation so that only integers can be submitted, via the pattern attribute:
+We'll also add input validation so that only integers can be submitted, via the pattern attribute:
 
-	```
-	# Model operations goes here.
-	<input type="text" id="integer1" name="integer1" pattern="^\d+\.?\d*$" required="required"/>
+```
+# Model operations goes here.
+<input type="text" id="integer1" name="integer1" pattern="^\d+\.?\d*$" required="required"/>
 <input type="text" id="integer2" name="integer2” pattern="^\d+\.?\d*$" required="required"/>
-	```
+```
 
 7. Test the model functionality by re-running the integerSum model and confirming the results are now correct. We have now successfully created our first model to add up two numbers!
 
@@ -116,15 +116,16 @@ The test case runs the model from the command line with pre-set values, without 
 
 8. Change the names input1 and input 2 to integer1 and integer2, updating their default values as well. 
 
-	```
-	inData = {"input1": "abc1 Easy as...",
-		"input2": "123 Or Simple as..."}
-	```
+```
+inData = {"input1": "abc1 Easy as...",
+	"input2": "123 Or Simple as..."}
+```
 
-	Becomes:
+Becomes:
 
-	```
-	inData = {"integer1": "123",
-		"integer2": "456"}
-	```
+```
+inData = {"integer1": "123",
+	"integer2": "456"}
+```
+
 9. You can run the test by executing the models python file at commandline.  It should display output similar to when running the model from the web interface by opening two new browser tabs, one with a blank input-free template and one with the output derived from the test inputs.
