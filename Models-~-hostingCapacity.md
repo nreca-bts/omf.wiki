@@ -2,10 +2,9 @@
 
 ### Walkthrough
 
-Inputs:
-Meter Data:
-Algorithm:
-Circuit (Optional):
+Meter Data: Input file in a .csv format including meter data <br />
+Algorithm: sandia1, sandia2
+Circuit (Optional): <br />
 
 ### Meter Data input CSV file format
 
