@@ -3,43 +3,43 @@
 The [cyberInverters model](https://www.omf.coop/quickNew/cyberInverters) shows the impacts of inverter hacks on a feeder including system voltages, regulator actions, and capacitor responses. It leverages [PyCIGAR](https://dst.lbl.gov/security/project/ceds-cigar/), which is a computational framework for deep Reinforcement Learning and control experiments for the distributed grid, developed by LBNL.
 
 ### Installation of pycigar for local OMF instances
-Install pycigar module by following [these instructions](). You may need to do the following:
-    pip install ray
-    pip install dataclasses
-    pip install ray[tune]
-    pip install gym
-    pip install dm-tree
-You may also need to ensure the following pycigar version restrictions are satisfied:
-    pyglet<=1.5.0,>=1.4.0
-    setuptools>=41.0.0
-    ray==1.0.0
-    numpy<1.19.0
-    scipy==1.4.1
-    six>=1.12.0
-    cloudpickle<1.4.0,>=1.2.0
+Install pycigar module by following [these instructions](). You may need to do the following: <br />
+    pip install ray <br />
+    pip install dataclasses <br />
+    pip install ray[tune] <br />
+    pip install gym <br />
+    pip install dm-tree <br />
+You may also need to ensure the following pycigar version restrictions are satisfied: <br />
+    pyglet<=1.5.0,>=1.4.0 <br />
+    setuptools>=41.0.0 <br />
+    ray==1.0.0 <br />
+    numpy<1.19.0 <br />
+    scipy==1.4.1 <br />
+    six>=1.12.0 <br />
+    cloudpickle<1.4.0,>=1.2.0 <br />
     
-if you receive an error indicating "no module named 'tree' ", try 
-    pip uninstall tree
-    pip uninstall dm-tree
-    pip install --upgrade ray (optional)
-    pip install dm-tree
+if you receive an error indicating "no module named 'tree' ", try <br />
+    pip uninstall tree <br />
+    pip uninstall dm-tree <br />
+    pip install --upgrade ray (optional) <br />
+    pip install dm-tree <br />
 
 ### Walkthrough
 
 Inputs:
-Simulation start date: The date and time at which the simulation begins, in ISO (?) format YYYY-MM-DDTHH:mm:SSZ
-Simulation length: The duration of the simulation, in the units indicated by the Simulation Units input field. Note that the model applies a warm-up period of 100 to this number, making the full simulation time equal to this number plus 100.
-Simulation length units: The measurement units that are to be applied to the Simulation Length input field.
-Feeder: Click the button to visualize and modify the loaded circuit. ieee 37 is supplied by default. Users may also load a new .dss circuit definition file into the model by choosing File>OpenDSS Conversion... Note that certain syntax restrictions apply (link to a document of syntax requirements?)
-OpenDSS Editor: Click the button to edit the circuit elements in a text-based format using opendss syntax. Note that certain syntax restrictions apply (link to a document of syntax requirements?)
-Load and PV Output
-Brakpoints File Input: 
-Miscellaneous File Input:
-Storage File Input:
-Attack Agent Variable:
-Hack Percetnage:
-Defense Agent Variable:
-Train: 
+Simulation start date: The date and time at which the simulation begins, in ISO (?) format YYYY-MM-DDTHH:mm:SSZ <br />
+Simulation length: The duration of the simulation, in the units indicated by the Simulation Units input field. Note that the model applies a warm-up period of 100 to this number, making the full simulation time equal to this number plus 100. <br />
+Simulation length units: The measurement units that are to be applied to the Simulation Length input field. <br />
+Feeder: Click the button to visualize and modify the loaded circuit. ieee 37 is supplied by default. Users may also load a new .dss circuit definition file into the model by choosing File>OpenDSS Conversion... Note that certain syntax restrictions apply (link to a document of syntax requirements?) <br />
+OpenDSS Editor: Click the button to edit the circuit elements in a text-based format using opendss syntax. Note that certain syntax restrictions apply (link to a document of syntax requirements?) <br />
+Load and PV Output <br />
+Brakpoints File Input: <br />
+Miscellaneous File Input: <br />
+Storage File Input: <br />
+Attack Agent Variable: <br />
+Hack Percetnage: <br />
+Defense Agent Variable: <br />
+Train: <br />
 
 ![energyStorageInput](images/energyStorage_Inputs.jpg)
 
