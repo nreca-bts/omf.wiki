@@ -12,15 +12,15 @@ Circuit (Optional):
 [busname, datetime, volts reading, kwWatts reading, kVAR reading, _latitude, _longitude_, _service_tx_name_, _phase count_]
 _Input columns italicized are optional_
 
-busname: any string
-datetime: YYYY-MM-DDTHH:mmZ
-volts reading: any float/decimal, must be actual not PU
-kW reading: any float, avg over the measurement interval
-kVAR reading: any float, avg over the measurement interval
-latitude: any float
-longitude: any float
-service_tx_name: any string
-phase_count: "1" or "3"
+busname: any string <br />
+datetime: YYYY-MM-DDTHH:mmZ <br />
+volts reading: any float/decimal, must be actual not PU <br />
+kW reading: any float, avg over the measurement interval <br />
+kVAR reading: any float, avg over the measurement interval <br />
+latitude: any float <br />
+longitude: any float <br />
+service_tx_name: any string <br />
+phase_count: "1" or "3" <br />
 
 ## Example of .csv input file:
 ...
