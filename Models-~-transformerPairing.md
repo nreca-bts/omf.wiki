@@ -28,4 +28,6 @@ The test voltage AMI file: [here](https://github.com/dpinney/omf/blob/master/omf
 The test realPower AMI file: [here](https://github.com/dpinney/omf/blob/master/omf/static/testFiles/transformerPairing/realPowerData_AMI.csv)<br />
 The test reactivePower AMI file: [here](https://github.com/dpinney/omf/blob/master/omf/static/testFiles/transformerPairing/reactivePowerData_AMI.csv)<br />
 
+##### Model Inputs
+
 ## References
