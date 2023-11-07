@@ -18,7 +18,7 @@ customer_2
 ```
 <br />
 The voltage file is voltage AMI data; each row contains comma separated voltage values for the customer corresponding to the customer CSV. This means that the voltage values in row 0 correspond to the customer listed in row 0 of the customerCSV file. This pattern is followed for the real and reactive power CSVs.<br />
-<br />
+
 An example of what one of these files looks like:<br />
 ```
 5.0738492473829432e+02,5.0738492473829432e+02,5.0738492473829432e+02,5.0738492473829432e+02
