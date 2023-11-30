@@ -33,7 +33,7 @@ TBD.
 
 Solar photovoltaic (PV) system costs are now dominated by non-hardware or “soft” costs (e.g., customer acquisition, permitting, and interconnection costs). Public-facing hosting capacity (HC) maps have been key factors to reducing solar soft costs; HC maps, like the example in Figure 1, are visual representations of the maximum amount of solar that can be installed at various locations without adverse effects on the distribution network (i.e., locational HC). These maps can enable streamlined interconnection processes and direct access to siting and permitting data for stakeholders and decision-makers.
 
-| ![InterconnectionMap](images/gridlabMulti_MeterVoltages.jpg) |
+| ![InterconnectionMap](images/hostingCapacity_map.png) |
 |:--:| 
 | *Figure 1. Public-facing HCA map example* |
 
