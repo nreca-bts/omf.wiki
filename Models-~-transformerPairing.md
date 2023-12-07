@@ -4,7 +4,7 @@ The model is based on code and results developed by [Logan Blakely](https://ener
 
 ## Model Inputs and Outputs
 
-##### File Inputs
+### File Inputs
 The model requires four separate input files, each a .csv file with different readings from AMI meters. 
 The four different files are separated into customer IDs, voltage, real power, and reactive power. Each row of each file corresponds to a customer - respective to the rows customer CSV file. None of the files contain headings.<br />
 <br />
@@ -28,10 +28,16 @@ The test voltage AMI file: [here](https://github.com/dpinney/omf/blob/master/omf
 The test realPower AMI file: [here](https://github.com/dpinney/omf/blob/master/omf/static/testFiles/transformerPairing/realPowerData_AMI.csv)<br />
 The test reactivePower AMI file: [here](https://github.com/dpinney/omf/blob/master/omf/static/testFiles/transformerPairing/reactivePowerData_AMI.csv)<br />
 
-##### Model Outputs
+### Model Outputs
 
 The model output displays a table with a customer ID and the corresponding original labels that were incorrect and the predicted transformer label that they should be.
 
 The model output also shows how many of those predicted labels were modified were accurately modified.
+
+![ModelOutputs](images/transformerPairing_tableAndImprovement.png)
+
+Correlation Coefficient Threshhold
+
+![CorrelationCoefficient] (images/transformerPairing_CorrelationCoefficient.png)
 
 ## References
