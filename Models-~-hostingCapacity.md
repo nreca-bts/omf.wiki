@@ -1,12 +1,14 @@
 ### Introduction
 
-The hostingCapacity model calculates hosting capacity for DERs at the input meter data. Two methods are available: a traditional circuit-based option, and a data-driven option that only requires meter data.
+The hostingCapacity model calculates hosting capacity for DERs at the input meter data. 
+
+Two methods are available: a traditional circuit-based option or "Model Based Hosting Capacity", and an AMI-driven option or the "Model Free Hosting Capacity"
 
 ### Walkthrough
 
 Meter Data: Input file in a .csv format including meter data <br />
 Algorithm: sandia1 <br />
-Circuit (Optional): <br />
+DSS Circuit: A .dss file used for the Model Based Hosting Capacity <br />
 
 ### Meter Data input CSV file format
 
@@ -25,10 +27,29 @@ bus1,2019-01-01T00:15Z,124.589564,4.658400059,0.686399996
 bus1,2019-01-01T00:30Z,124.6299914,4.963200092,1.051200032
 ```
 
+### Example of .dss input file: <br />
+
 ### Outputs:
 
-TBD.
+A distribution of the voltage hosting capacity calculated by the MoHCA algorithm based on AMI data.
+| ![Distribution]( images/hostingCapacity_outputDistribution.png ) |
 
+A graph of the voltage and thermal hosting capacity by bus computed by MoHCA algorithm based on AMI data. Additional bar specifies the maximum hosting capacity for that bus.
+The maximum hosting capacity is determined by the minimum between the voltage and thermal HC results.
+| ![MoCHAByBus] (images/hostingCapacity_ByBus.png) |
+
+Data table of value outputs from the MoHCA algorithm based on AMI data. 
+| ![MoCHADataTable] (images/hostingCapacity_AMIDataTable.png) |
+
+Bar graph of voltage and/or thermal hosting capacity violation by bus computed by model-based or "traditional" hosting capacity calculations
+| ![THCBarGraph] (images/hostingCapacity_THCBarGraph.png) |
+
+Map view of the given circuit and colored hosting capacity per bus.
+| ![ModelBasedHCMap] (images/hostingCapacity_modelBasedMap.png) |
+
+Data table of value outputs from the Model Based or Traditional Hosting Capacity algorithm
+| ![ModelBasedDataTable] ( images/hostingCapacity_modelBasedDataTable.png ) |
+ 
 ### Background on Hosting Capacity Methods
 
 Solar photovoltaic (PV) system costs are now dominated by non-hardware or “soft” costs (e.g., customer acquisition, permitting, and interconnection costs). Public-facing hosting capacity (HC) maps have been key factors to reducing solar soft costs; HC maps, like the example in Figure 1, are visual representations of the maximum amount of solar that can be installed at various locations without adverse effects on the distribution network (i.e., locational HC). These maps can enable streamlined interconnection processes and direct access to siting and permitting data for stakeholders and decision-makers.
@@ -39,7 +60,7 @@ Solar photovoltaic (PV) system costs are now dominated by non-hardware or “sof
 
 However, hosting capacity analysis (HCA) must be performed to generate the data for these maps. Conventional model-based HCA methods are time-consuming and computationally intensive, making them impractical for many utilities and co-ops; they require iterative simulations on detailed distribution system models with long computation times. The accuracy of the HC solution is dependent upon the accuracy of the models, which are prone to errors because they require highly detailed information about many different components and are typically created and maintained manually. Some examples of the various inputs required for a typical distribution network model are shown in Figure 2. 
 
-| <img width="1000" alt="image" src="https://user-images.githubusercontent.com/2131438/228268904-b2629a9c-663e-4b99-ace2-f05a4b37a565.png"> |
+| ![ModelBasedHCA](images/hostingCapacity_modelBased.png) |
 |:--:| 
 | *Figure 2. Requirements for conventional model-based HCA* |
 
@@ -49,7 +70,7 @@ Once the model has been created, the locational hosting capacity analysis is con
 
 An overview of the model-free HCA approach is shown in Figure 3. First, smart meter data from a potential PV location is passed into the model-free HCA tool. Next, data-driven algorithms are applied to calculate HC subject to voltage and thermal constraints, and an HC map can be generated and updated for that location. This process can then be repeated for all locations with smart meter data available to fill out the HC map.
 
-| <img width="1000" alt="image" src="https://user-images.githubusercontent.com/2131438/228269114-7dc2b57a-06b6-4090-88ef-2e164d5a3c2d.png"> |
+| ![ModelFreeHCA](images/hostingCapacity_modelFree.png) |
 |:--:| 
 | *Figure 3. Model-free HCA overview* |
 
@@ -57,17 +78,9 @@ This approach has many advantages over conventional model-based HCA methods: 1) 
 
 The input and output requirements of the model-free algorithms are summarized in Figure 4. It is assumed that no distribution system model or topology information is known. Previously developed algorithms to determine customer phasing, transformer groupings, and secondary network information may be leveraged. Note that the MoHCA algorithms are only able to assess local impacts of the interconnection. Impacts on substation equipment, the transmission system, or on protection are outside the scope of this project. All results from MoHCA algorithms will be compared to conventional model-based HCA results for the same datasets.
 
-| <img width="1000" alt="image" src="https://user-images.githubusercontent.com/2131438/228269250-475e818c-96d8-4edb-bdd6-4c6264a777b2.png"> |
+| ![MohcaIO](images/hostingCapacity_mohcaIO.png) |
 |:--:| 
 | *Figure 4. MOHCA inputs and outputs.* |
-
-### Goal of This Model
-
-The MoHCA algorithms will be demonstrated on actual utility data and incorporated into an Open Modeling Framework (OMF) application available at [www.OMF.coop](http://www.omf.coop/). OMF is a free and open-source web modeling platform that allows utility access to advanced algorithms and tools via graphical interface; 100+ utilities are currently active on the platform. The algorithms will also be available as a simple python package (called Mocha_cl) with a command line interface, hosted on Github.
-
-| <img width="1000" alt="image" src="https://user-images.githubusercontent.com/2131438/228269505-e574c183-195d-44ac-a7db-8ca0d5e086f0.png"> |
-|:--:| 
-| *Figure 5. Examples of the OMF application and the open-source command line application.* |
 
 ### Algorithm Updates and Publications
 
@@ -75,44 +88,43 @@ The MoHCA algorithms will be demonstrated on actual utility data and incorporate
 
 This work showcases the vulnerability of model-based HC results to modeling errors, and highlights the potential improvements associated with data-driven analyses. The impacts of common modeling errors like incorrect customer phase labels or customer-transformer groupings were mostly local, affecting the HC results of nearby locations. Other modeling errors like incorrect parameters for voltage regulation equipment or simplified models of low-voltage secondary networks affected the HC results across the entire feeder. 
 
-| <img width="1000" alt="image" src="https://user-images.githubusercontent.com/2131438/228269895-b3e5c036-1ac8-4d1b-8869-1a55d8c74586.png"> |
+| ![ModelBasedErrors](images/hostingCapacity_modelErrorsEx.png) |
 |:--:| 
-| *Figure 6. Change in HC results due to different model error scenarios.* |
+| *Figure 5. Change in HC results due to different model error scenarios.* |
 
 #### “Conditions for Estimation of Sensitivities of Voltage Magnitudes to Complex Power Injections” [2]
 
 Before the voltage-constrained HC can be determined, the voltage sensitivity to changes in real and reactive power at a given location must be understood. This work paper expands on the theoretical basis and algorithms for analyzing sensitivity matrices relating voltage magnitudes to active and reactive power injections. 
 
-| <img width="1000" alt="image" src="https://user-images.githubusercontent.com/2131438/228270071-9327af3e-f55d-4633-9fb5-80da9b8815a4.png"> |
+| ![PowerFactor](images/hostingCapacity_powerFactor.png) |
 |:--:| 
-| *Figure 7. Net reactive and active power injections as parameterized functions of the power factor.* |
+| *Figure 6. Net reactive and active power injections as parameterized functions of the power factor.* |
 
 #### “Calculating PV Hosting Capacity in Low-Voltage Secondary Networks Using Only Smart Meter Data” [3]
 
 This paper presents a linear-regression based algorithm for calculating the voltage-constrained HC using smart meter data. A surface fit was applied to determine the coefficients of real and reactive power changes, which informed an extrapolation step that calculated the maximum PV injections. This algorithm was tested on two different smart meter datasets and was within 0.3 kW of the model-based HC results, on average.
 
-| <img width="1000" alt="image" src="https://user-images.githubusercontent.com/2131438/228270226-ce4631b1-e5dc-4718-80c3-88528a366252.png"> |
+| ![Regression](images/hostingCapacity_regression.png) |
 |:--:| 
-| *Figure 8. Model-free regression-based HC results compared to model-based results.* |
+| *Figure 7. Model-free regression-based HC results compared to model-based results.* |
 
 #### “Predicting Voltage Changes of Low-Voltage Secondary Networks Using Deep Neural Networks” [4]
 
 In this work, a deep neural network (DNN) was trained to predict ∆V given ∆P and ∆Q. After training, the DNN was used to predict voltage impacts of PV injections to calculate V-HC. Two versions of the algorithm were developed (depending on whether customer-transformer groupings are known) and evaluated on two different test circuits. Overall, the DNN approach worked well on the smaller, less complex test cases, but struggled as the size of the feeder and the complexity increased.
 
-| <img width="337" alt="image" src="https://user-images.githubusercontent.com/2131438/228270417-46a53210-88ba-4458-8071-38114358354c.png"> |
+| ![DNNVHC](images/hostingCapacityDNNHC.png) |
 |:--:| 
-| *Figure 9. DNN-based V-HC algorithm.* |
+| *Figure 8. DNN-based V-HC algorithm.* |
 
 #### “A Model-free Approach for Estimating Service Transformer Capacity Using Residential Smart Meter Data” [5] (pending publication)
 
 Before the thermal-constrained HC can be calculated for a specific location, the rating of the service transformer supplying it must be determined. This work adapts parameter estimation techniques to determine the impedance values of two nearby service transformers and then converts those to capacity ratings using a look-up table of known values. Since the topology information is unknown, geographic distance is used as a proxy for electrical distance, and multiples estimates are calculated for the same target transformer using a pair-wise estimation approach from each nearby transformer. Averaging these estimates resulted in 584/591 correct capacity predictions (98.82% accuracy).
 
-| <img width="500" alt="image" src="https://user-images.githubusercontent.com/2131438/228270564-d049f5cb-3054-4309-9fe0-3b2ef8fc7e5b.png"> |
+| ![TransformerCap](images/hostingCapacity_transformerCap.png) |
 |:--:| 
-| *Figure 10. Example of nearby service transformers used to estimate the impedance of the target transformer. * |
+| *Figure 9. Example of nearby service transformers used to estimate the impedance of the target transformer. * |
 
 ### References
-
 
 1. J. A. Azzolini et al., "Improving Behind-the-Meter PV Impact Studies with Data-Driven Modeling and Analysis," in 2022 IEEE 49th Photovoltaics Specialists Conference (PVSC), 2022. Available: https://www.researchgate.net/publication/361172380_Improving_Behind-the-Meter_PV_Impact_Studies_with_Data-Driven_Modeling_and_Analysis
 2. S. Talkington, D. Turizo, S. Grijalva, J. Fernandez, and D. K. Molzahn, "Conditions for Estimation of Sensitivities of Voltage Magnitudes to Complex Power Injections," IEEE Transactions on Power Systems, 2023. doi: 10.1109/TPWRS.2023.3237505. Available: https://ieeexplore.ieee.org/document/10018530
