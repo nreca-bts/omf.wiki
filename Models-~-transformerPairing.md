@@ -38,6 +38,6 @@ The model output also shows how many of those predicted labels were modified wer
 
 Correlation Coefficient Threshhold
 
-![CorrelationCoefficient] (images/transformerPairing_CorrelationCoefficient.png)
+![CorrelationCoefficient](images/transformerPairing_CorrelationCoefficient.png)
 
 ## References
