@@ -26,6 +26,9 @@ bus1,2019-01-01T00:30Z,124.6299914,4.963200092,1.051200032
 ```
 
 ### Model-Based Inputs <br/>
+
+The potential maximum kW threshold that would be added to the system
+
 #### Example of .dss input file: <br />
 
 ## Outputs:
