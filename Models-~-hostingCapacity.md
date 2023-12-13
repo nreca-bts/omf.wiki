@@ -1,4 +1,4 @@
-### Introduction
+## Introduction
 
 The hostingCapacity model calculates hosting capacity for DERs at the input meter data. 
 
@@ -28,7 +28,7 @@ bus1,2019-01-01T00:30Z,124.6299914,4.963200092,1.051200032
 ### Model-Based Inputs <br/>
 #### Example of .dss input file: <br />
 
-### Outputs:
+## Outputs:
 
 A distribution of the voltage hosting capacity calculated by the MoHCA algorithm based on AMI data.
 ![Distribution](images/hostingCapacity_outputDistribution.png)
@@ -49,7 +49,7 @@ Map view of the given circuit and colored hosting capacity per bus.
 Data table of value outputs from the Model Based or Traditional Hosting Capacity algorithm
 ![ModelBasedDataTable](images/hostingCapacity_modelBasedDataTable.png)
  
-### Background on Hosting Capacity Methods
+## Background on Hosting Capacity Methods
 
 Solar photovoltaic (PV) system costs are now dominated by non-hardware or “soft” costs (e.g., customer acquisition, permitting, and interconnection costs). Public-facing hosting capacity (HC) maps have been key factors to reducing solar soft costs; HC maps, like the example in Figure 1, are visual representations of the maximum amount of solar that can be installed at various locations without adverse effects on the distribution network (i.e., locational HC). These maps can enable streamlined interconnection processes and direct access to siting and permitting data for stakeholders and decision-makers.
 
