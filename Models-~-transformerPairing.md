@@ -1,6 +1,6 @@
 ## Overview
 
-The model is based on code and results developed by [Logan Blakely](https://energy.sandia.gov/programs/electric-grid/advanced-grid-modeling/key-personnel/logan-blakely/) and [Matthew Reno](https://energy.sandia.gov/programs/electric-grid/advanced-grid-modeling/key-personnel/matthew-j-reno/) at Sandia National Laboratory.
+The model corrects GIS errors where meters are not associated with the correct transformer. It does this by calculating voltage and power correlations between meters. It is based on code and results developed by [Logan Blakely](https://energy.sandia.gov/programs/electric-grid/advanced-grid-modeling/key-personnel/logan-blakely/) and [Matthew Reno](https://energy.sandia.gov/programs/electric-grid/advanced-grid-modeling/key-personnel/matthew-j-reno/) at Sandia National Laboratory.
 
 ## Model Inputs and Outputs
 
