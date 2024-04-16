@@ -1,4 +1,4 @@
-omf.derConsumer is a new model currently under development. Check back in the coming months for updates!
+omf.models.derConsumer is a new model currently under development. Check back in the coming months for updates!
 
 
 ### Introduction
