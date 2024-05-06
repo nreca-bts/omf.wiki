@@ -6,6 +6,16 @@ omf.models.resilientCommunity is a new model currently under development. Check 
 
 Social vulnerability is a concept that provides a comprehensive overview of the factors influencing community resilience in the face of disasters. It highlights the importance of understanding vulnerability beyond physical infrastructure damage to encompass societal elements such as socioeconomic status, demographics, and access to resources. By recognizing these social dimensions,The omf.models.resilientCommunity enhances disaster preparedness and response efforts to better support communities disproportionately affected by disasters. The introduction sets the stage for exploring how social vulnerability assessments can inform mitigation strategies and promote equitable resilience across diverse populations.
 
+
+omf.models.resilientCommunity can be used to:
+* Assess community need during emergency preparedness planning
+* Decide how many emergency personnel are required to assist people.
+* Identify areas in need of emergency shelters.
+* Create a plan to evacuate people, accounting for those who have special needs, such as those without vehicles, the elderly, or people who do not speak English well.
+* Identify communities that will need continued support to recover following an emergency or natural disaster.
+
+
+
  
 ### Walkthrough
 (Descriptions of required input formats, how to prepare a custom model. Inputs from the default model are used as illustrative examples.)
