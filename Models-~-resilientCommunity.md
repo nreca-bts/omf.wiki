@@ -10,7 +10,7 @@ Social vulnerability is a concept that provides a comprehensive overview of the 
 omf.models.resilientCommunity can be used to:
 * Assess community need during emergency preparedness planning
 * Decide how many emergency personnel are required to assist people.
-* Identify areas in need of emergency shelters.
+* Identify areas and pieces of equipment in need of assistance in emergencies.
 * Create a plan to evacuate people, accounting for those who have special needs, such as those without vehicles, the elderly, or people who do not speak English well.
 * Identify communities that will need continued support to recover following an emergency or natural disaster.
 
