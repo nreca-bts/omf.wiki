@@ -20,14 +20,15 @@ omf.models.resilientCommunity can be used to:
 ### Walkthrough
 (Descriptions of required input formats, how to prepare a custom model. Inputs from the default model are used as illustrative examples.)
 
-![image](https://github.com/dpinney/omf/assets/111519747/9e9219a5-4f14-486a-b710-a9218e4832bb)
+![image](https://github.com/dpinney/omf/assets/111519747/9c4eec32-718d-47a6-8f07-694c270e7f57)
 
 **Model Requirements**
 
-Users must specify whether they want to include Lines, Transformers, Buses, or Fuses within the analysis.
+Users must specify whether they want to include Lines, Transformers, or Fuses within the analysis. 
+
+Also whether there should be a refresh of the data files use
 
 The “Loads Coloring By” selection is optional and up to the user.
-
 
 
 
