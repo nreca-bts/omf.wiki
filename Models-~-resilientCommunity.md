@@ -4,9 +4,7 @@ omf.models.resilientCommunity is a new model currently under development. Check 
 ### Introduction
 (Describes the purpose of the model and the use cases it was developed to address.)
 
-As societies continue to grow and progress in new ways, the way we view the resilience of a communtity changes.
-
-The resilient community model incorporates social data in its evaluation of electrical systems in order to determine the relative impact of outages to individual consumers, and uses this to identify the pieces of distribution system equipment that are most critical to the community it serves. This supports the inclusion of community impacts in resilience considerations
+Social vulnerability is a concept that provides a comprehensive overview of the factors influencing community resilience in the face of disasters. It highlights the importance of understanding vulnerability beyond physical infrastructure damage to encompass societal elements such as socioeconomic status, demographics, and access to resources. By recognizing these social dimensions,The omf.models.resilientCommunity enhances disaster preparedness and response efforts to better support communities disproportionately affected by disasters. The introduction sets the stage for exploring how social vulnerability assessments can inform mitigation strategies and promote equitable resilience across diverse populations.
 
  
 ### Walkthrough
