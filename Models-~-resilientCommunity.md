@@ -31,7 +31,7 @@ As well as whether there should be a data refresh, this is where the associated 
 The “Loads Coloring By” selection is optional and up to the user.
 
 
-The default inputs
+The default inputs are what are shown in the image above
 
 
 
