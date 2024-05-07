@@ -26,7 +26,7 @@ omf.models.resilientCommunity can be used to:
 
 Users must specify whether they want to include Lines, Transformers, or Fuses within the analysis. 
 
-Also whether there should be a refresh of the data files use
+As well as whether there should be a data refresh, this is where the associated Fema NRI File should be updated or not
 
 The “Loads Coloring By” selection is optional and up to the user.
 
