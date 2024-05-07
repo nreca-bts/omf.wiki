@@ -37,3 +37,11 @@ The default inputs are what are shown in the image above
 
 ### Model Results
 (Descriptions of model outputs and how to interpret them in context of the model use case(s).)
+
+
+![image](https://github.com/dpinney/omf/assets/111519747/d9f95617-aebd-4148-b010-e28b41f0e305)
+
+
+
+
+![image](https://github.com/dpinney/omf/assets/111519747/c1e381b3-2caa-41c0-bf64-d5b60f0b4d60)
