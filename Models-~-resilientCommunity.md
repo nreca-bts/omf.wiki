@@ -49,3 +49,14 @@ A table listing all the objects within the given circuit
 #### Object Table
 
 ![image](https://github.com/dpinney/omf/assets/111519747/c1e381b3-2caa-41c0-bf64-d5b60f0b4d60)
+
+
+
+
+#### Base Criticality Evaluation
+
+
+
+
+
+#### Community Criticality Evaluation
