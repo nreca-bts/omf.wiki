@@ -35,7 +35,11 @@ For the resilientCommunity model, users must specify whether they want to includ
 
 As well as whether there should be a data refresh, this is where the associated Fema NRI File should be updated or not
 
-The “Loads Coloring By” selection is optional and up to the user.
+
+![image](https://github.com/dpinney/omf/assets/111519747/78170501-9500-4911-9fbe-342a7732712a)
+
+
+The “Loads Coloring By” selection is optional and up to the user to select from the following choices.
 
 
 The default inputs are what are shown in the image above
