@@ -28,6 +28,7 @@ omf.models.resilientCommunity can be used to:
 **(Descriptions of required input formats, how to prepare a custom model. Inputs from the default model are used as illustrative examples.)**
 
 ![image](https://github.com/dpinney/omf/assets/111519747/9c4eec32-718d-47a6-8f07-694c270e7f57)
+_An image depicting the resilientCommunity default model inputs_
 
 **Model Requirements**
 
@@ -40,10 +41,6 @@ As well as whether there should be a data refresh, this is where the associated 
 
 
 The “Loads Coloring By” selection is optional and up to the user to select from the following choices.
-
-
-The default inputs are what are shown in the image above
-
 
 
 ### Model Results
