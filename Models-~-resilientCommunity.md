@@ -40,6 +40,7 @@ The “Loads Coloring By” selection is optional and up to the user to select f
 
 
 ![image](https://github.com/dpinney/omf/assets/111519747/78170501-9500-4911-9fbe-342a7732712a)
+
 _ Various options for loads coloring by _
 
 
@@ -52,10 +53,13 @@ A map displaying the circuit along with social vulnerability index
 
 ![image](https://github.com/dpinney/omf/assets/111519747/d9f95617-aebd-4148-b010-e28b41f0e305)
 
+_image displaying example circuit map_
+
 
 #### Object Table
 
 ![image](https://github.com/dpinney/omf/assets/111519747/c1e381b3-2caa-41c0-bf64-d5b60f0b4d60)
+
 _table listing all the objects within the given circuit, and their base and community criticality values_
 
 
