@@ -12,7 +12,7 @@ This model uses data from Federal Emergency Management Agency National Risk Inde
 >  * Risk of severe weather (e.g. wildfire, ice storm, hurricane, lightning, heat/cold wave, etc.)
 >  * Expected financial loss due to natural hazards.
 
-**Can expand more on the intricacies of the fema risk index variables**
+**<----Can expand more on the intricacies of the fema risk index variables------>**
 
 
 omf.models.resilientCommunity can be used to:
