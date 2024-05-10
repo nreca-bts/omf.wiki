@@ -40,7 +40,7 @@ The “Loads Coloring By” selection is optional and up to the user to select f
 
 
 ![image](https://github.com/dpinney/omf/assets/111519747/78170501-9500-4911-9fbe-342a7732712a)
-_Various options for loads coloring by _
+_ Various options for loads coloring by _
 
 
 ### Model Results
