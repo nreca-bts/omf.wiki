@@ -102,5 +102,23 @@ The Community Criticality Score (CCS) is an estimation that is similar to the BC
 This value is given either as a score which is a raw count, or as an index, which is a percentile value
 
 
+#### Calculation / Process
 
-##### Calculation
+The Base Criticality Score for a load is calculated by the following : 
+
+```math
+
+\text{Community Criticality}_{Load} = BCS_{Load} * SVI_{Score}
+```
+
+
+
+
+The Community Criticality Score for a piece of equipment is calculated by the following : 
+
+```math
+
+\text{Community Criticality}_{Equipment} =
+```
+
+
