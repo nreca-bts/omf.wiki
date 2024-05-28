@@ -81,7 +81,7 @@ The Base Criticality Score for a load is calculated by the following :
 
 ```math
 
-\text{Base Criticality}_{Load} = \frac{\sqrt{kw^2 + kvar^2}}{kva} * N$
+\text{Base Criticality}_{Load} = \frac{\sqrt{kw^2 + kvar^2}}{kva} * N
 ```
 
 > ![image](https://github.com/dpinney/omf/assets/111519747/6ae69204-acb4-466e-8545-5ce681eb9084)
