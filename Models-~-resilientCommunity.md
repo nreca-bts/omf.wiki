@@ -14,8 +14,6 @@ This model uses data from Federal Emergency Management Agency National Risk Inde
 
 Learn more about the [Federal Emergency Management Agency National Risk Index](https://hazards.fema.gov/nri/determining-risk)
 
-**<----Can expand more on the intricacies of the fema risk index variables------>**
-
 
 omf.models.resilientCommunity can be used to:
 >  * Assess community need during emergency preparedness planning
