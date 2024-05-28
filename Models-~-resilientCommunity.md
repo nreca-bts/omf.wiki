@@ -106,7 +106,7 @@ The Base Criticality Score for a piece of equipment is calculated by the followi
 
 where, 
 
-*  $BCS_Load$, opendss property used to compute active (real) power, portion of power that is absorbed and used by the load.
+*  $BCS_{Load}$, opendss property used to compute active (real) power, portion of power that is absorbed and used by the load.
 
 
 
