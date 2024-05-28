@@ -83,6 +83,9 @@ The Base Criticality Score for a load is calculated by the following :
 
 \text{Base Criticality}_{Load} = \frac{\sqrt{kw^2 + kvar^2}}{pd} * N
 ```
+
+where, 
+
 *  _kw_, opendss property used to compute active (real) power, portion of power that is absorbed and used by the load.
 *  _kvar_, opendss property represents the reactive (imaginary) power, power that is not used that flows throughout a grid.
 *  _pd_, peak demand (in 𝑘𝑣𝑎) for the average served by the system
@@ -100,6 +103,11 @@ The Base Criticality Score for a piece of equipment is calculated by the followi
 
 \text{Base Criticality}_{Equipment} = \sum_{i=0}^{n}BCS_{Load_{i}}
 ```
+
+where, 
+
+*  $BCS_Load$, opendss property used to compute active (real) power, portion of power that is absorbed and used by the load.
+
 
 
 #### Community Criticality Evaluation
