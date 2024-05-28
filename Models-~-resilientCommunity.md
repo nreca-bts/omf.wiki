@@ -126,7 +126,7 @@ The Community Criticality Score for a load is calculated by the following :
 where, 
 
 * $BCS_{Load}$, the Base Criticality of the given load
-* $SOVI_{Score}, the Social Vulnerability score at the location of the load
+* $SOVI_{Score}$, the Social Vulnerability score at the location of the load
 
 
 
