@@ -140,4 +140,4 @@ The Community Criticality Score for a piece of equipment is calculated by the fo
 where, 
 
 * $CCS_{Load}$, the Community Criticality of the given load
-* $SOVI_{Score}, the Social Vulnerability at the location of the given load
+* $SOVI_{Score}$, the Social Vulnerability at the location of the given load
