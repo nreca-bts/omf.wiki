@@ -76,7 +76,7 @@ It currently reflects the number of individuals served by a piece of equipment w
 
 The Base Criticality Score for a load is calculated by the following : 
 
-$\text{Base Criticality}_{Load} = \frac{2x}{3}$
+$\text{Base Criticality}_{Load} = \frac{/sqrt{kw^2 + kvar^2}}{kva} * N$
 
 > ![image](https://github.com/dpinney/omf/assets/111519747/6ae69204-acb4-466e-8545-5ce681eb9084)
 
