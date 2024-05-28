@@ -29,7 +29,8 @@ omf.models.resilientCommunity can be used to:
 **(Descriptions of required input formats, how to prepare a custom model. Inputs from the default model are used as illustrative examples.)**
 
 ![image](https://github.com/dpinney/omf/assets/111519747/9c4eec32-718d-47a6-8f07-694c270e7f57)
-$\tab \tab$ _An image depicting the resilientCommunity default model inputs_
+
+\left _An image depicting the resilientCommunity default model inputs_
 
 **Model Requirements**
 
