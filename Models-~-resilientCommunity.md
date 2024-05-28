@@ -72,6 +72,7 @@ It currently reflects the number of individuals served by a piece of equipment w
 
 ##### Calculation
 
+![image](https://github.com/dpinney/omf/assets/111519747/6e46b258-6f33-400a-9780-3928d4f7125b)
 
 
 
