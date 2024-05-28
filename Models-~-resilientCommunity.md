@@ -106,9 +106,7 @@ The Base Criticality Score for a piece of equipment is calculated by the followi
 
 where, 
 
-*  $BCS_{Load}$, opendss property used to compute active (real) power, portion of power that is absorbed and used by the load.
-
-
+*  $BCS_{Load}$, the Base Criticality of the given load
 
 #### Community Criticality Evaluation
 
@@ -119,13 +117,16 @@ This value is given either as a score which is a raw count, or as an index, whic
 
 #### Calculation / Process
 
-The Base Criticality Score for a load is calculated by the following : 
+The Community Criticality Score for a load is calculated by the following : 
 
 ```math
 
 \text{Community Criticality}_{Load} = BCS_{Load} * SVI_{Score}
 ```
+where, 
 
+* $BCS_{Load}$, the Base Criticality of the given load
+* $SOVI_{Score}, the Social Vulnerability score at the location of the load
 
 
 
@@ -136,4 +137,7 @@ The Community Criticality Score for a piece of equipment is calculated by the fo
 \text{Community Criticality}_{Equipment} = \frac{1}{\sum\limits_{j=0}^{n}SVI_{SCORE_{j}}} * \sum_{x=0}^{k} CCS_{Load_{x}}
 ```
 
+where, 
 
+* $CCS_{Load}$, the Community Criticality of the given load
+* $SOVI_{Score}, the Social Vulnerability at the location of the given load
