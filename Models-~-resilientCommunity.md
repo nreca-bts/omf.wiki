@@ -81,12 +81,12 @@ The Base Criticality Score for a load is calculated by the following :
 
 ```math
 
-\text{Base Criticality}_{Load} = \frac{\sqrt{kw^2 + kvar^2}}{kva} * N
+\text{Base Criticality}_{Load} = \frac{\sqrt{kw^2 + kvar^2}}{pd} * N
 ```
->  _kw_𝑘𝑤_, opendss property used to compute active (real) power, portion of power that is absorbed and used by the load.
-> _𝑘𝑣𝑎𝑟_, opendss property represents the reactive (imaginary) power, power that is not used that flows throughout a grid.
-> _pd_, peak demand (in 𝑘𝑣𝑎) for the average served by the system
-> _N_, average number of occupants per home.
+*  _kw_, opendss property used to compute active (real) power, portion of power that is absorbed and used by the load.
+*  _kvar_, opendss property represents the reactive (imaginary) power, power that is not used that flows throughout a grid.
+*  _pd_, peak demand (in 𝑘𝑣𝑎) for the average served by the system
+*  _N_, average number of occupants per home.
 
 
 
