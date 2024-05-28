@@ -72,6 +72,8 @@ It currently reflects the number of individuals served by a piece of equipment w
 
 ##### Calculation / Process
 
+<----->**USE LATEX FOR THE EQUATIONS**
+
 The Base Criticality Score for a load is calculated by the following : 
 
 > ![image](https://github.com/dpinney/omf/assets/111519747/6ae69204-acb4-466e-8545-5ce681eb9084)
