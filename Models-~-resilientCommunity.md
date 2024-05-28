@@ -118,7 +118,7 @@ The Community Criticality Score for a piece of equipment is calculated by the fo
 
 ```math
 
-\text{Community Criticality}_{Equipment} = \frac{1}{\sum_{j=0}^{n}SVI_{SCORE_{j}}}
+\text{Community Criticality}_{Equipment} = \frac{1}{\sum\limits_{j=0}^{n}SVI_{SCORE_{j}}}
 
 \sum_{j=0}^{n}SVI_{SCORE_{j}}
 ```
