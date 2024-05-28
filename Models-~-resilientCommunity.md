@@ -86,7 +86,10 @@ The Base Criticality Score for a load is calculated by the following :
 
 The Base Criticality Score for a piece of equipment is calculated by the following : 
 
-> $\text{Base Criticality}_{Equipment} = \sum_{i=0}^{n}BCS_{Load}$
+```math
+
+\text{Base Criticality}_{Equipment} = \sum_{i=0}^{n}BCS_{Load}
+```
 
 > ![image](https://github.com/dpinney/omf/assets/111519747/6e46b258-6f33-400a-9780-3928d4f7125b)
 
