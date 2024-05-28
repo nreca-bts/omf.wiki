@@ -70,8 +70,12 @@ The Base Criticality Score (BCS) is an estimation representing the impact to a c
 
 It currently reflects the number of individuals served by a piece of equipment within an electrical system. This value is given either as a Base Criticality Score, which is a raw count of total individuals served, or by a Base Criticality Index (BCI), which is a percentile value determined by comparing the BCS’s for all circuit equipment to one another and ranking them from 1 to 100, where 1 represents the lowest criticality and 100 represents the highest criticality. 
 
-##### Calculation
+##### Calculation / Process
 
+The Base Criticality Score for a load is calculated by the following : 
+
+
+For Loads
 
 ![image](https://github.com/dpinney/omf/assets/111519747/6ae69204-acb4-466e-8545-5ce681eb9084)
 
