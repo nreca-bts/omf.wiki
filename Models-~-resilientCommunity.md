@@ -83,6 +83,28 @@ Datasets Used:
 1. US Census Planning Database
 2. US Census ACS Data
 
+US Census Planning Database Variables:
+Socioeconomic variables
+* Percent Individuals Below Poverty Level | Poverty level: pct_Prs_Blw_Pov_Lev_ACS_16_20
+* Percent Individuals 16+ Unemployyed | Unemployed: pct_Civ_emp_16p_ACS_16_20
+* Per capita Income | Income: avg_Agg_HH_INC_ACS_16_20
+Housing Composition / Transposition
+* Percent non highschool grads | Highschool: pct_Not_HS_Grad_ACS_16_20
+* Noninstituionalized People under 19 | under19: Civ_noninst_pop_U19_ACS_16_20
+* Non Instituionalized People | noninstitution: Civ_Noninst_Pop_ACS_16_20
+* Percent population under 19 | under19 : Civ_noninst_pop_U19_ACS_16_20 / Civ_Noninst_Pop_ACS_16_20
+* Percent population disabled | disabled: pct_Pop_Disabled_ACS_16_20
+Housing / Transportation
+* Percent Multi-unitstructure | multi: pct_MLT_U10p_ACS_16_20
+* Percent mobile home | mobile: pct_Mobile_Homes_ACS_16_20
+* Percent crowding | crowd: pct_Crowd_Occp_U_ACS_16_20
+
+
+
+
+
+US Census ACS Data Variables:
+* 
 
 
 
