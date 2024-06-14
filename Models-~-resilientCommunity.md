@@ -76,6 +76,15 @@ It currently reflects the number of individuals served by a piece of equipment w
 ##### Calculation / Process
 
 
+Social Vulnerability Calculation:
+
+
+
+
+
+Code Dependencies:
+
+
 
 The Base Criticality Score for a load is calculated by the following : 
 
