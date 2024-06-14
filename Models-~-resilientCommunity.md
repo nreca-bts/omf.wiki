@@ -78,6 +78,11 @@ It currently reflects the number of individuals served by a piece of equipment w
 
 Social Vulnerability Calculation:
 
+Datasets Used:
+
+1. US Census Planning Database
+2. US Census ACS Data
+
 
 
 
