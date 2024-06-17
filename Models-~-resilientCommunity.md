@@ -66,13 +66,6 @@ _image displaying example circuit map_
 
 _table listing all the objects within the given circuit, and their base and community criticality values_
 
-
-#### Base Criticality Evaluation
-
-The Base Criticality Score (BCS) is an estimation representing the impact to a community should that equipment lose functionality leading to outage for downline loads.
-
-It currently reflects the number of individuals served by a piece of equipment within an electrical system. This value is given either as a Base Criticality Score, which is a raw count of total individuals served, or by a Base Criticality Index (BCI), which is a percentile value determined by comparing the BCS’s for all circuit equipment to one another and ranking them from 1 to 100, where 1 represents the lowest criticality and 100 represents the highest criticality. 
-
 ##### Calculation / Process
 
 
@@ -142,7 +135,11 @@ US Census ACS Data Variables:
 * from omf.comms import *
 * from omf.solvers.opendss.dssConvert import *
 
-### Base Criticality Evaluation:
+#### Base Criticality Evaluation
+
+The Base Criticality Score (BCS) is an estimation representing the impact to a community should that equipment lose functionality leading to outage for downline loads.
+
+It currently reflects the number of individuals served by a piece of equipment within an electrical system. This value is given either as a Base Criticality Score, which is a raw count of total individuals served, or by a Base Criticality Index (BCI), which is a percentile value determined by comparing the BCS’s for all circuit equipment to one another and ranking them from 1 to 100, where 1 represents the lowest criticality and 100 represents the highest criticality.
 
 
 The Base Criticality Score for a load is calculated by the following : 
