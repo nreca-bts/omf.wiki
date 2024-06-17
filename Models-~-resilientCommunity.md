@@ -116,6 +116,31 @@ US Census ACS Data Variables:
 
 ### Code Dependencies:
 
+#### Python Packages:
+* import urllib.request
+* import shutil, datetime
+* from os.path import join as pJoin
+* import requests
+* import zipfile
+* import shapefile
+* from io import BytesIO
+* import numpy as np
+* import json
+* import math
+* import pandas as pd
+* from shapely.geometry import Polygon, Point
+* import geopandas as gpd
+* import pygris
+* import networkx as nx
+
+#### OMF packages:
+* from omf import geo
+* from omf.models import __neoMetaModel__
+* from omf.models.__neoMetaModel__ import *
+
+* from omf.solvers.opendss import *
+* from omf.comms import *
+* from omf.solvers.opendss.dssConvert import *
 
 
 The Base Criticality Score for a load is calculated by the following : 
