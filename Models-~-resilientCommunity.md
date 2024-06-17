@@ -108,17 +108,13 @@ US Census ACS Data Variables:
 * Estimate!!Total:!!6 to 17 years:!!Living with one parent: | singleparent6-17: B23008_021E
 * Estimate!!Total:!!Under 6 years:!!Living with one parent: | singleparentu6: B23008_008E
 * Total single parents with u18 child | singleparentu18: B23008_021E + B23008_008E
-* Total familes | family: B23008_001E
-* Percent of single parent families | singleparent: (B23008_021E + B23008_008E)/(B23008_001E)
-* 
-*
-*
-*
+* Total families | family: B23008_001E
+* Percent of single parent families | single-parent: (B23008_021E + B23008_008E)/(B23008_001E)
 
 
 
 
-Code Dependencies:
+### Code Dependencies:
 
 
 
