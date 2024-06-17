@@ -142,6 +142,8 @@ US Census ACS Data Variables:
 * from omf.comms import *
 * from omf.solvers.opendss.dssConvert import *
 
+### Base Criticality Evaluation:
+
 
 The Base Criticality Score for a load is calculated by the following : 
 
