@@ -6,7 +6,7 @@ omf.models.derConsumer is a new model currently under development. Check back in
 
 The derConsumer model evaluates the financial costs of controlling behind-the-meter distributed energy resources (DERs) at the residential level using the National Renewable Energy Laboratory (NREL) Renewable Energy Optimization Tool (REopt) and the OMF virtual battery dispatch module (vbatDispatch).
 
-The estimated runtime of the model (for the first time; including building and compiling the REopt Julia system image) is about 8.5 minutes for MacOS running with an Apple M2 cpu. On a Windows machine, building the REopt Julia system image can take about 1.5 hours. Fortunately, after this initial run the model should compile much faster (on the order of <2 minutes for the same MacOS system). 
+The estimated runtime of the model (for the first time; including building and compiling the REopt Julia system image) is about 8.5 minutes for MacOS running with an Apple M2 cpu. On a Windows machine, building the REopt Julia system image can take about 1.5 hours. Fortunately, after this initial run the model should compile much faster (on the order of 30 seconds for the same MacOS system). 
  
 # Walkthrough
 (Descriptions of required input formats, how to prepare a custom model. Inputs from the default model are used as illustrative examples.)
