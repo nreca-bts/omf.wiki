@@ -110,16 +110,16 @@ US Census ACS Data Variables:
 ### Code Dependencies:
 
 #### Python Packages:
-* import urllib.request
-* import shutil, datetime
-* from os.path import join as pJoin
-* import requests
-* import zipfile
-* import shapefile
+* import [urllib.request](https://docs.python.org/3/library/urllib.html)
+* import [shutil](https://docs.python.org/3/library/shutil.html), [datetime](https://docs.python.org/3/library/datetime.html)
+* from [os.path](https://docs.python.org/3/library/os.path.html) import join as pJoin
+* import [requests](https://pypi.org/project/requests/)
+* import [zipfile](https://docs.python.org/3/library/zipfile.html)
+* import [shapefile](https://pypi.org/project/pyshp/)
 * from io import BytesIO
 * import numpy as np
 * import json
-* import math
+* import [math](https://docs.python.org/3/library/math.html)
 * import pandas as pd
 * from shapely.geometry import Polygon, Point
 * import geopandas as gpd
