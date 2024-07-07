@@ -117,8 +117,8 @@ US Census ACS Data Variables:
 * import [zipfile](https://docs.python.org/3/library/zipfile.html)
 * import [shapefile](https://pypi.org/project/pyshp/)
 * from [io](https://docs.python.org/3/library/io.html) import BytesIO
-* import numpy as np
-* import json
+* import [numpy](https://numpy.org/doc/stable/) as np
+* import [json](https://docs.python.org/3/library/json.html)
 * import [math](https://docs.python.org/3/library/math.html)
 * import [pandas](https://pandas.pydata.org/docs/) as pd
 * from [shapely.geometry](https://pypi.org/project/shapely/) import Polygon, Point
