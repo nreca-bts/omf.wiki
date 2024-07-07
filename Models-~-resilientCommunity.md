@@ -116,15 +116,15 @@ US Census ACS Data Variables:
 * import [requests](https://pypi.org/project/requests/)
 * import [zipfile](https://docs.python.org/3/library/zipfile.html)
 * import [shapefile](https://pypi.org/project/pyshp/)
-* from io import BytesIO
+* from [io](https://docs.python.org/3/library/io.html) import BytesIO
 * import numpy as np
 * import json
 * import [math](https://docs.python.org/3/library/math.html)
-* import pandas as pd
-* from shapely.geometry import Polygon, Point
-* import geopandas as gpd
-* import pygris
-* import networkx as nx
+* import [pandas](https://pandas.pydata.org/docs/) as pd
+* from [shapely.geometry](https://pypi.org/project/shapely/) import Polygon, Point
+* import [geopandas](https://geopandas.org/en/stable/docs.html) as gpd
+* import [pygris](https://walker-data.com/pygris/)
+* import [networkx](https://networkx.org/documentation/latest/) as nx
 
 #### OMF packages:
 * from omf import geo
