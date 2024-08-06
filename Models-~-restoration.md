@@ -1,13 +1,53 @@
 omf.models.restoration is a new model currently under development. Check back in the coming months for updates!
 
 
+***
+
 ### Introduction
-(Describes the purpose of the model and the use cases it was developed to address.)
+The Restoration model uses the PowerModelsONM optimization library from Los Alamos National Labs to find the optimal series of control actions by which microgrids can support loads in an outage scenario. The Restoration model can be informed by social considerations in addition to traditional  financial and technical factors. Users can upload their own load priorities and choose to include metrics for social vulnerability in the restoration approach used. 
 
- 
+The Restoration model seeks to answer the following questions:
+* For a given set of microgrid hardware and (optionally) specified load priorities, what is the optimal series of control actions to keep critical loads available?
+* How does the incorporation of social vulnerability affect the availability of loads, the costs to the utility and consumer-members, and the ability to recover in the case of outage?
+
+
+***
+
 ### Walkthrough
-(Descriptions of required input formats, how to prepare a custom model. Inputs from the default model are used as illustrative examples.)
+The Restoration model requires the following user inputs:
 
+1. A model name (chosen at time of creation)
+
+_Model Specifications_
+
+2. A distribution feeder (in OMD format)
+3. An events file, which specifies the outage being simulated. The schema for this file is available [here](https://lanl-ansi.github.io/PowerModelsONM.jl/stable/schemas/input-events.schema.html). Outages are generally modeled by switches being opened and set to non-dispatchable, representing actions taken to isolate a fault down the line. 
+4. Solution Fidelity, which trades off model runtime for precision in the results.
+5. A load priorities file, which permits the user to specify the relative importance of loads on the system.
+    * Load priorities should range between 0 and 100 inclusive. Any load priorities not explicitly assigned in the file are given a value of 1 by default. A load with a priority of 0 is not considered at all by the simulation. To have uniform load priorities, the user can upload a .JSON file containing only the contents `{}`. Since no loads are included in the file, they are all given the default priority of 1 and weighed evenly against each other.
+    * Example load priorities file contents: \
+      `{ load_1002: 0, load_1003: 50, load_3004: 100 }`
+6. A microgrid tagging file, which labels various microgrids for easier analysis of results. 
+    * Any buses not explicitly assigned a microgrid label are labeled automatically based on the layout of the circuit, agnostic to the microgrid labels assigned to other buses in this file. To have all microgrid labels assigned automatically, the user can upload a .JSON file containing only the contents `{}`.
+    * Note: the microgrid of every bus on the feeder, both those labeled explicitly and automatically, can be found in the file microgridOutputAssignments.csv generated when the model is run.
+    * Example microgrid tagging file contents: \
+      `{ bus1001: 1, bus1002: 1, bus2001: 2, bus2002: 2 }`
+7. Impact of CCI, which determines how much Community Criticality Impact (CCI) is used to weight the importance of each load.
+    * CCI reflects an individual’s relative vulnerability to outages at a load. It is calculated at each load by combining the Base Criticality Score, an estimate of the number of people served by that load, with a Social Vulnerability Score determined based on census data.
+    * The Impact of CCI determines how heavily to weight CCI values when combined with the load priorities from the load priorities file, where “None” indicates to only use load priorities and “High” indicates to weight CCI and load priorities equally. CCI values are combined with load priorities using a weighted Root Mean Square (RMS) formula. The benefit of this formula is that a high CCI can bring up a low load priority significantly, but a low CCI doesn’t bring down a high load priority very much, so loads considered critical by the user are always considered critical by the model.
+
+_Outage Cost Parameters_
+
+8. A Customer Information file, specifying the class of each load on the feeder, the name of the customer, and the peaking season for each load.
+    * This is a CSV with the file format: \
+      `Customer Name, Season, Business Type, Load Name`
+    * In the absence of this file, the Restoration model estimates the load type based on load size, and sets the `Customer Name` equal to the `Load Name` on the feeder.
+9. The restoration cost for outages, which is the cost of restoration labor in $/hr.
+10. The hardware cost for the microgrid under consideration, in USD.
+11. The utility's profit margin on energy sales, as a percentage.
+
+
+***
 
 ### Model Results
 (Descriptions of model outputs and how to interpret them in context of the model use case(s).)
