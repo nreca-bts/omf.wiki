@@ -12,9 +12,11 @@ A prior version of this model relied The model is based on code and results deve
 
 ## Input Format and Requirements
 
-The model requires one main input file, a .csv file with readings from AMI meters. The first row should contain the names you would like to use to identity each meter. The second row should contain the current best-known phase, expressed as 1, 2 or 3. The rest of the rows should include voltage readings for each of the meters over time. For an example of the format, please see [this example AMI input](https://github.com/dpinney/omf/blob/master/omf/solvers/sandia_ami_phase_id/sandia_test_data_2k_readings.csv).
+The model requires one main input file, a .csv file with readings from AMI meters. The first row should contain the names you would like to use to identity each meter. The second row should contain the current best-known phase, expressed as 1, 2 or 3. The rest of the rows should include voltage readings for each of the meters over time. For an example of the format, please see [this example AMI input](https://github.com/dpinney/omf/blob/master/omf/static/testFiles/phaseID/sandia_test_data_2k_readings.csv).
 
-A data length of at least 2880 datapoints (1 month of 15 minute reads) is recommended.  The algorithm works as an ensemble, thus more data is likely to produce better results, particularly in the case of common data quality issues.
+If you have 3 phase loads on the system and each phase is metered separately, you can include that data in your input by giving each phase a separate column. If a 3 phase load has its voltages metered as single value averaging across the phases, you can include that as a column in the input data, but the output obviously will not be assigned to a phase correctly and should show up in the output as a result with a low confidence score.
+
+A data length of at least 2880 datapoints (1 month of 15 minute reads) is recommended, but hourly readings from a full year (8760 data points) should be sufficient. The algorithm works as an ensemble, thus more data is likely to produce better results, particularly in the case of common data quality issues like intermittent missing values.
 
 ## Model Outputs
 
