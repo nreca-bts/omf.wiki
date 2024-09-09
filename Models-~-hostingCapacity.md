@@ -1,6 +1,6 @@
 ## Introduction
 
-The hostingCapacity model calculates hosting capacity for DERs at the input meter data. 
+The hostingCapacity model calculates hosting capacity for DERs.
 
 Two methods are available: <br />
 A model-based or "Traditional" circuit-based option <br />
@@ -8,9 +8,7 @@ An AMI-based or the "Model Free Hosting Capacity" ( MoHCa ) option
 
 ### AMI-Based Inputs <br />
 
-CSV File input
-
-[busname, datetime, volts reading, kwWatts reading, kVAR reading]
+CSV files are used to input meter data with 5 colums: [busname, datetime, volts reading, kwWatts reading, kVAR reading]:
 
 busname: any string <br />
 datetime: YYYY-MM-DDTHH:mmZ <br />
@@ -18,12 +16,16 @@ volts reading: any float/decimal, must be actual not PU <br />
 kW reading: any float, avg over the measurement interval <br />
 kVAR reading: any float, avg over the measurement interval <br />
 
+A minimum of 1 year of readings at the hourly level are required to run the model (i.e. 8,760 time steps). Performance can be improved by user higher resolution data, for example 15-minute intervals (35,040 time steps).
+
 #### Example of .csv input file: <br />
 ```
 bus1,2019-01-01T00:00Z,124.8201353,3.907200098,0.712799966
 bus1,2019-01-01T00:15Z,124.589564,4.658400059,0.686399996
 bus1,2019-01-01T00:30Z,124.6299914,4.963200092,1.051200032
 ```
+
+
 
 ### Model-Based Inputs <br/>
 
