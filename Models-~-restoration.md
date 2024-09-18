@@ -21,6 +21,8 @@ The Restoration model requires the following user inputs:
 _Model Specifications_
 
 2. A distribution feeder (in OMD format)
+    * Simulation time steps are defined by `npts` and the dimensions of `mult` and `qmult` variables, which must all match. These definitions will be utilized by the model according to the OpenDSS usage. For example, in a 24-hour simulation window, each loadshape should have `"npts": "24"` and each `mult` and `qmult` should contain 24 values.
+    * PV scaling can be defined as a loadshape used by PV systems in the .omd file. [PVWatts](https://pvwatts.nrel.gov/) and [PySoda](https://github.com/Ignacio-Losada/SoDa) are available tools to use for generating PV profiles. 
 3. An events file, which specifies the outage being simulated. The schema for this file is available [here](https://lanl-ansi.github.io/PowerModelsONM.jl/stable/schemas/input-events.schema.html). Outages are generally modeled by switches being opened and set to non-dispatchable, representing actions taken to isolate a fault down the line. 
 4. Solution Fidelity, which trades off model runtime for precision in the results.
 5. A load priorities file, which permits the user to specify the relative importance of loads on the system.
