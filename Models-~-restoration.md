@@ -32,7 +32,8 @@ _Model Specifications_
     * Example load priorities file contents: \
       `{ load_1002: 0, load_1003: 50, load_3004: 100 }`
 6. A microgrid tagging file, which labels various microgrids for easier analysis of results. 
-    * Any buses not explicitly assigned a microgrid label are labeled automatically based on the layout of the circuit, agnostic to the microgrid labels assigned to other buses in this file. To have all microgrid labels assigned automatically, the user can upload a .JSON file containing only the contents `{}`.
+    * Any buses not explicitly assigned a microgrid label are labeled automatically based on the layout of the circuit, agnostic to the microgrid labels assigned to other buses in this file. Loads are assigned microgrid labels based on the microgrid of the bus to which they most closely connect. To have all microgrid labels assigned automatically, the user can upload a .JSON file containing only the contents `{}`.
+    * Microgrid labels should only be assigned in such a way that there are switches on the circuit at the boundary of two microgrids, and all buses labeled as belonging to the same microgrid should be reachable from each other without passing through a different microgrid. Labeling infeasible microgrids (such as a microgrid consisting of two buses at opposite ends of the circuit, separated by a different microgrid) may result in erroneous simulation output. 
     * Note: the microgrid of every bus on the feeder, both those labeled explicitly and automatically, can be found in the file microgridOutputAssignments.csv generated when the model is run.
     * Example microgrid tagging file contents: \
       `{ bus1001: 1, bus1002: 1, bus2001: 2, bus2002: 2 }`
