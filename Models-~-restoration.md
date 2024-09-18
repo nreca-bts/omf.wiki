@@ -25,8 +25,8 @@ _Model Specifications_
         * Example: in a 24-hour simulation window, each loadshape should have `"npts": "24"` and each `mult` and `qmult` should contain 24 values.
     * PV scaling can be defined as a loadshape used by PV systems in the OMD file. [PVWatts](https://pvwatts.nrel.gov/) and [PySoda](https://github.com/Ignacio-Losada/SoDa) are available tools to use for generating PV profiles. 
 3. An events file, which specifies the outage being simulated. The schema for this file is available [here](https://lanl-ansi.github.io/PowerModelsONM.jl/stable/schemas/input-events.schema.html). Outages can be modeled in one of two ways: 
-    * By `"event_type": "switch"`, where switches are opened and set to non-dispatchable, representing actions taken to isolate a fault down the line. 
-    * By `"event_type": "fault"`, where a fault is defined for a piece of equipment with a duration in ms, and switch actions are taken by the simulation to isolate the fault. 
+    * `"event_type": "switch"`, wherein switches are opened and set to non-dispatchable, representing actions taken to isolate a fault down the line. 
+    * `"event_type": "fault"`, wherein faults are defined for pieces of equipment with durations in ms, and switch actions are taken by the simulation to isolate the faults. 
         * Note: `duration_ms` can only accept values in multiples of `3.6e6`, the amount of ms in an hour, and does not accept -1 to indicate a permanent fault.
 4. Solution Fidelity, which trades off model runtime for precision in the results.
 5. A load priorities file, which permits the user to specify the relative importance of loads on the system.
