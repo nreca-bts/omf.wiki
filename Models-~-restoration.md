@@ -24,7 +24,10 @@ _Model Specifications_
     * Simulation time steps are defined in the OMD file by `npts` and the dimensions of `mult` and `qmult` variables, which must all match. These definitions will be utilized by the model according to the OpenDSS usage.
         * Example: in a 24-hour simulation window, each loadshape should have `"npts": "24"` and each `mult` and `qmult` should contain 24 values.
     * PV scaling can be defined as a loadshape used by PV systems in the OMD file. [PVWatts](https://pvwatts.nrel.gov/) and [PySoda](https://github.com/Ignacio-Losada/SoDa) are available tools to use for generating PV profiles. 
-3. An events file, which specifies the outage being simulated. The schema for this file is available [here](https://lanl-ansi.github.io/PowerModelsONM.jl/stable/schemas/input-events.schema.html). Outages are generally modeled by switches being opened and set to non-dispatchable, representing actions taken to isolate a fault down the line. 
+3. An events file, which specifies the outage being simulated. The schema for this file is available [here](https://lanl-ansi.github.io/PowerModelsONM.jl/stable/schemas/input-events.schema.html). Outages can be modeled in one of two ways: 
+    * By `"event_type": "switch"`, where switches are opened and set to non-dispatchable, representing actions taken to isolate a fault down the line. 
+    * By `"event_type": "fault"`, where a fault is defined for a piece of equipment with a duration in ms, and switch actions are taken by the simulation to isolate the fault. 
+        * Note: `duration_ms` can only accept values in multiples of `3.6e6`, the amount of ms in an hour, and does not accept -1 to indicate a permanent fault.
 4. Solution Fidelity, which trades off model runtime for precision in the results.
 5. A load priorities file, which permits the user to specify the relative importance of loads on the system.
     * Load priorities should range between 0 and 100 inclusive. Any load priorities not explicitly assigned in the file are given a value of 1 by default. A load with a priority of 0 is not considered at all by the simulation. To have uniform load priorities, the user can upload a .JSON file containing only the contents `{}`. Since no loads are included in the file, they are all given the default priority of 1 and weighed evenly against each other.
