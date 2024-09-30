@@ -2,7 +2,6 @@ omf.models.resilientCommunity is a new model currently under development. Check 
 
 
 ### Introduction
-**(Describes the purpose of the model and the use cases it was developed to address.)**
 
 Social vulnerability is a concept that provides a comprehensive overview of the factors influencing community resilience in the face of disasters. It highlights the importance of understanding vulnerability beyond physical infrastructure damage to encompass societal elements such as socioeconomic status, demographics, and access to resources. By recognizing these social dimensions, omf.models.resilientCommunity enhances disaster preparedness and response efforts to better support communities disproportionately affected by disasters. This introduction sets the stage for exploring how social vulnerability assessments can inform mitigation strategies and promote equitable resilience across diverse populations.
 
@@ -28,7 +27,6 @@ omf.models.resilientCommunity can be used to:
 
  
 ### Walkthrough
-**(Descriptions of required input formats, how to prepare a custom model. Inputs from the default model are used as illustrative examples.)**
 
 ![image](https://github.com/dpinney/omf/assets/111519747/9c4eec32-718d-47a6-8f07-694c270e7f57 "An image depicting the resilientCommunity default model inputs")
 
@@ -49,7 +47,6 @@ _various options for loads coloring by_
 
 
 ### Model Results
-**(Descriptions of model outputs and how to interpret them in context of the model use case(s).)**
 
 A map displaying the circuit along with social vulnerability index 
 
