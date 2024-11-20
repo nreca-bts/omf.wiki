@@ -14,7 +14,10 @@ The estimated runtime of the model (for the first time; including building and c
 ## Inputs
 
 ### General Model Inputs
-* <b> Demand Curve </b> (.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. The demand curve should account for any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility that would result in peak shaving, demand reduction, etc. The derUtilityCost model will assume that the demand curve includes any existing technologies owned by the utility.
+* <b> Demand Curve </b> General Model Inputs
+* <b> Demand Curve </b> (.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. The demand curve should account for any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility such that net demand is portrayed. 
+(.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. The demand curve should account for any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility such that net demand is portrayed. 
+
 * <b> Temperature Curve </b> (.csv file) —  Default: utility_CO_2018_temperatures.csv. This is assumed to be the outdoor air temperature corresponding to the utility’s service area.
 * <b> Latitude </b> (decimal) —  The latitude coordinate of the utility’s approximate service area.
 * <b> Longitude </b> (decimal) —  The longitude coordinate of the utility’s approximate service area.
