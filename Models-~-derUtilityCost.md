@@ -1,5 +1,6 @@
 omf.models.derUtilityCost is a new model currently under development. Check back in the coming months for updates!
 
+# Table of Contents
 
 # Introduction
 (Describes the purpose of the model and the use cases it was developed to address.)
@@ -17,19 +18,29 @@ The estimated runtime of the model (for the first time; including building and c
 * <b> Demand Curve </b> (.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. The demand curve should account for any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility such that net demand is portrayed. 
 (.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. Power generation from any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility should be removed such that only the remaining (net) demand is portrayed. 
 
+
 * <b> Temperature Curve </b> (.csv file) —  Default: utility_CO_2018_temperatures.csv. This is assumed to be the outdoor air temperature corresponding to the utility’s service area.
 * <b> Latitude </b> (decimal) —  The latitude coordinate of the utility’s approximate service area.
 * <b> Longitude </b> (decimal) —  The longitude coordinate of the utility’s approximate service area.
 * <b> Year </b> (int) —  The corresponding year for the Demand Curve values.
 
 ### Financial Inputs
-* <b> URDB Label </b> (string) —  The string of letters and numbers found at the end of the URDB Rate URL. For example, https://openei.org/apps/IURDB/rate/view/5b75cfe95457a3454faf0aea would yield the URDB label 5b75cfe95457a3454faf0aea.
+* <b> URDB Label </b> (string) —  The string of letters and numbers found at the end of the URDB Rate URL. The URDB label is required for REopt to run a financial analysis using this utility rate information. To obtain a URDB label for your utility rate of interest, go to the [OpenEI Utility Rate Database](https://openei.org/wiki/Utility_Rate_Database) and look up the utility rate by entering the zip code, utility name, or country. 
+
+<ol>
+
+  <img width="1120" alt="OpenEI_URDB" src="https://github.com/user-attachments/assets/0e6d7b99-f406-4d78-98d2-5cb47e8faaa9" />
+  <img width="1120" alt="OpenEI_URDB_example" src="https://github.com/user-attachments/assets/f8160910-50bb-4282-8226-d9a3f2a57fb5" />
+
+</ol>
+
+For example, https://openei.org/apps/IURDB/rate/view/5b75cfe95457a3454faf0aea would yield the URDB label 5b75cfe95457a3454faf0aea.
 * <b> Use URDB label to determine demand charge? </b> (Yes/No) —  If yes, model will use the URDB label provided above to determine the demand charge rate. If no, specify the demand charge rate ($/kWh) below.
 * <b> Demand Charge Cost ($/kW) </b> (decimal) - User-defined demand charge that the utility pays per kWh.
 * <b> Financial Projection Length </b> (years) — Default: 25. The number of years to project out estimated financial savings. Must be between 1 and 75 years.
-* <b> Energy Cost </b> ($/kWh) — Cost of energy bought by the utility. I.e. wholesale (not retail) cost.
+* <b> Energy Cost </b> ($/kWh) — Cost of energy bought by the utility. i.e. wholesale (not retail) cost.
 * <b> Energy Compensation </b> ($/kWh) — The dollar amount per kWh compensated to the member-consumer.
-* <b> Subsidy Amount </b> ($) — The total subsidy amount ($) for the entire analysis duration.
+* <b> Subsidy Amount </b> ($) — The total subsidy amount for the entire analysis duration.
 
 ### Chemical Energy Storage Device Inputs
 * <b> Number of Home Chemical Batteries </b> (int) — Default: 100. Total number of residential chemical batteries to model.
