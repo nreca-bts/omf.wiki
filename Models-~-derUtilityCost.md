@@ -15,14 +15,41 @@ The estimated runtime of the model (for the first time; including building and c
 ## Inputs
 
 ### General Model Inputs
-* <b> Demand Curve </b> (.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. The demand curve should account for any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility such that net demand is portrayed. 
-(.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. Power generation from any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility should be removed such that only the remaining (net) demand is portrayed. 
+<ul>
+<li> <b> Demand Curve </b> (.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. The demand curve should account for any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility such that net demand is portrayed. 
+(.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. Power generation from any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility should be removed such that only the remaining (net) demand is portrayed. </li>
+
+<li> <b> Temperature Curve </b> (.csv file) —  Default: open-meteo-denverCO-noheaders.csv. This is assumed to be the outdoor air temperature corresponding to the utility’s service area and time of the provided Demand Curve. The format is the same as the Demand Curve: a .csv file with a length of 8760 values representing the hourly temperature data in degrees Fahrenheit for the entire year. To acquire a temperature curve, go to: 
+
+[OpenMeteo Historical Weather Data API](https://open-meteo.com/en/docs/historical-weather-api#latitude=39.986&longitude=-104.812&start_date=2018-01-01&end_date=2018-12-31&temperature_unit=fahrenheit&timezone=America%2FDenver) 
+
+<ul> 
+<li> Enter the latitude and longitude of the utility or cooperative service area. </li>
+<li> The timezone should be the local time corresponding to the Demand Curve data. </li>
+<li> Enter the Start Date (ex. 2018-01-01) and End Date (ex. 2018-12-31). </li>
+<li> Under the Hourly Weather Variables section, select “Temperature” only. </li>
+<li> Under Settings, select the Temperature Unit to be Fahrenheit. The other options may be left as the default values.</li>
+<li> Under API Response, reload the chart by pressing the “Reload Chart” button. </li>
+<li> Download the .csv file by clicking the “Download CSV” button located under the API Response Chart that was just reloaded. </li>
+<br>
+<b> AFTER DOWNLOADING THE .CSV, YOU MUST EDIT THE .CSV FILE BY DOING THE FOLLOWING:</b>
+<ul>
+<li> Open the .csv file after downloading. It may be in your Downloads folder, or wherever your files go when they are downloaded. You want to be able to make changes and edit the file (e.g. the easiest way would be to open the file in Excel, Google Sheets, CryptPad Spreadsheet, OnlyOffice Spreadsheet, or some other spreadsheet program). The .csv file should look like this: </li>
+<img width="703" alt="open-meteo-googlesheet-example" src="https://github.com/user-attachments/assets/3ebdecc0-7b0c-4e6e-93e3-f7e23a7b19bd" />
+<li> Delete the header rows and the timestamp column. The .csv file should look like this when you upload it to derUtilityCost:</li>
+<img width="704" alt="open-meteo-googlesheets-example-edited" src="https://github.com/user-attachments/assets/3f844fba-bd95-458b-a6c0-c591e6e871d3" />
+<li> Be sure that there are 8760 rows total. Save the file (e.g. if you’re using Google Sheets, go to File > Download > Comma Separated Values (.csv). Now you can upload the .csv file to the Temperature Curve input!</li>
+
+</ul>
+</ul>
 
 
-* <b> Temperature Curve </b> (.csv file) —  Default: utility_CO_2018_temperatures.csv. This is assumed to be the outdoor air temperature corresponding to the utility’s service area.
-* <b> Latitude </b> (decimal) —  The latitude coordinate of the utility’s approximate service area.
-* <b> Longitude </b> (decimal) —  The longitude coordinate of the utility’s approximate service area.
-* <b> Year </b> (int) —  The corresponding year for the Demand Curve values.
+</li>
+
+<li> <b> Latitude </b> (decimal) —  The latitude coordinate of the utility’s approximate service area. </li>
+<li> <b> Longitude </b> (decimal) —  The longitude coordinate of the utility’s approximate service area. </li>
+<li> <b> Year </b> (int) —  The corresponding year for the Demand Curve values. </li>
+</ul>
 
 ### Financial Inputs
 * <b> URDB Label </b> (string) —  The string of letters and numbers found at the end of the URDB Rate URL. The URDB label is required for REopt to run a financial analysis using this utility rate information. To obtain a URDB label for your utility rate of interest, go to the [OpenEI Utility Rate Database](https://openei.org/wiki/Utility_Rate_Database) and look up the utility rate by entering the zip code, utility name, or country. 
@@ -34,8 +61,7 @@ The estimated runtime of the model (for the first time; including building and c
 
 </ol>
 
-For example, https://openei.org/apps/IURDB/rate/view/5b75cfe95457a3454faf0aea would yield the URDB label 5b75cfe95457a3454faf0aea.
-* <b> Use URDB label to determine demand charge? </b> (Yes/No) —  If yes, model will use the URDB label provided above to determine the demand charge rate. If no, specify the demand charge rate ($/kWh) below.
+For example, this URDB rate webpage https://openei.org/apps/IURDB/rate/view/5b75cfe95457a3454faf0aea would yield the URDB label 5b75cfe95457a3454faf0aea.
 * <b> Demand Charge Cost ($/kW) </b> (decimal) - User-defined demand charge that the utility pays per kWh.
 * <b> Financial Projection Length </b> (years) — Default: 25. The number of years to project out estimated financial savings. Must be between 1 and 75 years.
 * <b> Energy Cost </b> ($/kWh) — Cost of energy bought by the utility. i.e. wholesale (not retail) cost.
