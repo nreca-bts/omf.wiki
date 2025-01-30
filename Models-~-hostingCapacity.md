@@ -2,9 +2,10 @@
 
 The hostingCapacity model calculates hosting capacity for DERs.
 
-Two methods are available: <br />
+Three methods are available which can be used together or individually: <br />
 A model-based or "Traditional" circuit-based option <br />
-An AMI-based or the "Model Free Hosting Capacity" ( MoHCa ) option
+An AMI-based or the "Model Free Hosting Capacity" ( MoHCa ) option <br />
+A "Downline Load" option which provides a rough estimate of hosting capacity
 
 ### AMI-Based Inputs <br />
 
@@ -24,8 +25,6 @@ bus1,2019-01-01T00:00Z,124.8201353,3.907200098,0.712799966
 bus1,2019-01-01T00:15Z,124.589564,4.658400059,0.686399996
 bus1,2019-01-01T00:30Z,124.6299914,4.963200092,1.051200032
 ```
-
-
 
 ### Model-Based Inputs <br/>
 
