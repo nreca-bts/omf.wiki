@@ -9,7 +9,7 @@ Three methods are available which can be used together or individually: <br />
 
 ## Walkthrough <br />
 
-## Defining the inputs <br />
+### Defining the inputs <br />
 Standard input is a circuit file. It is required for the model-based or downline load hosting capacity to be calculated. It is optional for the model-free hosting capacity
 
 ### AMI-Based Inputs <br />
