@@ -52,8 +52,6 @@ bus1,2019-01-01T00:30,124.6299914,4.963200092,1.051200032
 
 The potential maximum kW threshold that would be added to the system
 
-### Downline Load Hosting Capacity Inputs <br />
-
 
 ## Outputs:
 
