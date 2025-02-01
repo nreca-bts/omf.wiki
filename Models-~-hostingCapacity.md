@@ -9,7 +9,8 @@ Three methods are available which can be used together or individually: <br />
 
 ### AMI-Based Inputs <br />
 
-CSV files are used to input meter data with 5 colums: [busname, datetime, volts reading, kwWatts reading, kVAR reading]:
+CSV files are used to input meter data with 5 columns: <br />
+* [busname, datetime, volts reading, kwWatts reading, kVAR reading]
 
 | Input Title      | Input Datatype                                  |
 | -------------    | -------------                                   |
@@ -19,15 +20,20 @@ CSV files are used to input meter data with 5 colums: [busname, datetime, volts 
 | kw_reading       | any float, avg over the measurement interval    |
 | kVAR_reading     | any float, avg over the measurement interval    |
 
-* Input titles much match those above for both model-free algorithms
+* Input titles much match those in the chart for both model-free algorithms
 
 * A minimum of 1 year of readings at the hourly level are required to run the model (i.e. 8,760 time steps). Performance can be improved by user higher resolution data, for example 15-minute intervals (35,040 time steps).
 
+* There are two model-free algorithm options: <br />
+   * Regression-Based - sandia1 <br />
+   * PINN-Based - Iowa State <br />
+     * Requires slight change in datetime: 2019-01-01 00:00:00+00:00 <br />
+
 #### Example of .csv input file: <br />
 ```
-bus1,2019-01-01T00:00Z,124.8201353,3.907200098,0.712799966
-bus1,2019-01-01T00:15Z,124.589564,4.658400059,0.686399996
-bus1,2019-01-01T00:30Z,124.6299914,4.963200092,1.051200032
+bus1,2019-01-01T00:00,124.8201353,3.907200098,0.712799966
+bus1,2019-01-01T00:15,124.589564,4.658400059,0.686399996
+bus1,2019-01-01T00:30,124.6299914,4.963200092,1.051200032
 ```
 
 ### Model-Based Inputs <br/>
