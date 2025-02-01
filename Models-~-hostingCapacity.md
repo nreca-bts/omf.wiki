@@ -7,7 +7,9 @@ Three methods are available which can be used together or individually: <br />
 * A model-based or "Traditional" circuit-based option <br />
 * A "Downline Load" option which provides a rough estimate of hosting capacity
 
-### Inputs <br />
+## Walkthrough <br />
+
+## Defining the inputs <br />
 Standard input is a circuit file. It is required for the model-based or downline load hosting capacity to be calculated. It is optional for the model-free hosting capacity
 
 ### AMI-Based Inputs <br />
@@ -45,7 +47,6 @@ bus1,2019-01-01T00:30,124.6299914,4.963200092,1.051200032
 * voltVAR Setting := Points to voltVAR response curve.
   * x1,y2,x2,y2,x3,y3
     * commas in between values, no spaces in between commas
-
 
 ### Model-Based Inputs <br/>
 
