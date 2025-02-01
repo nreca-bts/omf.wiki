@@ -3,21 +3,25 @@
 The hostingCapacity model calculates hosting capacity for DERs.
 
 Three methods are available which can be used together or individually: <br />
-An AMI-based option or the "Model Free Hosting Capacity Analysis" ( MoHCA ) option <br />
-A model-based or "Traditional" circuit-based option <br />
-A "Downline Load" option which provides a rough estimate of hosting capacity
+* An AMI-based option or the "Model Free Hosting Capacity Analysis" ( MoHCA ) option <br />
+* A model-based or "Traditional" circuit-based option <br />
+* A "Downline Load" option which provides a rough estimate of hosting capacity
 
 ### AMI-Based Inputs <br />
 
 CSV files are used to input meter data with 5 colums: [busname, datetime, volts reading, kwWatts reading, kVAR reading]:
 
-busname: any string <br />
-datetime: YYYY-MM-DDTHH:mmZ <br />
-volts reading: any float/decimal, must be actual not PU <br />
-kW reading: any float, avg over the measurement interval <br />
-kVAR reading: any float, avg over the measurement interval <br />
+| Input Title      | Input Datatype                                  |
+| -------------    | -------------                                   |
+| busname          | a string                                        |
+| datetime         | YYYY-MM-DDTHH:mm                                |
+| v_reading        | any float/decimal, must be actual not PU        |
+| kw_reading       | any float, avg over the measurement interval    |
+| kVAR_reading     | any float, avg over the measurement interval    |
 
-A minimum of 1 year of readings at the hourly level are required to run the model (i.e. 8,760 time steps). Performance can be improved by user higher resolution data, for example 15-minute intervals (35,040 time steps).
+* Input titles much match those above for both model-free algorithms
+
+* A minimum of 1 year of readings at the hourly level are required to run the model (i.e. 8,760 time steps). Performance can be improved by user higher resolution data, for example 15-minute intervals (35,040 time steps).
 
 #### Example of .csv input file: <br />
 ```
