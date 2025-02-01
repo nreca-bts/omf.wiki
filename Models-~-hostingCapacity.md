@@ -7,6 +7,9 @@ Three methods are available which can be used together or individually: <br />
 * A model-based or "Traditional" circuit-based option <br />
 * A "Downline Load" option which provides a rough estimate of hosting capacity
 
+### Inputs <br />
+Standard input is a circuit file. It is required for the model-based or downline load hosting capacity to be calculated. It is optional for the model-free hosting capacity
+
 ### AMI-Based Inputs <br />
 
 CSV files are used to input meter data with 5 columns: <br />
@@ -35,12 +38,21 @@ bus1,2019-01-01T00:00,124.8201353,3.907200098,0.712799966
 bus1,2019-01-01T00:15,124.589564,4.658400059,0.686399996
 bus1,2019-01-01T00:30,124.6299914,4.963200092,1.051200032
 ```
+#### Additional Model-Free Inputs for Further Specifications - sandia1 specific
+* Load Power Factor (pu) := If no reactive power ( kvar_reading ) is available in the dataset, a power factor can be included to help calculate hosting capacity.
+* DG Inverter Setting := Calculate hosting capacity based on the assumption DG is either fixed ( default where DG Power Factor = 1 ) or following a voltVAR curve.
+* DG Power Factor := 
+* voltVAR Setting := Points to voltVAR response curve.
+  * x1,y2,x2,y2,x3,y3
+    * commas in between values, no spaces in between commas
+
 
 ### Model-Based Inputs <br/>
 
 The potential maximum kW threshold that would be added to the system
 
-#### Example of .dss input file: <br />
+### Downline Load Hosting Capacity Inputs <br />
+
 
 ## Outputs:
 
