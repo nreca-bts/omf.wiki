@@ -62,11 +62,27 @@ The estimated runtime of the model (for the first time; including building and c
 </ol>
 
 For example, this URDB rate webpage https://openei.org/apps/IURDB/rate/view/5b75cfe95457a3454faf0aea would yield the URDB label 5b75cfe95457a3454faf0aea.
-* <b> Demand Charge Cost ($/kW) </b> (decimal) - User-defined demand charge that the utility pays per kWh.
-* <b> Financial Projection Length </b> (years) — Default: 25. The number of years to project out estimated financial savings. Must be between 1 and 75 years.
-* <b> Energy Cost </b> ($/kWh) — Cost of energy bought by the utility. i.e. wholesale (not retail) cost.
-* <b> Energy Compensation </b> ($/kWh) — The dollar amount per kWh compensated to the member-consumer.
-* <b> Subsidy Amount </b> ($) — The total subsidy amount for the entire analysis duration.
+<ul>
+<li> <b> Demand Charge Cost ($/kW) </b> (decimal) - User-defined demand charge that the utility pays per kWh. </li>
+<li> <b> Financial Projection Length </b> (years) — Default: 25. The number of years to project out estimated financial savings. Must be between 1 and 75 years. </li>
+<li> <b> Energy Cost </b> ($/kWh) — Cost of energy bought by the utility. i.e. wholesale (not retail) cost. </li>
+<li> <b> Energy Compensation </b> ($/kWh) — The dollar amount per kWh compensated to the member-consumer. </li>
+<li> <b> Subsidy Amount </b> ($) — The total subsidy amount for the entire analysis duration. </li>
+</ul>
+
+### Home Fossil Fuel Generator Device Inputs
+<ul>
+<li> <b> Number of Home Fossil Fuel Generators </b> (int) — Default: 1000. Total number of home fossil fuel generators to model.</li>
+<li> <b> Average Generator Capacity (kW) </b> (float) — Default: 7. The average capacity size (kW) of each home fossil fuel generator.</li>
+<li> <b> Available Fuel (btu) </b> (float) — Default: 37943640. Specify the amount of generator fuel available (btu) for 1 year of use. </li>
+<ul> <li> The model will convert the available fuel amount (btu) to gallons (as the REopt model requires units of gallons) assuming that 1 gallon = 137,381 btu (for distillate fuel with 15 ppm or less sulfur content at 5,770,000 Btu per barrel). For example: 37943640 btu divided by 137,381 btu/gallon gives about 276.19 gallons of natural gas. </li> </ul>
+
+<li> <b> Fuel Cost ($/btu) </b> (float) — Default: 0.02. Specify the cost of fuel used for the generator ($/btu). </li>
+<ul> <li> Similar to the Available Fuel btu to gallon conversion, the model will convert the available fuel cost amount from dollars per btu to dollars per gallon (as the REopt model requires units of dollars per gallons) assuming that 1 gallon = 137,381 btu (for distillate fuel with 15 ppm or less sulfur content at 5,770,000 Btu per barrel). For example: $0.02/btu multiplied by 137,381 btu/gallon gives about $2747.62/gallon for natural gas. </li> </ul>
+
+</ul>
+
+
 
 ### Chemical Energy Storage Device Inputs
 * <b> Number of Home Chemical Batteries </b> (int) — Default: 100. Total number of residential chemical batteries to model.
@@ -92,8 +108,8 @@ For example, this URDB rate webpage https://openei.org/apps/IURDB/rate/view/5b75
 * <b> Financial Projection Length </b> (years) — 
 * <b> Discount Rate </b> (%) — 
 
-### (To be added)
-* <b> Diesel Generator </b> (Yes/No) —  Include Diesel Generator in analysis or not.
+
+
 
 ## Model Results
 (Descriptions of model outputs and how to interpret them in context of the model use case(s).)
