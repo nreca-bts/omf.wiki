@@ -10,7 +10,7 @@ Three methods are available which can be used together or individually: <br />
 
 ## Walkthrough <br />
 
-### Defining the inputs <br />
+### Defining the Inputs <br />
 
 Standard input is a circuit file. It is required for the model-based or downline load hosting capacity to be calculated. It is optional for the model-free hosting capacity
 
@@ -64,8 +64,11 @@ There are four inputs for sandia1's MoHCA algorithm that can influence the hosti
 
 The potential maximum kW threshold that would be added to the system
 
+### Downline Load Inputs <br />
 
-## Outputs:
+Algorithm relies on the circuit, no other inputs needed.
+
+## Defining the Outputs:
 
 ### Model-Free Outputs
 
@@ -99,7 +102,7 @@ Data table of value outputs from the Model Based or Traditional Hosting Capacity
 Solar photovoltaic (PV) system costs are now dominated by non-hardware or “soft” costs (e.g., customer acquisition, permitting, and interconnection costs). Public-facing hosting capacity (HC) maps have been key factors to reducing solar soft costs; HC maps, like the example in Figure 1, are visual representations of the maximum amount of solar that can be installed at various locations without adverse effects on the distribution network (i.e., locational HC). These maps can enable streamlined interconnection processes and direct access to siting and permitting data for stakeholders and decision-makers.
 
 | ![InterconnectionMap](images/hostingCapacity_map.png) |
-|:--:| 
+|:--:|
 | *Figure 1. Public-facing HCA map example* |
 
 However, hosting capacity analysis (HCA) must be performed to generate the data for these maps. Conventional model-based HCA methods are time-consuming and computationally intensive, making them impractical for many utilities and co-ops; they require iterative simulations on detailed distribution system models with long computation times. The accuracy of the HC solution is dependent upon the accuracy of the models, which are prone to errors because they require highly detailed information about many different components and are typically created and maintained manually. Some examples of the various inputs required for a typical distribution network model are shown in Figure 2. 
