@@ -12,6 +12,8 @@ Three methods are available which can be used together or individually: <br />
 ### Defining the inputs <br />
 Standard input is a circuit file. It is required for the model-based or downline load hosting capacity to be calculated. It is optional for the model-free hosting capacity
 
+![ModelInputs](images/hostingCapacity_modelInputs.png)
+
 ### AMI-Based Inputs <br />
 
 CSV files are used to input meter data with 5 columns: <br />
@@ -35,12 +37,15 @@ CSV files are used to input meter data with 5 columns: <br />
      * Requires slight change in datetime: 2019-01-01 00:00:00+00:00 <br />
 
 #### Example of .csv input file: <br />
+
 ```
 bus1,2019-01-01T00:00,124.8201353,3.907200098,0.712799966
 bus1,2019-01-01T00:15,124.589564,4.658400059,0.686399996
 bus1,2019-01-01T00:30,124.6299914,4.963200092,1.051200032
 ```
+
 #### Additional Model-Free Inputs for Further Specifications - sandia1 specific
+
 * Load Power Factor (pu) := If no reactive power ( kvar_reading ) is available in the dataset, a power factor can be included to help calculate hosting capacity.
 * DG Inverter Setting := Calculate hosting capacity based on the assumption DG is either fixed ( default where DG Power Factor = 1 ) or following a voltVAR curve.
 * DG Power Factor := 
@@ -48,7 +53,7 @@ bus1,2019-01-01T00:30,124.6299914,4.963200092,1.051200032
   * x1,y2,x2,y2,x3,y3
     * commas in between values, no spaces in between commas
 
-### Model-Based Inputs <br/>
+### Model-Based Inputs <br />
 
 The potential maximum kW threshold that would be added to the system
 
@@ -56,24 +61,24 @@ The potential maximum kW threshold that would be added to the system
 ## Outputs:
 
 A distribution of the voltage hosting capacity calculated by the MoHCA algorithm based on AMI data.
-![Distribution](images/hostingCapacity_outputDistribution.png)
+![Distribution](images/hostingCapacity_modelFreeDistribution.png)
 
-A graph of the voltage and thermal hosting capacity by bus computed by MoHCA algorithm based on AMI data. Additional bar specifies the maximum hosting capacity for that bus.
+A graph of the voltage and thermal hosting capacity by bus computed by MoHCA algorithm based on AMI data. Additional bar specifies the maximum hosting capacity for that bus.<br />
 The maximum hosting capacity is determined by the minimum between the voltage and thermal HC results.
-![MoCHAByBus](images/hostingCapacity_ByBus.png)
+![MoCHAByBus](images/hostingCapacity_modelFreeByBus.png)
 
-Data table of value outputs from the MoHCA algorithm based on AMI data. 
+Data table of value outputs from the MoHCA algorithm based on AMI data.
 ![MoCHADataTable](images/hostingCapacity_AMIDataTable.png)
 
 Bar graph of voltage and/or thermal hosting capacity violation by bus computed by model-based or "traditional" hosting capacity calculations
-![THCBarGraph](images/hostingCapacity_THCBarGraph.png)
+![THCBarGraph](images/hostingCapacity_modelBasedByBus.png)
 
 Map view of the given circuit and colored hosting capacity per bus.
 ![ModelBasedHCMap](images/hostingCapacity_modelBasedMap.png)
 
 Data table of value outputs from the Model Based or Traditional Hosting Capacity algorithm
 ![ModelBasedDataTable](images/hostingCapacity_modelBasedDataTable.png)
- 
+
 ## Background on Hosting Capacity Methods
 
 Solar photovoltaic (PV) system costs are now dominated by non-hardware or “soft” costs (e.g., customer acquisition, permitting, and interconnection costs). Public-facing hosting capacity (HC) maps have been key factors to reducing solar soft costs; HC maps, like the example in Figure 1, are visual representations of the maximum amount of solar that can be installed at various locations without adverse effects on the distribution network (i.e., locational HC). These maps can enable streamlined interconnection processes and direct access to siting and permitting data for stakeholders and decision-makers.
