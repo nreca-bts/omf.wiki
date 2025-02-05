@@ -47,11 +47,14 @@ bus1,2019-01-01T00:15,124.589564,4.658400059,0.686399996
 bus1,2019-01-01T00:30,124.6299914,4.963200092,1.051200032
 ```
 
-#### Additional Model-Free Inputs for Further Specifications - sandia1 specific
+#### Additional Model-Free Inputs for Further Specifications - sandia1 only
+
+There are four inputs for sandia1's MoHCA algorithm that can influence the hosting capacity calculations.
 
 * Load Power Factor (pu) := If no reactive power ( kvar_reading ) is available in the dataset, a power factor can be included to help calculate hosting capacity.
+  * It is estimated that the percentage of error from lack of reactive power and assumed power factor is that of the power factor. For example, if missing reactive power and given load power factor is 0.9 - the results are 90% accurate.
 * DG Inverter Setting := Calculate hosting capacity based on the assumption DG is either fixed or following a voltVAR curve.
-* DG Power Factor := Default = 1.0. Can be modified.
+* DG Power Factor := Default = 1.0.
 * voltVAR Setting := Points to voltVAR response curve.
   * x1,y2,x2,y2,x3,y3
     * commas in between values, no spaces in between commas
@@ -66,30 +69,30 @@ The potential maximum kW threshold that would be added to the system
 
 ### Model-Free Outputs
 
-A distribution of the voltage hosting capacity calculated by the MoHCA algorithm based on AMI data.
-![Distribution](images/hostingCapacity_modelFreeDistribution.png)
+Map view of the given circuit and colored hosting capacity per bus.
+![HCMap](images/hostingCapacity_resultsMap.png) <br />
 
-A graph of the voltage and thermal hosting capacity by bus computed by MoHCA algorithm based on AMI data. Additional bar specifies the maximum hosting capacity for that bus.<br />
+A distribution of the voltage hosting capacity calculated by the MoHCA algorithm based on AMI data.
+![Distribution](images/hostingCapacity_modelFreeDistribution.png) <br />
+
+A graph of the voltage and thermal hosting capacity by bus computed by MoHCA algorithm based on AMI data. Additional bar specifies the maximum hosting capacity for that bus.
 The maximum hosting capacity is determined by the minimum between the voltage and thermal HC results.
-![MoCHAByBus](images/hostingCapacity_modelFreeByBus.png)
+![MoCHAByBus](images/hostingCapacity_modelFreeByBus.png) <br />
 
 Data table of value outputs from the MoHCA algorithm based on AMI data.
-![MoCHADataTable](images/hostingCapacity_AMIDataTable.png)
+![MoCHADataTable](images/hostingCapacity_AMIDataTable.png) <br />
 
 ### Model-Based Outputs
 
 Bar graph of voltage and/or thermal hosting capacity violation by bus computed by model-based or "traditional" hosting capacity calculations
-![THCBarGraph](images/hostingCapacity_modelBasedByBus.png)
-
-Map view of the given circuit and colored hosting capacity per bus.
-![ModelBasedHCMap](images/hostingCapacity_modelBasedMap.png)
+![THCBarGraph](images/hostingCapacity_modelBasedByBus.png) <br />
 
 Data table of value outputs from the Model Based or Traditional Hosting Capacity algorithm
-![ModelBasedDataTable](images/hostingCapacity_modelBasedDataTable.png)
+![ModelBasedDataTable](images/hostingCapacity_modelBasedDataTable.png) <br />
 
 ### Downline Load Outputs
 
-~[DownlineLoad](images/hostingCapacity_downlineLoadResults.png)
+![DownlineLoad](images/hostingCapacity_downlineLoadResults.png)
 
 ## Background on Hosting Capacity Methods
 
