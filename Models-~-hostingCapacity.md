@@ -3,6 +3,7 @@
 The hostingCapacity model calculates hosting capacity for DERs.
 
 Three methods are available which can be used together or individually: <br />
+
 * An AMI-based option or the "Model Free Hosting Capacity Analysis" ( MoHCA ) option <br />
 * A model-based or "Traditional" circuit-based option <br />
 * A "Downline Load" option which provides a rough estimate of hosting capacity
@@ -10,6 +11,7 @@ Three methods are available which can be used together or individually: <br />
 ## Walkthrough <br />
 
 ### Defining the inputs <br />
+
 Standard input is a circuit file. It is required for the model-based or downline load hosting capacity to be calculated. It is optional for the model-free hosting capacity
 
 ![ModelInputs](images/hostingCapacity_modelInputs.png)
@@ -17,6 +19,7 @@ Standard input is a circuit file. It is required for the model-based or downline
 ### AMI-Based Inputs <br />
 
 CSV files are used to input meter data with 5 columns: <br />
+
 * [busname, datetime, volts reading, kwWatts reading, kVAR reading]
 
 | Input Title      | Input Datatype                                  |
@@ -47,11 +50,12 @@ bus1,2019-01-01T00:30,124.6299914,4.963200092,1.051200032
 #### Additional Model-Free Inputs for Further Specifications - sandia1 specific
 
 * Load Power Factor (pu) := If no reactive power ( kvar_reading ) is available in the dataset, a power factor can be included to help calculate hosting capacity.
-* DG Inverter Setting := Calculate hosting capacity based on the assumption DG is either fixed ( default where DG Power Factor = 1 ) or following a voltVAR curve.
-* DG Power Factor := 
+* DG Inverter Setting := Calculate hosting capacity based on the assumption DG is either fixed or following a voltVAR curve.
+* DG Power Factor := Default = 1.0. Can be modified.
 * voltVAR Setting := Points to voltVAR response curve.
   * x1,y2,x2,y2,x3,y3
     * commas in between values, no spaces in between commas
+  * Note: If voltVAR is selected, DG Power Factor input is not used.
 
 ### Model-Based Inputs <br />
 
@@ -59,6 +63,8 @@ The potential maximum kW threshold that would be added to the system
 
 
 ## Outputs:
+
+### Model-Free Outputs
 
 A distribution of the voltage hosting capacity calculated by the MoHCA algorithm based on AMI data.
 ![Distribution](images/hostingCapacity_modelFreeDistribution.png)
@@ -70,6 +76,8 @@ The maximum hosting capacity is determined by the minimum between the voltage an
 Data table of value outputs from the MoHCA algorithm based on AMI data.
 ![MoCHADataTable](images/hostingCapacity_AMIDataTable.png)
 
+### Model-Based Outputs
+
 Bar graph of voltage and/or thermal hosting capacity violation by bus computed by model-based or "traditional" hosting capacity calculations
 ![THCBarGraph](images/hostingCapacity_modelBasedByBus.png)
 
@@ -78,6 +86,10 @@ Map view of the given circuit and colored hosting capacity per bus.
 
 Data table of value outputs from the Model Based or Traditional Hosting Capacity algorithm
 ![ModelBasedDataTable](images/hostingCapacity_modelBasedDataTable.png)
+
+### Downline Load Outputs
+
+~[DownlineLoad](images/hostingCapacity_downlineLoadResults.png)
 
 ## Background on Hosting Capacity Methods
 
@@ -115,7 +127,7 @@ The input and output requirements of the model-free algorithms are summarized in
 
 #### “Improving Behind-the-Meter PV Impact Studies with Data-Driven Modeling and Analysis” [1]
 
-This work showcases the vulnerability of model-based HC results to modeling errors, and highlights the potential improvements associated with data-driven analyses. The impacts of common modeling errors like incorrect customer phase labels or customer-transformer groupings were mostly local, affecting the HC results of nearby locations. Other modeling errors like incorrect parameters for voltage regulation equipment or simplified models of low-voltage secondary networks affected the HC results across the entire feeder. 
+This work showcases the vulnerability of model-based HC results to modeling errors, and highlights the potential improvements associated with data-driven analyses. The impacts of common modeling errors like incorrect customer phase labels or customer-transformer groupings were mostly local, affecting the HC results of nearby locations. Other modeling errors like incorrect parameters for voltage regulation equipment or simplified models of low-voltage secondary networks affected the HC results across the entire feeder.
 
 | ![ModelBasedErrors](images/hostingCapacity_modelErrorsEx.png) |
 |:--:| 
