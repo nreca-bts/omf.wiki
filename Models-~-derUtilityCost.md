@@ -72,13 +72,13 @@ For example, this URDB rate webpage https://openei.org/apps/IURDB/rate/view/5b75
 
 ### Home Fossil Fuel Generator Device Inputs
 <ul>
-<li> <b> Number of Home Fossil Fuel Generators </b> (int) — Default: 1000. Total number of home fossil fuel generators to model.</li>
-<li> <b> Average Generator Capacity (kW) </b> (float) — Default: 7. The average capacity size (kW) of each home fossil fuel generator.</li>
-<li> <b> Available Fuel (btu) </b> (float) — Default: 37943640. Specify the amount of generator fuel available (btu) for 1 year of use. </li>
-<ul> <li> The model will convert the available fuel amount (btu) to gallons (as the REopt model requires units of gallons) assuming that 1 gallon = 137,381 btu (for distillate fuel with 15 ppm or less sulfur content at 5,770,000 Btu per barrel). For example: 37943640 btu divided by 137,381 btu/gallon gives about 276.19 gallons of natural gas. </li> </ul>
+<li> <b> Number of Home Natural Gas Generators </b> (int) — Default: 1000. Total number of home natural gas generators to model.</li>
+<li> <b> Average Generator Capacity (kW) </b> (float) — Default: 18. The average capacity size (kW) of each home fossil fuel generator. The default value is based on a Generac 20 kW natural gas generator. </li>
+<li> <b> Available Fuel (btu) </b> (float) — Default: 301000. Specify the maximum amount of generator fuel available (btu) per device. </li>
+<ul> <li> The model will convert the available fuel amount given in units of btu to units of gallons (this is because the REopt model requires gallons to run that model) by assuming that 1 gallon of natural gas = 85,098 Btu, according to https://www.amerigas.com/amerigas-blog/propane/geeking-out-over-propane. For example: 301,000 btu divided by 85,098 btu/gallon gives about 3.53 gallons of natural gas. </li> </ul>
 
-<li> <b> Fuel Cost ($/btu) </b> (float) — Default: 0.02. Specify the cost of fuel used for the generator ($/btu). </li>
-<ul> <li> Similar to the Available Fuel btu to gallon conversion, the model will convert the available fuel cost amount from dollars per btu to dollars per gallon (as the REopt model requires units of dollars per gallons) assuming that 1 gallon = 137,381 btu (for distillate fuel with 15 ppm or less sulfur content at 5,770,000 Btu per barrel). For example: $0.02/btu multiplied by 137,381 btu/gallon gives about $2747.62/gallon for natural gas. </li> </ul>
+<li> <b> Fuel Cost ($/mbtu) </b> (float) — Default: 3.986. Specify the cost in USD per million BTU of fuel used for the generator. </li>
+<ul> <li> Similar to the Available Fuel btu to gallon conversion, the model will convert the available fuel cost amount from dollars per btu to dollars per gallon (as the REopt model requires units of dollars per gallons) assuming that 1 gallon = 85,098 Btu. For example: $3.986/mbtu divided by 1,000,000 (to convert mbtu to btu) then multiplied by 85,098 btu/gallon gives about $0.339/gallon for natural gas. </li> </ul>
 
 </ul>
 
