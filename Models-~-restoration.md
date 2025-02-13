@@ -49,7 +49,7 @@ _Outage Cost Parameters_
 8. A Customer Information file, specifying the class of each load on the feeder, the name of the customer, and the peaking season for each load.
     * This is a CSV with the file format: \
       `Customer Name, Season, Business Type, Load Name`
-    * In the absence of this file, the Restoration model estimates the load type based on load size, and sets the `Customer Name` equal to the `Load Name` on the feeder.
+    * This file is required and must contain entries for all loads on the feeder
 9. The restoration cost for outages, which is the cost of restoration labor in $/hr.
 10. The hardware cost for the microgrid under consideration, in USD.
 11. The utility's profit margin on energy sales, as a percentage.
