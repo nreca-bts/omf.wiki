@@ -70,15 +70,13 @@ For example, this URDB rate webpage https://openei.org/apps/IURDB/rate/view/5b75
 <li> <b> Subsidy Amount </b> ($) — The total subsidy amount for the entire analysis duration. </li>
 </ul>
 
-### Home Diesel Generator Device Inputs
+### Home Fossil Fuel Device Inputs
 <ul>
-<li> <b> Number of Home Diesel Generators </b> (int) — Default: 1000. Total number of home diesel generators to model.</li>
-<li> <b> Average Generator Capacity (kW) </b> (float) — Default: 20. The average capacity size (kW) of each home diesel generator. The default value is based on a Generac 20 kW diesel generator. </li>
-<li> <b> Available Fuel (btu) </b> (float) — Default: 13051195. Specify the maximum amount of generator fuel available (btu) per device. The default value is based on a Generac 20 kW diesel model with a fuel tank capacity of 95 gallons (95 gal x 137381 btu/gal = 13051195 btu).  </li>
-<ul> <li> The model assumes that 1 gallon of diesel fuel = 137,381 BTU according to https://www.eia.gov/energyexplained/units-and-calculators/. </li> </ul>
+<li> <b> Number of Home Fossil Fuel Generators </b> (int) — Default: 1000. Total number of home fossil fuel generators to model.</li>
+<li> <b> Average Generator Capacity (kW) </b> (float) — Default: 20. The average capacity size (kW) of each home fossil fuel generator. The default value is based on a Generac 20 kW diesel generator. </li>
+<li> <b> Available Fuel (gal) </b> (float) — Default: 95. Specify the maximum amount of generator fuel available (gallons) per device. The default value is based on a Generac 20 kW diesel model with a fuel tank capacity of 95 gallons.  </li>
 
-<li> <b> Fuel Cost ($/mbtu) </b> (float) — Default: 25.4. Specify the cost in USD per million BTU of fuel used for the generator. </li>
-<ul> <li> Similar to the Available Fuel btu to gallon conversion, the model will convert the available fuel cost amount from dollars per btu to dollars per gallon (as the REopt model requires units of dollars per gallons) assuming that 1 gallon = 85,098 Btu. For example: $25.4/mbtu divided by 1,000,000 (to convert mbtu to btu) then multiplied by 137,381 btu/gal gives about $3.49/gallon for diesel fuel. </li> </ul>
+<li> <b> Fuel Cost ($/gal) </b> (float) — Default: 3.49. Specify the cost in USD per gallon of fuel used for the generator. </li>
 
 </ul>
 
