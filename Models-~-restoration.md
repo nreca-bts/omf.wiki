@@ -31,9 +31,13 @@ Outages can be modeled in one of two ways:
 --->
 4. Solution Fidelity, which trades off model runtime for precision in the results.
 5. A load priorities file, which permits the user to specify the relative importance of loads on the system.
-    * Load priorities should range between 0 and 100 inclusive. Any load priorities not explicitly assigned in the file are given a value of 1 by default. A load with a priority of 0 is not considered at all by the simulation. To have uniform load priorities, the user can upload a .JSON file containing only the contents `{}`. Since no loads are included in the file, they are all given the default priority of 1 and weighed evenly against each other.
+    * Loads should be given the following priority values relative to their importance:
+    `1.0 for typical loads`
+    `10.0 for essential loads` 
+    `100.0 for critical loads`
+    * Any load priorities not explicitly assigned in the file are given a value of `1.0` (typical) by default. Consequently, the user can upload a .JSON file containing only the contents `{}` as a shortcut to have all loads be considered of typical priority.
     * Example load priorities file contents: \
-      `{ load_1002: 0, load_1003: 50, load_3004: 100 }`
+      `{ load_1002: 1.0, load_1003: 10.0, load_3004: 100.0 }`
 6. A microgrid tagging file, which labels various microgrids for easier analysis of results. 
     * Any buses not explicitly assigned a microgrid label are labeled automatically based on the layout of the circuit, agnostic to the microgrid labels assigned to other buses in this file. Loads are assigned microgrid labels based on the microgrid of the bus to which they most closely connect. To have all microgrid labels assigned automatically, the user can upload a .JSON file containing only the contents `{}`.
     * Microgrid labels should only be assigned in such a way that there are switches on the circuit at the boundary of two microgrids, and all buses labeled as belonging to the same microgrid should be reachable from each other without passing through a different microgrid. Labeling infeasible microgrids (such as a microgrid consisting of two buses at opposite ends of the circuit, separated by a different microgrid) may result in erroneous simulation output. 
