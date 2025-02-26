@@ -35,7 +35,7 @@ Outages can be modeled in one of two ways:
         `1.0` for typical loads\
         `10.0` for essential loads \
         `100.0` for critical loads
-    * Any load priorities not explicitly assigned in the file are given a value of `1.0` (typical) by default. Consequently, the user only has to explicitly denote the criticality of non-typical loads. 
+    * Any load priorities not explicitly assigned in the file are given a value of `1.0` (typical) by default. Consequently, the user only has to explicitly denote the priority of non-typical loads. 
     <!--- COMMENT NOTE: The above is done explicitly in our code, though it's not 100% clear if that is true within PowerModelsONM. If the restoration code changes, adjust this appropriately -->
     * Example load priorities file contents: \
       `{ load_1002: 1.0, load_1003: 10.0, load_3004: 100.0 }`
