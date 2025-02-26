@@ -31,9 +31,9 @@ Outages can be modeled in one of two ways:
 --->
 4. Solution Fidelity, which trades off model runtime for precision in the results.
 5. A load priorities file, which permits the user to specify the relative importance of loads on the system.
-    * Loads should be given the following priority values relative to their importance:
-        `1.0` for typical loads
-        `10.0` for essential loads 
+    * Loads should be given the following priority values relative to their importance:\
+        `1.0` for typical loads\
+        `10.0` for essential loads \
         `100.0` for critical loads
     * Any load priorities not explicitly assigned in the file are given a value of `1.0` (typical) by default. Consequently, the user can upload a .JSON file containing only the contents `{}` as a shortcut to have all loads be considered of typical priority.
     * Example load priorities file contents: \
