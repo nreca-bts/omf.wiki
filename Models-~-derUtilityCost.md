@@ -16,10 +16,10 @@ The estimated runtime of the model (for the first time; including building and c
 
 ### General Model Inputs
 <ul>
-<li> <b> Demand Curve </b> (.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. The demand curve should account for any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility such that net demand is portrayed. 
-(.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. Power generation from any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility should be removed such that only the remaining (net) demand is portrayed. </li>
+<li> <b> Demand Curve </b> (.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. Power generation from any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility should be removed such that only the remaining (net) demand is portrayed. 
+</li>
 
-<li> <b> Temperature Curve </b> (.csv file) —  Default: open-meteo-denverCO-noheaders.csv. This is assumed to be the outdoor air temperature corresponding to the utility’s service area and time of the provided Demand Curve. The format is the same as the Demand Curve: a .csv file with a length of 8760 values representing the hourly temperature data in degrees Fahrenheit for the entire year. To acquire a temperature curve, go to: 
+<li> <b> Temperature Curve </b> (.csv file) —  Default: open-meteo-denverCO-noheaders.csv. This is assumed to be the outdoor air temperature corresponding to the utility’s service area and time of the provided Demand Curve. The format is the same as the Demand Curve: a .csv file with a length of 8760 values representing the hourly temperature data in degrees Fahrenheit for the entire year. A temperature curve can be obtained using the following steps: 
 
 [OpenMeteo Historical Weather Data API](https://open-meteo.com/en/docs/historical-weather-api#latitude=39.986&longitude=-104.812&start_date=2018-01-01&end_date=2018-12-31&temperature_unit=fahrenheit&timezone=America%2FDenver) 
 
@@ -43,16 +43,15 @@ The estimated runtime of the model (for the first time; including building and c
 </ul>
 </ul>
 
-
 </li>
 
-<li> <b> Latitude </b> (decimal) —  The latitude coordinate of the utility’s approximate service area. </li>
-<li> <b> Longitude </b> (decimal) —  The longitude coordinate of the utility’s approximate service area. </li>
-<li> <b> Year </b> (int) —  The corresponding year for the Demand Curve values. </li>
+<li> <b> Latitude </b> (decimal) — Default: 39.986771. The latitude coordinate of the utility’s approximate service area. </li>
+<li> <b> Longitude </b> (decimal) — Default: -104.812599. The longitude coordinate of the utility’s approximate service area. </li>
+<li> <b> Year </b> (int) — Default: 2018. The corresponding year for the Demand Curve values. </li>
 </ul>
 
 ### Financial Inputs
-* <b> URDB Label </b> (string) —  The string of letters and numbers found at the end of the URDB Rate URL. The URDB label is required for REopt to run a financial analysis using this utility rate information. To obtain a URDB label for your utility rate of interest, go to the [OpenEI Utility Rate Database](https://openei.org/wiki/Utility_Rate_Database) and look up the utility rate by entering the zip code, utility name, or country. 
+* <b> URDB Label </b> (string) —  Default: 612ff9c15457a3ec18a5f7d3. The Utility Rate Database (URDB) label is the combination of letters and numbers found at the end of the URDB webpage URL. The URDB label is required for REopt to run a financial analysis using this utility rate information. To obtain a URDB label for the utility rate of interest, follow these steps: go to the [OpenEI Utility Rate Database](https://openei.org/wiki/Utility_Rate_Database) and look up the utility rate by entering the zip code, utility name, or country. 
 
 <ol>
 
@@ -63,11 +62,19 @@ The estimated runtime of the model (for the first time; including building and c
 
 For example, this URDB rate webpage https://openei.org/apps/IURDB/rate/view/5b75cfe95457a3454faf0aea would yield the URDB label 5b75cfe95457a3454faf0aea.
 <ul>
-<li> <b> Demand Charge Cost ($/kW) </b> (decimal) - User-defined demand charge that the utility pays per kWh. </li>
-<li> <b> Financial Projection Length </b> (years) — Default: 25. The number of years to project out estimated financial savings. Must be between 1 and 75 years. </li>
-<li> <b> Energy Cost </b> ($/kWh) — Cost of energy bought by the utility. i.e. wholesale (not retail) cost. </li>
-<li> <b> Energy Compensation </b> ($/kWh) — The dollar amount per kWh compensated to the member-consumer. </li>
-<li> <b> Subsidy Amount </b> ($) — The total subsidy amount for the entire analysis duration. </li>
+<li> <b> Demand Charge Cost ($/kW) </b> (decimal) - Default: 50. The cost in USD of the demand charge that the utility pays per kW for the maximum monthly peak demand (kW). </li>
+<li> <b> Financial Projection Length </b> (years) — Default: 25. The number of years to project out estimated financial savings. Must be between 1 and 75 years. Note that the financial analysis only takes into account the first year (since only a one year demand curve is provided) and project those financial findings out for all subsequent years. </li>
+<li> <b> Energy Cost </b> ($/kWh) — Default: 0.05. Cost of energy consumption bought by the utility. i.e. wholesale (not retail) cost. </li>
+<li> <b> Energy Compensation Rate </b> ($/kWh) — Default: 0.02. The dollar amount per kWh that will be compensated to the member-consumer for BESS, TESS, and GEN distributed energy resources. </li>
+<li> <b> Discount Rate </b> (%) — Default: 2. The discount rate used in the financial analysis for calculating the Net Present Value (NPV). </li>
+<li> <b> Program Startup Costs </b> ($) — Default: 200000. The total costs to the utility for the DER programs. </li>
+<li> <b> Ongoing Operational Costs </b> ($/month) — Default: 500. The total monthly costs to the utility for all operational costs (e.g. API calls per month). </li>
+<li> <b> One-time Operational Costs </b> ($) — Default: 20000. The total one-time costs to the utility for all operational costs (e.g. contracted agreements for DER device usage, etc.). </li>
+<li> [Add subsidies here] </li>
+
+
+
+
 </ul>
 
 ### Home Fossil Fuel Device Inputs
