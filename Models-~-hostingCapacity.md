@@ -1,6 +1,6 @@
 ## Introduction
 
-The hostingCapacity model calculates hosting capacity for DERs.
+The [hostingCapacity model](https://omf.coop/newModel/hostingCapacity/fromWiki) calculates hosting capacity for DERs.
 
 Three methods are available which can be used together or individually: <br />
 
