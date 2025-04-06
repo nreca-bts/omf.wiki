@@ -30,7 +30,22 @@ The estimated runtime of the model (for the first time; including building and c
 * <b> Subsidy Amount </b> ($) —  The total up-front subsidy amount for the duration of the whole analysis (e.g. a $50 subsidy given to member-consumers for enrolling a smart thermostat with the utility).
 
 ### Chemical Battery Energy Storage System (BESS)
-* <b> Battery Energy Storage System </b> (Yes/No) —  Include Battery Energy Storage System in analysis or not.
+<ul>
+<li> <b> Enable Use of Home Chemical BESS? </b> (Yes/No) — If yes, model will run with a home chemical battery.
+<li> <b> Battery Power Capacity </b> (kW) — Specify the home chemical battery power capacity in kW.
+<li> <b> Battery Energy Capacity </b> (kWh) — Specify the home chemical battery energy capacity in kWh. 
+<li> <b>  Retrofit Cost </b> ($) — Specify the cost to enable the battery for utility control. Typically, the BESS will already be enabled and this cost will be 0.
+<li> <b> Portion of Charge Shared with Utility </b> (%) — The maximum percentage of full charge that you will allow the utility to use at any time. 
+<li> <b> Battery Replacement Power Cost ($/kW) </b> — Specify the cost of replacing the battery inverter at the specified year in $/kW.
+<li> <b> Battery Replacement Energy Cost ($/kWh) </b> — Specify the cost of replacing the battery capacity at the specified year in $/kWh.  
+
+> NOTE: The total battery replacement cost is modeled as (BESS Power Capacity in kW) * ($324/kW) + (BESS Energy Capacity in kWh) * ($351/kWh). These values were derived by reducing the 2022 values from Figure 4 in [NREL FY23 OSTI](https://www.nrel.gov/docs/fy23osti/85332.pdf) to 90%.
+
+<li> <b>  Battery Lifetime </b> (years) —  Specify a year in which the battery cells will be replaced at the cost specified in Battery Replacement Capacity Cost. Input is an integer less than or equal to the analysis period in years.
+<li> <b>  Inverter Replacement Cost </b> ($) — Specify the cost of replacing the inverter.
+<li> <b> Inverter Lifetime </b> (years) — Specify a year in which the battery inverter will be replaced at the cost specified in Battery Replacement Power Cost. Input is an integer less than or equal to the analysis period in years.
+
+</ul> 
 
 ### Fossil Fuel Generator
 * <b> Diesel Generator </b> (Yes/No) —  Include Diesel Generator in analysis or not.
