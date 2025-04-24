@@ -5,6 +5,7 @@ The [hostingCapacity model](https://omf.coop/newModel/hostingCapacity/fromWiki) 
 Three methods are available which can be used together or individually: <br />
 
 * An AMI-based option or the "Model Free Hosting Capacity Analysis" ( MoHCA ) option <br />
+  * Shows voltage-constrained and thermal-constrained.
 * A model-based or "Traditional" circuit-based option <br />
 * A "Downline Load" option which provides a rough estimate of hosting capacity
 
@@ -12,11 +13,21 @@ Three methods are available which can be used together or individually: <br />
 
 ### Defining the Inputs <br />
 
-Standard input is a circuit file. It is required for the model-based or downline load hosting capacity to be calculated. It is optional for the model-free hosting capacity
-
 ![ModelInputs](images/hostingCapacity_modelInputs.png)
 
+Standard input is a dss circuit file. It is optional for the model-free hosting capacity algorithm to run. It is required for the model-based or downline load hosting capacity to be calculated and for the map interface.
+
+To upload a circuit file:
+
+1. Click "Open Editor" on hosting capacity model page.
+2. Click "File" on the top left navigation bar in map interface.
+3. Click "OpenDSS Conversion" to upload OpenDSS circuit file.
+
 ### AMI-Based Inputs <br />
+
+The AMI-Based Hosting Capacity provides voltage-constrained and thermal-constrained hosting capacity results depending on given inputs.
+
+**Input 1**: Meter Data Input File
 
 CSV files are used to input meter data with 5 columns: <br />
 
@@ -28,20 +39,20 @@ CSV files are used to input meter data with 5 columns: <br />
 | datetime         | YYYY-MM-DDTHH:mm                                |
 | v_reading        | any float/decimal, must be actual not PU        |
 | kw_reading       | any float, avg over the measurement interval    |
-| kVAR_reading     | any float, avg over the measurement interval    |
+| kvar_reading     | any float, avg over the measurement interval    |
 
-* Input titles much match those in the chart for both model-free algorithms
-
+* Input titles much match those in the chart for both model-free algorithms to run successfully.
 * A minimum of 1 year of readings at the hourly level are required to run the model (i.e. 8,760 time steps). Performance can be improved by user higher resolution data, for example 15-minute intervals (35,040 time steps).
 
 * There are two model-free algorithm options: <br />
-   * Regression-Based - sandia1 <br />
-   * PINN-Based - Iowa State <br />
-     * Requires slight change in datetime: 2019-01-01 00:00:00+00:00 <br />
+  * Regression-Based - sandia1 <br />
+  * PINN-Based - Iowa State <br />
+    * Requires slight change in datetime: 2019-01-01 00:00:00+00:00 <br />
 
 #### Example of .csv input file: <br />
 
-```
+```text
+busname,datetime,v_reading, kw_reading,kvar_reading
 bus1,2019-01-01T00:00,124.8201353,3.907200098,0.712799966
 bus1,2019-01-01T00:15,124.589564,4.658400059,0.686399996
 bus1,2019-01-01T00:30,124.6299914,4.963200092,1.051200032
@@ -49,9 +60,11 @@ bus1,2019-01-01T00:30,124.6299914,4.963200092,1.051200032
 
 #### Additional Model-Free Inputs for Further Specifications - sandia1 only
 
-There are four inputs for sandia1's MoHCA algorithm that can influence the hosting capacity calculations.
+NOTE: Thermal-Based Hosting Capacity for Sandia1 cannot be produced without reactive power ( kvar_reading )
 
-* Load Power Factor (pu) := If no reactive power ( kvar_reading ) is available in the dataset, a power factor can be included to help calculate hosting capacity.
+There are 10 inputs for sandia1's MoHCA algorithm that can influence the hosting capacity calculations.
+
+* Load Power Factor (pu) := If no reactive power ( kvar_reading ) is available in the dataset, a power factor can be included to help calculate voltage-constrianed hosting capacity.
   * It is estimated that the percentage of error from lack of reactive power and assumed power factor is that of the power factor. For example, if missing reactive power and given load power factor is 0.9 - the results are 90% accurate.
 * DG Inverter Setting := Calculate hosting capacity based on the assumption DG is either fixed or following a voltVAR curve.
 * DG Power Factor := Default = 1.0.
@@ -59,6 +72,32 @@ There are four inputs for sandia1's MoHCA algorithm that can influence the hosti
   * x1,y2,x2,y2,x3,y3
     * commas in between values, no spaces in between commas
   * Note: If voltVAR is selected, DG Power Factor input is not used.
+* Overload Constraint := Default = 1.2
+* XF Lookup Table := Formatting:
+
+kVA,R_ohms_LV,X_ohms_LV
+
+| Input Title      | Input Datatype                                 |
+| -------------    | -------------                                  |
+| kVA              | an int                                         |
+| R_ohms_LV        | a float                                        |
+| X_ohms_LV        | a float                                        |
+
+Example:
+
+##### Example of .csv input file for xf_lookup table: <br />
+
+```
+kVA,R_ohms_LV,X_ohms_LV
+5,0.164960640000000,0.167040000000000
+10,0.0757440000000000,0.0952704000000000
+15,0.0398380218181818,0.0702541963636364
+```
+
+* Number of Transformers in the System :=
+* Exact Number of Transformers ( bool ) := If the number of transformers inputted in the previous box is the exact number, set as True. Otherwise set as False. Default = False
+* Transformer & Customer Bus Coords Inputs := 
+* Completed Transformer Labeling Info := If transformer-customer pairing has already been completed, you can input the completed results here.
 
 ### Model-Based Inputs <br />
 
