@@ -35,21 +35,23 @@ CSV files are used to input meter data with 5 columns: <br />
 
 | Input Title      | Input Datatype                                  |
 | -------------    | -------------                                   |
-| busname          | a string                                        |
+| busname          | string                                          |
 | datetime         | YYYY-MM-DDTHH:mm                                |
-| v_reading        | any float/decimal, must be actual not PU        |
-| kw_reading       | any float, avg over the measurement interval    |
-| kvar_reading     | any float, avg over the measurement interval    |
+| v_reading        | float/decimal, must be actual not PU            |
+| kw_reading       | float, avg over the measurement interval        |
+| kvar_reading     | float, avg over the measurement interval        |
 
 * Input titles much match those in the chart for both model-free algorithms to run successfully.
 * A minimum of 1 year of readings at the hourly level are required to run the model (i.e. 8,760 time steps). Performance can be improved by user higher resolution data, for example 15-minute intervals (35,040 time steps).
+
+**Input 2**: Algorithm Type
 
 * There are two model-free algorithm options: <br />
   * Regression-Based - sandia1 <br />
   * PINN-Based - Iowa State <br />
     * Requires slight change in datetime: 2019-01-01 00:00:00+00:00 <br />
 
-#### Example of .csv input file: <br />
+#### Example of .csv input file (sandia1): <br />
 
 ```text
 busname,datetime,v_reading, kw_reading,kvar_reading
@@ -62,42 +64,73 @@ bus1,2019-01-01T00:30,124.6299914,4.963200092,1.051200032
 
 NOTE: Thermal-Based Hosting Capacity for Sandia1 cannot be produced without reactive power ( kvar_reading )
 
-There are 10 inputs for sandia1's MoHCA algorithm that can influence the hosting capacity calculations.
+There are 10 inputs for sandia1's MoHCA algorithm that can influence both the voltage-constrained and thermal-constrained hosting capacity calculations.
 
-* Load Power Factor (pu) := If no reactive power ( kvar_reading ) is available in the dataset, a power factor can be included to help calculate voltage-constrianed hosting capacity.
-  * It is estimated that the percentage of error from lack of reactive power and assumed power factor is that of the power factor. For example, if missing reactive power and given load power factor is 0.9 - the results are 90% accurate.
-* DG Inverter Setting := Calculate hosting capacity based on the assumption DG is either fixed or following a voltVAR curve.
-* DG Power Factor := Default = 1.0.
-* voltVAR Setting := Points to voltVAR response curve.
+For Thermal-Constrained Hosting Capacity, a transformer-customer pairing computation must be made. The Hosting Capacity model by default will compute the pairing an automatically use that output as required for computing thermal-constrained hosting capacity.
+
+**Input 3** - Load Power Factor (pu) := If no reactive power ( kvar_reading ) is available in the dataset, a power factor can be included to help calculate voltage-constrianed hosting capacity. This has no impact in thermal-constrained hosting capacity since that will not be calculated if kvar_reading is not present.
+
+* It is estimated that the percentage of error from lack of reactive power and assumed power factor is that of the power factor. i.e. if missing reactive power and given load power factor is 0.9 - the results are 90% accurate.
+**Input 4** - DG Inverter Setting := Calculate hosting capacity based on the assumption DG is either fixed or following a voltVAR curve.
+**Input 5** - DG Power Factor := Default = 1.0.
+**Input 6** - voltVAR Setting := Points to voltVAR response curve. Only needed when DG Interver Setting is toggled to voltVAR curve. Default provided.
   * x1,y2,x2,y2,x3,y3
     * commas in between values, no spaces in between commas
   * Note: If voltVAR is selected, DG Power Factor input is not used.
-* Overload Constraint := Default = 1.2
-* XF Lookup Table := Formatting:
+**Input 7** - Overload Constraint := Default = 1.2. Required for thermal-constrained hosting capacity.
+**Input 8** - XF Lookup Table (Optional) := For thermal-constrained hosting capacity. Formatting:
 
-kVA,R_ohms_LV,X_ohms_LV
-
-| Input Title      | Input Datatype                                 |
-| -------------    | -------------                                  |
-| kVA              | an int                                         |
-| R_ohms_LV        | a float                                        |
-| X_ohms_LV        | a float                                        |
-
-Example:
+| Input Title      | Input Datatype                               |
+| -------------    | -------------                                |
+| kVA              | int                                          |
+| R_ohms_LV        | float                                        |
+| X_ohms_LV        | float                                        |
 
 ##### Example of .csv input file for xf_lookup table: <br />
 
-```
+```text
 kVA,R_ohms_LV,X_ohms_LV
 5,0.164960640000000,0.167040000000000
 10,0.0757440000000000,0.0952704000000000
 15,0.0398380218181818,0.0702541963636364
 ```
 
-* Number of Transformers in the System :=
-* Exact Number of Transformers ( bool ) := If the number of transformers inputted in the previous box is the exact number, set as True. Otherwise set as False. Default = False
-* Transformer & Customer Bus Coords Inputs := 
-* Completed Transformer Labeling Info := If transformer-customer pairing has already been completed, you can input the completed results here.
+**Input 9** - Number of Transformers in the System :=
+**Input 10** - Exact Number of Transformers ( bool ) := If the number of transformers inputted in the previous box is the exact number, set as True. Otherwise set as False. Default = False
+**Input 11** - Transformer & Customer Bus Coords Inputs (Optional) := If given, will be used to calculated transformer-customer pairing.
+
+| Input Title      | Input Datatype                               |
+| -------------    | -------------                                |
+| busname          | string                                       |
+| X                | float                                        |
+| Y                | float                                        |
+
+##### Example of .csv input file for transformer & Customer bus coords: <br />
+
+```text
+busname,X,Y
+bus1,0.15,0.435
+bus2,0.33,0.44
+```
+
+**Input 12** - Completed Transformer Labeling Info := If transformer-customer pairing has already been completed, you can input the completed results here and the other input won't be used. The [TransformerPairing](https://github.com/dpinney/omf/wiki/Models-~-transformerPairing) model in the OMF provides another way to get results.
+
+| Input Title               | Input Datatype                               |
+| -------------             | -------------                                |
+| busname                   | string                                       |
+| Transformer Index         | int                                          |
+| X                         | float                                        |
+| Y                         | float                                        |
+
+##### Example of .csv input file for completed transformer customer pairing <br />
+
+```text
+busname,Transformer Index,X,Y
+bus1,1,0.15,0.435
+bus2,2,0.33,0.44
+```
+
+By default, the model takes in Inputs 1, 9, 10, 11 to compute transformer-customer pairing if one is not provided by input 12.
 
 ### Model-Based Inputs <br />
 
