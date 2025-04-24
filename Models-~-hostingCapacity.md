@@ -67,10 +67,10 @@ NOTE: Thermal-Based Hosting Capacity for Sandia1 cannot be produced without reac
 There are 10 inputs for sandia1's MoHCA algorithm that can influence both the voltage-constrained and thermal-constrained hosting capacity calculations.
 
 **Input 3** - Load Power Factor (pu) := If no reactive power ( kvar_reading ) is available in the dataset, a power factor can be included to help calculate voltage-constrianed hosting capacity. This has no impact in thermal-constrained hosting capacity since that will not be calculated if kvar_reading is not present.
-It is estimated that the percentage of error from lack of reactive power and assumed power factor is that of the power factor. i.e. if missing reactive power and given load power factor is 0.9 - the results are 90% accurate.
-**Input 4** - DG Inverter Setting := Calculate hosting capacity based on the assumption DG is either fixed or following a voltVAR curve.
-**Input 5** - DG Power Factor := Default = 1.0.
-**Input 6** - voltVAR Setting := Points to voltVAR response curve. Only needed when DG Interver Setting is toggled to voltVAR curve. Default provided. (x1,y2,x2,y2,x3,y3) Note: commas in between values, no spaces in between commas. If voltVAR is selected, DG Power Factor input is not used.
+It is estimated that the percentage of error from lack of reactive power and assumed power factor is that of the power factor. i.e. if missing reactive power and given load power factor is 0.9 - the results are 90% accurate.<br />
+**Input 4** - DG Inverter Setting := Calculate hosting capacity based on the assumption DG is either fixed or following a voltVAR curve.<br />
+**Input 5** - DG Power Factor := Default = 1.0.<br />
+**Input 6** - voltVAR Setting := Points to voltVAR response curve. Only needed when DG Interver Setting is toggled to voltVAR curve. Default provided. (x1,y2,x2,y2,x3,y3) Note: commas in between values, no spaces in between commas. If voltVAR is selected, DG Power Factor input is not used.<br />
 
 For Thermal-Constrained Hosting Capacity, a transformer-customer pairing computation must be made. The Hosting Capacity model by default will compute the pairing an automatically use that output as required for computing thermal-constrained hosting capacity.
 
@@ -93,8 +93,8 @@ kVA,R_ohms_LV,X_ohms_LV
 15,0.0398380218181818,0.0702541963636364
 ```
 
-**Input 9** - Number of Transformers in the System :=
-**Input 10** - Exact Number of Transformers ( bool ) := If the number of transformers inputted in the previous box is the exact number, set as True. Otherwise set as False. Default = False
+**Input 9** - Number of Transformers in the System := <br />
+**Input 10** - Exact Number of Transformers ( bool ) := If the number of transformers inputted in the previous box is the exact number, set as True. Otherwise set as False. Default = False<br />
 **Input 11** - Transformer & Customer Bus Coords Inputs (Optional) := If given, will be used to calculated transformer-customer pairing.
 
 | Input Title      | Input Datatype                               |
