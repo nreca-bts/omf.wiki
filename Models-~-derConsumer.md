@@ -15,39 +15,62 @@ The estimated runtime of the model (for the first time; including building and c
 ### General Model Inputs
 * <b> Demand Curve </b> (.csv file) — Default: residential_PV_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. The demand curve should be provided by your electric utility or cooperative. 
 * <b> Temperature Curve </b> (.csv file) —  Default: residential_extended_temperatures.csv
+* <b> Energy Rate Curve </b> (.csv file) — Default: TOU_rate_schedule.csv. The energy rate curve should be formatted as a .csv file with a length of 8760 values representing the hourly energy rate for one entire year. This could be your Time of Use (TOU) rate schedule where the energy rate fluctuates depending on the hour of the day. The energy rate curve should be provided by your electric utility or cooperative.
 * <b> Latitude </b> (decimal) —  The latitude coordinate of the member-consumer’s house or meter.
 * <b> Longitude </b> (decimal) —  The longitude coordinate of the member-consumer’s house or meter.
-* <b> URDB Label </b> (string) —  The string of letters and numbers found at the end of the URDB Rate URL. For example, https://openei.org/apps/IURDB/rate/view/5b75cfe95457a3454faf0aea would yield the URDB label 5b75cfe95457a3454faf0aea.
 * <b> Year </b> (int) —  The year corresponding to the Demand Curve values.
 * <b> Analysis Period </b> (years) —  The length of time to use for the financial analysis calculation.
-* <b> Photovoltaic (PV) Panels </b> (Yes/No) —  Include Photovoltaic Panels in analysis or not.
-* <b> Battery Energy Storage System </b> (Yes/No) —  Include Battery Energy Storage System in analysis or not.
-* <b> Diesel Generator </b> (Yes/No) —  Include Diesel Generator in analysis or not.
-* <b> Simulate Outage </b> (Yes/No) —  Whether to simulate an outage or not. If Yes, use the specified Outage Start Hour and Outage Duration below.
-* <b> Outage Start Hour </b> (int) —  The start hour of the outage. Must be a number between 0 and 8760 (the number of hours in a year).
-* <b> Outage Duration </b> (int) — The number of hours for the outage. Must be a number between 1 and 8760.
 
-### Thermal Energy Storage Inputs
-* <b> Load Type </b> (None, Air Conditioner, Heat Pump, Refrigerator, Water Heater) — Specify which thermal energy load type to model.
-* <b> Number of Devices </b> (int) —  Total number of "Load Type" devices to simulate.
-* <b> Rated Power </b> (kW) — 
-* <b> Thermal Capacitance </b> (kWh/&deg;C) — 
-* <b> Thermal Resistance </b> (&deg;C/kW) — 
-* <b> Coefficient of Performance </b> (decimal) —  A ratio that measures the efficiency of devices such as heat pumps, air conditioners, refrigerators, etc. It is defined as the amount of useful heating or cooling provided divided by the amount of electrical energy consumed. Must be a number between 1 and 3.5.
-* <b> Temperature Setpoint </b> (&deg;C) — 
-* <b> Temperature Deadband </b> (&deg;C) — 
-* <b> Unit Cost </b> ($/unit) — 
-* <b> Upkeep Cost </b> ($/unit/year) — 
+### Financial Inputs
 * <b> Demand Charge Cost </b> ($/kW) — 
 * <b> Energy Cost </b> ($/kWh) — 
 * <b> Financial Projection Length </b> (years) — 
 * <b> Discount Rate </b> (%) — 
-
-### Distributed Energy Resource (DER) Program Design Inputs
-* <b> Enable DER sharing program </b> (Yes/No) — 
+* <b> URDB Label </b> (string) —  The string of letters and numbers found at the end of the URDB Rate URL. For example, https://openei.org/apps/IURDB/rate/view/5b75cfe95457a3454faf0aea would yield the URDB label 5b75cfe95457a3454faf0aea.
 * <b> Energy Compensation Rate </b> ($/kWh) —  The dollar amount per kWh compensated to the member-consumer for their DER usage (e.g. PV net metering).
 * <b> Subsidy Amount </b> ($) —  The total up-front subsidy amount for the duration of the whole analysis (e.g. a $50 subsidy given to member-consumers for enrolling a smart thermostat with the utility).
-* <b> Maximum BESS Power Capacity Discharge </b> (decimal) —  The maximum percentage of the Battery Energy Storage System's total power discharge allowed for the utility's control. Must be a percent fraction between 0 and 1. Most programs designate up to 80% (0.80) of total power capacity, leaving at least 20% (0.20) charge to the member-consumer.
+
+### Chemical Battery Energy Storage System (BESS)
+<ul>
+<li> <b> Enable Use of Home Chemical BESS? </b> (Yes/No) — If yes, model will run with a home chemical battery.
+<li> <b> Battery Power Capacity </b> (kW) — Specify the home chemical battery power capacity in kW.
+<li> <b> Battery Energy Capacity </b> (kWh) — Specify the home chemical battery energy capacity in kWh. 
+<li> <b>  Retrofit Cost </b> ($) — Specify the cost to enable the battery for utility control. Typically, the BESS will already be enabled and this cost will be 0.
+<li> <b> Portion of Charge Shared with Utility </b> (%) — The maximum percentage of full charge that you will allow the utility to use at any time. 
+<li> <b> Battery Replacement Power Cost ($/kW) </b> — Specify the cost of replacing the battery inverter at the specified year in $/kW.
+<li> <b> Battery Replacement Energy Cost ($/kWh) </b> — Specify the cost of replacing the battery capacity at the specified year in $/kWh.  
+
+> NOTE: The total battery replacement cost is modeled as (BESS Power Capacity in kW) * ($324/kW) + (BESS Energy Capacity in kWh) * ($351/kWh). These values were derived by reducing the 2022 values from Figure 4 in [NREL FY23 OSTI](https://www.nrel.gov/docs/fy23osti/85332.pdf) to 90%.
+
+<li> <b>  Battery Lifetime </b> (years) —  Specify a year in which the battery cells will be replaced at the cost specified in Battery Replacement Capacity Cost. Input is an integer less than or equal to the analysis period in years.
+<li> <b>  Inverter Replacement Cost </b> ($) — Specify the cost of replacing the inverter.
+<li> <b> Inverter Lifetime </b> (years) — Specify a year in which the battery inverter will be replaced at the cost specified in Battery Replacement Power Cost. Input is an integer less than or equal to the analysis period in years.
+
+</ul> 
+
+### Fossil Fuel Generator
+* <b> Diesel Generator </b> (Yes/No) —  Include Diesel Generator in analysis or not.
+
+### Thermal Energy Storage Inputs
+#### Water Heater
+
+* <b> Enable Water Heater? </b> (Yes/No) — If yes, model will run with a home water heater.  
+* <b> Rated Power </b> (kW) — Maximum input power of the water heater. Must be a positive rational number between 0.1 and 7.2.  
+* <b> Retrofit Cost </b> ($) — Cost to equip water heater to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled water heater control unit, typically about $175 (see [Aquanta Smart Electric Water Heater Controller](https://www.nysegsmartsolutions.com/Water-Fixtures/I-AQCAG100E-01-XXXX-XXXX-V1.html?srsltid=AfmBOoo--7Idu156g5c0j01oWowfjP4G50-wJW0ENwo3sZHoE7iQsvuL)). 
+* <b> Thermal Capacitance </b> (kWh/°C) — Thermal capacitance of the water tank. Must be between 0.2 and 2.5 with exactly one decimal digit.  
+* <b> Thermal Resistance </b> (°C/kW) — Thermal resistance of the water tank. Must be between 1.5 and 140.  
+* <b> Coefficient of Performance </b> — Coefficient of performance for the water heater. Must be between 1 and 3.5 
+* <b> Temperature Setpoint </b> (°C) — Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
+* <b> Temperature Deadband </b> (°C) — Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
+
+
+
+
+#### Air Conditioner
+
+
+#### Heat Pump
+
 
 
 ## Model Results
@@ -56,13 +79,6 @@ The estimated runtime of the model (for the first time; including building and c
 ### Plot: DER dispatch schedule with new BESS
 
 ### Plot: DER Serving Load Overview (using REopt)
-
-### Plot: Exported Power Overview (using REopt)
-
-### Plot: Resilience Overview
-
-### Plot: Outage Survival Probability
-Critical load is defined as the minimum amount of load that must be met. In this case, it is 50% of the provided load.
 
 ### Table: Monthly Cost Comparison
 
