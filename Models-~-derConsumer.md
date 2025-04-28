@@ -41,68 +41,91 @@ This is the string of letters and numbers found at the end of the Utility Rate D
 * <b> Home Generator - Monthly Recurring Subsidy Amount </b> ($) — Default: 5.0. The total monthly recurring dollars paid to you by the utility for keeping your home generator enrolled (not including any upfront subsidies).
 
 ### Fossil Fuel Generator Device Inputs
-| Fuel Type     | Efficiency    | Fuel Cost     | Available Fuel |
-| ------------- | ------------- | ------------- | -------------  |
-| Natural Gas   | 30%           |$0.00386/cu.ft.| 1000 cu.ft.    |
-| Propane       | 25%           |$2.70/gallon   | 1000 gallons   |
-|Diesel[[1]](#1)| 35%           |$3.80/gallon   | 1000 gallons   |
-| Gasoline      | 25%           |$3.17/gallon   | 1000 gallons   |
-The model assumes these default inputs when the specified Fuel Type is selected. 
+The model assumes these default inputs when the specified Fuel Type is selected.
 
+| Fuel Type     | Efficiency    | Fuel Cost[[1]](#1) | Available Fuel |
+| ------------- | ------------- | ------------- | -------------  |
+| Natural Gas   | 30%[[4]](#4) |$0.00386/cu.ft.| 1000 cu.ft.    |
+| Propane       | 25%[[2]](#2)[[4]](#4)  |$2.70/gallon   | 1000 gallons   |
+| Diesel        | 35%[[3]](#3)[[4]](#4)  |$3.80/gallon   | 1000 gallons   |
+| Gasoline      | 25%[[3]](#3)[[4]](#4)  |$3.17/gallon   | 1000 gallons   |
+ 
 <ul>
 <li> <b> Enable Use of Fossil Fuel Generator? </b> (Yes/No) — Default: Yes. If yes, the model will run with a fossil fuel generator. If no, the fossil fuel generator will not be included in the analysis. 
 <li> <b> Fuel Type </b> (Natural Gas|Propane|Diesel|Gasoline) — Default: Diesel. Type of fossil fuel used for the generator. 
-<li> <b> Rated Power Capacity </b> (kW) — Default: . 
-<li> <b> Efficiency </b> (%) — Default: . 
-<li> <b> Retrofit Cost </b> ($) — Default: . 
-<li> <b> Available Fuel </b> (For Natural Gas: cubic feet. For all other liquid fuels: gallons) — Default: 1000. 
-<li> <b> Fuel Cost </b> (For Natural Gas: $/cu.ft. For all other liquid fuels: $/gallon) — Default: 3.80.  
-<li> <b> Generator Replacement Cost </b> ($/kW) — Default: . 
-<li> <b> Generator Lifetime </b> (years) — Default: . 
-<li> <b> Cost </b> (kW) — Default: . 
-<li> <b> Cost </b> (kW) — Default: . 
+<li> <b> Rated Power Capacity </b> (kW) — Default: 5. Specify the operating power of the fossil fuel generator.
+<li> <b> Efficiency </b> (%) — Default: 35. Specify the efficiency of the generator. The default value assumes a diesel fuel generator. 
+<li> <b> Retrofit Cost </b> ($) — Default: 0.0. Specify the cost to enable the generator for utility control.
+<li> <b> Available Fuel </b> — Default: 1000. Specify the annual amount of generator fuel available. For natural gas, this input expects units of cubic feet. For all other liquid fuels, the expected units are gallons. The default value assumes a diesel fuel generator with 1000 gallons of fuel available. 
+<li> <b> Fuel Cost </b> — Default: 3.80. Specify the cost of fuel used for the generator. For natural gas, this input expects units of $/cubic foot. For all other liquid fuels, the expected units are $/gallon. The default value assumes a diesel fuel generator.
+<li> <b> Generator Replacement Cost </b> ($/kW) — Default: 450. Specify the cost of replacing the generator in the specified year in $/kW. 
+<li> <b> Generator Lifetime </b> (years) — Default: 15. Specify after how many years in which the generator will be replaced at the cost specified in the Generator Replacement Cost input. Input is an integer less than or equal to the analysis period in years.
 </ul>
+
+
+<li> <b> Cost </b> (kW) — Default: . 
+<li> <b> Cost </b> (kW) — Default: . 
+
+
+
 
 ### Chemical Battery Energy Storage System (BESS)
 <ul>
-<li> <b> Enable Use of Home Chemical BESS? </b> (Yes/No) — If yes, model will run with a home chemical battery.
-<li> <b> Battery Power Capacity </b> (kW) — Specify the home chemical battery power capacity in kW.
-<li> <b> Battery Energy Capacity </b> (kWh) — Specify the home chemical battery energy capacity in kWh. 
-<li> <b>  Retrofit Cost </b> ($) — Specify the cost to enable the battery for utility control. Typically, the BESS will already be enabled and this cost will be 0.
-<li> <b> Portion of Charge Shared with Utility </b> (%) — The maximum percentage of full charge that you will allow the utility to use at any time. 
-<li> <b> Battery Replacement Power Cost ($/kW) </b> — Specify the cost of replacing the battery inverter at the specified year in $/kW.
-<li> <b> Battery Replacement Energy Cost ($/kWh) </b> — Specify the cost of replacing the battery capacity at the specified year in $/kWh.  
+<li> <b> Enable Use of Home Chemical BESS? </b> (Yes/No) — Default: Yes. If Yes, model will run with a home chemical battery. If No, the model will not run with a home chemical battery.
+<li> <b> Battery Power Capacity </b> (kW) — Default: 5. Specify the home chemical battery power capacity in kW.
+<li> <b> Battery Energy Capacity </b> (kWh) — Default: 13.5. Specify the home chemical battery energy capacity in kWh. 
+<li> <b> Retrofit Cost </b> ($) — Default: 0.0. Specify the cost to enable the battery for utility control. Typically, the BESS will already be enabled and this cost will be 0.
+<li> <b> Portion of Charge Shared with Utility </b> (%) — Default: 20. The maximum percentage of full charge that you will allow the utility to use at any time.
+<li> <b> Battery Replacement Power Cost ($/kW) </b> — Default: 324.0. Specify the cost of replacing the battery inverter at the specified year in $/kW.
+<li> <b> Battery Replacement Energy Cost ($/kWh) </b> — Default: 351.0. Specify the cost of replacing the battery capacity at the specified year in $/kWh.  
 
 > NOTE: The total battery replacement cost is modeled as (BESS Power Capacity in kW) * ($324/kW) + (BESS Energy Capacity in kWh) * ($351/kWh). These values were derived by reducing the 2022 values from Figure 4 in [NREL FY23 OSTI](https://www.nrel.gov/docs/fy23osti/85332.pdf) to 90%.
 
-<li> <b>  Battery Lifetime </b> (years) —  Specify a year in which the battery cells will be replaced at the cost specified in Battery Replacement Capacity Cost. Input is an integer less than or equal to the analysis period in years.
-<li> <b>  Inverter Replacement Cost </b> ($) — Specify the cost of replacing the inverter.
-<li> <b> Inverter Lifetime </b> (years) — Specify a year in which the battery inverter will be replaced at the cost specified in Battery Replacement Power Cost. Input is an integer less than or equal to the analysis period in years.
+<li> <b>  Battery Lifetime </b> (years) — Default: 10. Specify a year in which the battery cells will be replaced at the cost specified in Battery Replacement Capacity Cost. Input is an integer less than or equal to the analysis period in years.
+<li> <b>  Inverter Replacement Cost </b> ($) — Default: 2400. Specify the cost of replacing the inverter.
+<li> <b> Inverter Lifetime </b> (years) — Default: 10. Specify a year in which the battery inverter will be replaced at the cost specified in Inverter Replacement Cost. Input is an integer less than or equal to the analysis period in years.
 
 </ul> 
 
 
 
 ### Thermal Energy Storage Inputs
-#### Water Heater
-
-* <b> Enable Water Heater? </b> (Yes/No) — If yes, model will run with a home water heater.  
-* <b> Rated Power </b> (kW) — Maximum input power of the water heater. Must be a positive rational number between 0.1 and 7.2.  
-* <b> Retrofit Cost </b> ($) — Cost to equip water heater to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled water heater control unit, typically about $175 (see [Aquanta Smart Electric Water Heater Controller](https://www.nysegsmartsolutions.com/Water-Fixtures/I-AQCAG100E-01-XXXX-XXXX-V1.html?srsltid=AfmBOoo--7Idu156g5c0j01oWowfjP4G50-wJW0ENwo3sZHoE7iQsvuL)). 
-* <b> Thermal Capacitance </b> (kWh/°C) — Thermal capacitance of the water tank. Must be between 0.2 and 2.5 with exactly one decimal digit.  
-* <b> Thermal Resistance </b> (°C/kW) — Thermal resistance of the water tank. Must be between 1.5 and 140.  
-* <b> Coefficient of Performance </b> — Coefficient of performance for the water heater. Must be between 1 and 3.5 
-* <b> Temperature Setpoint </b> (°C) — Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
-* <b> Temperature Deadband </b> (°C) — Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
-
-
-
 
 #### Air Conditioner
-
+<ul> 
+<li> <b> Enable Air Conditioner? </b> (Yes/No) — Default: Yes. If Yes, the model will run with a home air conditioner. If No, the model will not run with a home air conditioner.  
+<li> <b> Rated Power </b> (kW) — Default: 5.6. Maximum input power of the air conditioner. Must be a positive rational number between 0.1 and 7.2.  
+<li> <b> Retrofit Cost </b> ($) — Default: 13. Cost to equip air conditioner to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled air conditioner control unit, typically about $13 [[5]](#5).
+<li> <b> Thermal Capacitance </b> (kWh/°C) — Thermal capacitance of the water tank. Must be between 0.2 and 2.5 with exactly one decimal digit.  
+<li> <b> Thermal Resistance </b> (°C/kW) — Thermal resistance of the water tank. Must be between 1.5 and 140.  
+<li> <b> Coefficient of Performance </b> — Coefficient of performance for the water heater. Must be between 1 and 3.5 
+<li> <b> Temperature Setpoint </b> (°C) — Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
+<li> <b> Temperature Deadband </b> (°C) — Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
+</ul> 
 
 #### Heat Pump
+<ul> 
+<li> <b> Enable Water Heater? </b> (Yes/No) — If yes, model will run with a home water heater.  
+<li> <b> Rated Power </b> (kW) — Maximum input power of the water heater. Must be a positive rational number between 0.1 and 7.2.  
+<li> <b> Retrofit Cost </b> ($) — Cost to equip water heater to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled water heater control unit, typically about $175 (see [Aquanta Smart Electric Water Heater Controller](https://www.nysegsmartsolutions.com/Water-Fixtures/I-AQCAG100E-01-XXXX-XXXX-V1.html?srsltid=AfmBOoo--7Idu156g5c0j01oWowfjP4G50-wJW0ENwo3sZHoE7iQsvuL)). 
+<li> <b> Thermal Capacitance </b> (kWh/°C) — Thermal capacitance of the water tank. Must be between 0.2 and 2.5 with exactly one decimal digit.  
+<li> <b> Thermal Resistance </b> (°C/kW) — Thermal resistance of the water tank. Must be between 1.5 and 140.  
+<li> <b> Coefficient of Performance </b> — Coefficient of performance for the water heater. Must be between 1 and 3.5 
+<li> <b> Temperature Setpoint </b> (°C) — Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
+<li> <b> Temperature Deadband </b> (°C) — Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
+</ul> 
 
+#### Water Heater
+<ul> 
+<li> <b> Enable Water Heater? </b> (Yes/No) — If yes, model will run with a home water heater.  
+<li> <b> Rated Power </b> (kW) — Maximum input power of the water heater. Must be a positive rational number between 0.1 and 7.2.  
+<li> <b> Retrofit Cost </b> ($) — Cost to equip water heater to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled water heater control unit, typically about $175 (see [Aquanta Smart Electric Water Heater Controller](https://www.nysegsmartsolutions.com/Water-Fixtures/I-AQCAG100E-01-XXXX-XXXX-V1.html?srsltid=AfmBOoo--7Idu156g5c0j01oWowfjP4G50-wJW0ENwo3sZHoE7iQsvuL)). 
+<li> <b> Thermal Capacitance </b> (kWh/°C) — Thermal capacitance of the water tank. Must be between 0.2 and 2.5 with exactly one decimal digit.  
+<li> <b> Thermal Resistance </b> (°C/kW) — Thermal resistance of the water tank. Must be between 1.5 and 140.  
+<li> <b> Coefficient of Performance </b> — Coefficient of performance for the water heater. Must be between 1 and 3.5 
+<li> <b> Temperature Setpoint </b> (°C) — Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
+<li> <b> Temperature Deadband </b> (°C) — Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
+</ul> 
 
 
 ## Model Results
@@ -117,5 +140,19 @@ The model assumes these default inputs when the specified Fuel Type is selected.
 ### Plot: Cash Flow Projection
 
 ## References
-<a id="1">[1]</a> 
-Thermal Efficiency of diesel fuel can range [from 35-45%.](https://www.ourmechanicalcenter.com/archives/12117) We conservatively chose 30%.
+<a id=“1”>[1]</a> 
+These values were based on the reported values from NRECA’s [Weekly Fuel Price Watch](https://www.electric.coop/weekly-fuel-price-watch) in March 2025.
+
+<a id=“2”>[2]</a> 
+Thermal Efficiency of Propane fuel can range [from 25-34%.](https://www.researchgate.net/figure/a-Comparisons-between-effective-efficiency-for-Gasoline-and-Propane-for-various_fig18_263874565) Figure 10 of this research article shows the effective thermal efficiencies for various engine speeds, specifically for propane and gasoline. The efficiency ranges from 25-34% for propane, and 28-33% for gasoline.
+
+<a id=“3”>[3]</a> 
+[The Efficiency of Diesel Generators: A Comprehensive Analysis](https://www.ourmechanicalcenter.com/archives/12117). This resource claims that the thermal efficiency range is 20-30% for gasoline fuel and 35-45% for diesel fuel.
+
+<a id=“4”>[4]</a> 
+Thermal Efficiency of Gasoline fuel can range [Sustainable Maintenance: How Does Generator Efficiency Vary Across Fuel Types?](https://www.sustainablemaintainance.com/2025/02/how-does-generator-efficiency-vary.html) This resource claims that the thermal efficiencies are 20-30% for gasoline fuel, 25-35% for natural gas fuel, 25-30% for propane fuel, and 30-40% for diesel fuel. 
+
+<a id=“5”>[5]</a> 
+[Enbrighten 125-Volt-1-Outlet Indoor Smart Plug](https://www.lowes.com/pd/Enbrighten-125-Volt-1-Outlet-Indoor-Smart-Plug/1003202046) About $13 in April 2025. 
+
+
