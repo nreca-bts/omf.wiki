@@ -119,6 +119,8 @@ For example, this URDB rate webpage https://openei.org/apps/IURDB/rate/view/5b75
 ## Model Results
 (Descriptions of model outputs and how to interpret them in context of the model use case(s).)
 
+The chosen color schemes used for these plots are based on the following guide for color-blind friendly color schemes: [2022 NCEAS Science Communication Resource Corner by Alexandra Phillips](https://www.nceas.ucsb.edu/sites/default/files/2022-06/Colorblind%20Safe%20Color%20Schemes.pdf)
+
 ### Plot: DER Serving Load Overview
 
 ### Plot: Thermal Battery Power Profile
