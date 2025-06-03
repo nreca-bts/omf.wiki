@@ -1,6 +1,5 @@
 omf.models.derUtilityCost is a new model currently under development. Check back in the coming months for updates!
 
-# Table of Contents
 
 # Introduction
 (Describes the purpose of the model and the use cases it was developed to address.)
@@ -224,3 +223,7 @@ The chosen color schemes used for these plots are based on the following guide f
 * PPID.txt
 * allInputData.json
 * allOutputData.json
+
+# Caveats
+- This model does not consider leap years. The month of February is assumed to have 28 days.
+- This model does not consider real time market fluctuations.
