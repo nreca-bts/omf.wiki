@@ -23,6 +23,7 @@ _Model Specifications_
 2. A distribution feeder (in OMD format)
     * Simulation time steps are defined in the OMD file by `npts` and the dimensions of `mult` and `qmult` variables, which must all match. Due to restrictions from PowerModelsONM, `interval` must be set to `1`, indicating that each point represents one hour. These definitions will be utilized by the model according to the OpenDSS usage. For example: in a 24-hour simulation window, each loadshape should have `"npts": "24"`, `"interval": "1"`,  and each `mult` and `qmult` should contain 24 values.
     * PV scaling can be defined as a loadshape used by PV systems in the OMD file. [PVWatts](https://pvwatts.nrel.gov/) and [PySoda](https://github.com/Ignacio-Losada/SoDa) are available tools to use for generating PV profiles. 
+    * The OMD file must not contain any InvControl objects because they are not supported by PowerModelsONM.
 3. An events file, which specifies the outage being simulated. The schema for this file is available [here](https://lanl-ansi.github.io/PowerModelsONM.jl/stable/schemas/input-events.schema.html). Outages are modeled by switches set to open and non-dispatchable, representing actions taken to isolate a fault down the line. A fault being cleared is then represented by the switch being set to dispatchable (but not explicitly open - when to open it is determined by the simulation). 
 <!--- COMMENT NOTE: uncomment the below block (and delete repetitive text above) when the quirks of fault duration are better understood.
 Outages can be modeled in one of two ways: 
