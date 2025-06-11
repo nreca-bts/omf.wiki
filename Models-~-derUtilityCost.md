@@ -177,23 +177,41 @@ For example, this URDB rate webpage https://openei.org/apps/IURDB/rate/view/5b75
 * <b> Battery Power Capacity </b> (kW) — Default: 5 kW. Specify the battery power capacity in kW for each individual battery enrolled by a member-consumer.
 * <b> Battery Energy Capacity </b> (kWh) — Default: 13.5 kWh. Specify the battery energy capacity in kWh for each individual battery enrolled by a member-consumer.
 
-### Thermal Energy Storage Inputs
-* <b> Load Type </b> (None, Air Conditioner, Heat Pump, Water Heater) — Specify which thermal energy load type to model.
-* <b> Number of Devices </b> (int) —  Total number of "Load Type" devices to simulate.
-* <b> Rated Power </b> (kW) — 
-* <b> Thermal Capacitance </b> (kWh/&deg;C) — 
-* <b> Thermal Resistance </b> (&deg;C/kW) — 
-* <b> Coefficient of Performance </b> (decimal) —  A ratio that measures the efficiency of devices such as heat pumps, air conditioners, refrigerators, etc. It is defined as the amount of useful heating or cooling provided divided by the amount of electrical energy consumed. Must be a number between 1 and 3.5.
-* <b> Temperature Setpoint </b> (&deg;C) — 
-* <b> Temperature Deadband </b> (&deg;C) — 
-* <b> Unit Cost </b> ($/unit) — 
-* <b> Upkeep Cost </b> ($/unit/year) — 
-* <b> Demand Charge Cost </b> ($/kW) — 
-* <b> Energy Cost </b> ($/kWh) — 
-* <b> Financial Projection Length </b> (years) — 
-* <b> Discount Rate </b> (%) — 
+### Home Air Conditioner Device Inputs
+<ul> 
+<li> <b> Enable Air Conditioner? </b> (Yes/No) — Default: Yes. If Yes, the model will run with a home central air conditioner. If No, the model will not run with a home air conditioner. 
+<li> <b> Rated Power </b> (kW) — Default: 5.6. Maximum input power of the air conditioner. Must be a positive rational number between 0.1 and 7.2.  
+<li> <b> Retrofit Cost </b> ($) — Default: 13. Cost to equip air conditioner to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled air conditioner control unit, typically about \$13. [[5]](#5)
+<li> <b> Thermal Capacitance </b> (kWh/°C) — Default: 2. Thermal capacitance of the air conditioner. Must be between 0.2 and 2.5 with exactly one decimal digit.  
+<li> <b> Thermal Resistance </b> (°C/kW) — Default: 2. Thermal resistance of the air conditioner. Must be between 1.5 and 140.  
+<li> <b> Coefficient of Performance </b> — Default: 2.5. Coefficient of performance for the air conditioner. Must be between 1 and 3.5.
+<li> <b> Temperature Setpoint </b> (°C) — Default: 22.5. Target temperature for the air conditioner, set at the thermostat. Must be between 1.7 and 54.  
+<li> <b> Temperature Deadband </b> (°C) — Default: 0.625. Deadband around the setpoint temperature to alleviate temperature swings. Must be between 0.125 and 2.  
+</ul> 
 
+### Home Heat Pump Device Inputs
+<ul> 
+<li> <b> Enable Heat Pump? </b> (Yes/No) — Default: Yes. If Yes, the model will run with a home air-source heat pump.  
+<li> <b> Rated Power </b> (kW) — Default: 5.6. Maximum input power of the heat pump. Must be a positive rational number between 0.1 and 7.2.  
+<li> <b> Retrofit Cost </b> ($) — Default: 150. Cost to equip heat pump to respond to utility load control signals. 
+<li> <b> Thermal Capacitance </b> (kWh/°C) — Default: 2. Thermal capacitance of the heat pump. Must be between 0.2 and 2.5 with exactly one decimal digit. 
+<li> <b> Thermal Resistance </b> (°C/kW) — Default: 2. Thermal resistance of the heat pump. Must be between 1.5 and 140.  
+<li> <b> Coefficient of Performance </b> — Default: 3.5. Coefficient of performance for the heat pump. Must be between 1 and 3.5 
+<li> <b> Temperature Setpoint </b> (°C) — Default: 19.5. Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
+<li> <b> Temperature Deadband </b> (°C) — Default: 0.625. Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
+</ul> 
 
+### Home Water Heater Device Inputs
+<ul> 
+<li> <b> Enable Water Heater? </b> (Yes/No) — If yes, model will run with a home water heater.  
+<li> <b> Rated Power </b> (kW) — Default: 4.5. Maximum input power of the water heater. Must be a positive rational number between 0.1 and 7.2.  
+<li> <b> Retrofit Cost </b> (\$) — Default: 175. Cost to equip water heater to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled water heater control unit, typically about \$175 (see [Aquanta Smart Electric Water Heater Controller](https://www.nysegsmartsolutions.com/Water-Fixtures/I-AQCAG100E-01-XXXX-XXXX-V1.html?srsltid=AfmBOoo--7Idu156g5c0j01oWowfjP4G50-wJW0ENwo3sZHoE7iQsvuL)). 
+<li> <b> Thermal Capacitance </b> (kWh/°C) — Default: 0.4. Thermal capacitance of the water tank. Must be between 0.2 and 2.5 with exactly one decimal digit.  
+<li> <b> Thermal Resistance </b> (°C/kW) — Default: 120. Thermal resistance of the water tank. Must be between 1.5 and 140.  
+<li> <b> Coefficient of Performance </b> — Default: 1. Coefficient of performance for the water heater. Must be between 1 and 3.5 
+<li> <b> Temperature Setpoint </b> (°C) — Default: 48.5. Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
+<li> <b> Temperature Deadband </b> (°C) — Default: 3. Deadband around the setpoint temperature to alleviate swings in temperature. Must be between 0.125 and 3.
+</ul> 
 
 
 ## Model Results
