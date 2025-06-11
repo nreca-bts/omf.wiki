@@ -17,30 +17,118 @@ The estimated runtime of the model (for the first time; including building and c
 ## Inputs
 ### General Model Inputs
 <ul>
-<li> <b> Demand Curve </b> (.csv file) — Default: residential_PV_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand (kW) for one entire year beginning on January 1. You may be able to obtain a demand curve from your electric utility or cooperative. 
-<li> <b> Temperature Curve </b> (.csv file) —  Default: residential_extended_temperatures.csv
-<li> <b> Energy Rate Curve </b> (.csv file) — Default: TOU_rate_schedule.csv. The energy rate curve should be formatted as a .csv file with a length of 8760 values representing the hourly energy rate for one entire year. This could be your Time of Use (TOU) rate schedule where the energy rate fluctuates depending on the hour of the day. The energy rate curve should be provided by your electric utility or cooperative.
-<li> <b> Latitude </b> (decimal) —  The latitude coordinate of the member-consumer’s house or meter.
-<li> <b> Longitude </b> (decimal) —  The longitude coordinate of the member-consumer’s house or meter.
-<li> <b> Year </b> (int) —  The year corresponding to the Demand Curve values.
+<li> <b> Demand Curve </b> (.csv file) — Default: residential_PV_load_tenX.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand (kW) for one entire year beginning on January 1. You may be able to obtain a demand curve from your electric utility or cooperative. 
+
+```csv
+8.538
+8.7564
+8.6784
+8.6524
+9.11
+10.0928
+11.2472
+10.8624
+9.8068
+9.0112
+...
+8.1844
+8.1272
+8.3768
+10.5712
+12.3236
+12.8072
+12.724
+12.7188
+11.7568
+10.5036
+10.7324
+```
+
+<li> <b> Temperature Curve </b> (.csv file) —  Default: open-meteo-denverCO-noheaders.csv. This is assumed to be the outdoor air temperature corresponding to your utility’s service area and year of the provided Demand Curve. The format is the same as the Demand Curve: a .csv file with a length of 8760 values representing the hourly temperature data in degrees Fahrenheit for the entire year. An example of a valid .csv (shortened for brevity):
+
+```csv
+4.6
+3.3
+2.7
+2.8
+3.6
+4.4
+2.8
+5.1
+5.2
+6
+...
+17.9
+17.9
+18.4
+17.4
+16
+11.4
+10.8
+10.7
+10.6
+10.6
+10.4
+```
+
+A temperature curve .csv can be obtained using the following steps: 
+
+[OpenMeteo Historical Weather Data API](https://open-meteo.com/en/docs/historical-weather-api#latitude=39.986&longitude=-104.812&start_date=2018-01-01&end_date=2018-12-31&temperature_unit=fahrenheit&timezone=America%2FDenver) 
+
+<ul> 
+<li> Enter the latitude and longitude of the utility or cooperative service area. </li>
+<li> The timezone should be the local time corresponding to the Demand Curve data. </li>
+<li> Enter the Start Date (ex. 2018-01-01) and End Date (ex. 2018-12-31). </li>
+<li> Under the Hourly Weather Variables section, select “Temperature” only. </li>
+<li> Under Settings, select the Temperature Unit to be Fahrenheit. The other options may be left as the default values.</li>
+<li> Under API Response, reload the chart by pressing the “Reload Chart” button. </li>
+<li> Download the .csv file by clicking the “Download CSV” button located under the API Response Chart that was just reloaded. </li>
+<br>
+<b> AFTER DOWNLOADING THE .CSV, YOU MUST EDIT THE .CSV FILE BY DOING THE FOLLOWING:</b>
+<ul>
+<li> Open the .csv file after downloading. It may be in your Downloads folder, or wherever your files go when they are downloaded. You want to be able to make changes and edit the file (e.g. the easiest way would be to open the file in Excel, Google Sheets, CryptPad Spreadsheet, OnlyOffice Spreadsheet, or some other spreadsheet program). The .csv file should look like this: </li>
+<img width="703" alt="open-meteo-googlesheet-example" src="https://github.com/user-attachments/assets/3ebdecc0-7b0c-4e6e-93e3-f7e23a7b19bd" />
+<li> Delete the header rows and the timestamp column. The .csv file should look like this when you upload it to derUtilityCost:</li>
+<img width="704" alt="open-meteo-googlesheets-example-edited" src="https://github.com/user-attachments/assets/3f844fba-bd95-458b-a6c0-c591e6e871d3" />
+<li> Be sure that there are 8760 rows total. Save the file (e.g. if you’re using Google Sheets, go to File > Download > Comma Separated Values (.csv). Now you can upload the .csv file to the Temperature Curve input!</li>
+
+</ul>
+</ul>
+
+</li>
+
+<li> <b> Latitude </b> (decimal) — Default: 39.969753. The latitude coordinate of the member-consumer’s house or meter. The default case assumes the latitude for Brighton, CO.
+<li> <b> Longitude </b> (decimal) — Default: -104.812599. The longitude coordinate of the member-consumer’s house or meter. The default case assumes the latitude for Brighton, CO.
+<li> <b> Year </b> (int) — Default: 2018. The year corresponding to the Demand Curve values.
 </ul>
 
 ### Financial Inputs
 <ul>
-<li> <b> URDB Label </b> (string) — Default: 5b311c595457a3496d8367be. The Utility Rate Database (URDB) is a free database containing rate structure information for utilities and cooperatives in parts of Turtle Island (e.g. the United States). The default case is United Power Cooperative’s Residential TOU rate structure. You can obtain the URDB label by copying the string of letters and numbers found at the end of the Utility Rate Database (URDB) URL. For example, 
+<li> <b> Use URDB Label? </b> (checkbox) — Default: Checked. If this input is checked, the model will use the provided URDB Label to obtain energy rate structure information for the analysis. If it is unchecked, the model will instead use the Residential Rate Structure file as the energy rate structure for the analysis. 
+<li> <b> URDB Label </b> (string) — Default: 66a13566e90ecdb7d40581d2. The Utility Rate Database (URDB) is a free Open Energy Information database containing rate structures for utilities and cooperatives across Turtle Island (a.k.a the United States). The default case is a Residential Time of Day rate structure. You can obtain the URDB label by copying the string of letters and numbers found at the end of the Utility Rate Database (URDB) URL. For example, 
 
-`https://openei.org/apps/IURDB/rate/view/5b311c595457a3496d8367be`
+`https://openei.org/apps/IURDB/rate/view/66a13566e90ecdb7d40581d2`
 
-would yield the URDB label:  `5b311c595457a3496d8367be` 
+would yield the URDB label:  `66a13566e90ecdb7d40581d2` 
 
-> NOTE: Be sure to not include the 
+> NOTE: Remove the suffix 
 `“#3__Energy”, “#2__Demand”, or “#1__Basic_Information”` 
-in the URDB label. This can be seen at the end of the website link when retrieving your URDB label: 
-`https://apps.openei.org/USURDB/rate/view/66a13566e90ecdb7d40581d2\#3__Energy` This happens when you have clicked on one of those pages to view the rate information.) 
+in the URDB label, if needed. This can be seen at the end of the website link when retrieving your URDB label: 
+`https://apps.openei.org/USURDB/rate/view/66a13566e90ecdb7d40581d2\#3__Energy` This happens when you have clicked on one of those pages to view the rate information which changes the URL.) 
 
-[[5]](#5)
+<li> <b> Residential Rate Structure (Optional) (.json file) </b> (%) — Default: TODrate66a13566e90ecdb7d40581d2.json. This is a .json file describing the energy rate structure that a residential customer pays to the utility or cooperative. This input allows a utility to upload a custom rate structure if the URDB Label is not known or is incorrect. An example of a valid .json file: 
 
-<li> <b> Discount Rate </b> (%) — Default: 1. The discount rate is used to devalue future incomes in the financial analysis (e.g. when calculating to NPV, for example). Income received now is more valuable than income received later.
+```json
+{"energyweekdayschedule":[[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1]],
+"energyweekendschedule":[[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,1,1]],
+"energyratestructure":[[{"rate":0,"unit":"kWh"}],[{"rate":0.06,"unit":"kWh"}],[{"rate":0.1525,"unit":"kWh"}]],
+"demandratestructure":[[{"rate":0,"unit":"kW"}],[{"rate":4.0,"unit":"kW"}]],
+"demandweekdayschedule":[[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]],
+"demandweekendschedule":[[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]]}
+```
+The example above was created using the REopt Web Tool custom electric rate tariff generator following their instructions here: https://github.com/NREL/REopt-Analysis-Scripts/wiki/5.-Custom-Electric-Rates. The rate structure information was based on a Colorado utility's Time of Day residential rate structure found at https://apps.openei.org/USURDB/rate/view/66a13566e90ecdb7d40581d2#3__Energy.
+
+<li> <b> Discount Rate </b> (%) — Default: 1. The discount rate is used to devalue future incomes in the financial analysis (e.g. when calculating the Net Present Value). Income received now is generally more valuable than income received later.
 <li> <b> Financial Projection Length </b> (years) — Default: 25. Number of years to project out the estimated savings. Must be between 1 and 75 years. Note that since the input Demand Curve and Energy Rate Curve are only given for the first year of the analysis, all subsequent years will duplicate the first year’s costs and savings. For example, if the total savings for the first year amount to $100 and the Financial Projection Length is 10 years, then each year will use $100 as the savings.
 <li> <b> Energy Compensation Rate </b> ($/kWh) — Default: 0.1. The dollar amount paid to you by the utility for each kWh borrowed for each DER technology (e.g. fossil fuel generator, chemical BESS, and all thermal technologies). 
 <li> <b> Home BESS - Upfront Subsidy Amount </b> ($) — Default: 100.0. The total upfront dollars paid to you by the utility for enrolling your home battery (not including any recurring subsidies).
@@ -94,42 +182,40 @@ The model assumes these default inputs when the specified Fuel Type is selected.
 <li> <b> Inverter Lifetime </b> (years) — Default: 10. Specify a year in which the battery inverter will be replaced at the cost specified in Inverter Replacement Cost. Input is an integer less than or equal to the analysis period in years.
 </ul> 
 
-### Thermal Energy Storage Inputs
-
-#### Air Conditioner
+### Home Air Conditioner Device Inputs
 <ul> 
-<li> <b> Enable Air Conditioner? </b> (Yes/No) — Default: Yes. If Yes, the model will run with a home air conditioner. If No, the model will not run with a home air conditioner.  
-<li> <b> Rated Power </b> (kW) — Default: 5.6. Maximum input power of the air conditioner. Must be a positive rational number between 0.1 and 7.2.  
+<li> <b> Enable Air Conditioner? </b> (Yes/No) — Default: Yes. If Yes, the model will run with an in-window home air conditioner unit. If No, the model will not run with a home air conditioner. 
+<li> <b> Rated Power </b> (kW) — Default: 0.5. Maximum input power of the unit. Must be a positive rational number between 0.1 and 7.2.  
 <li> <b> Retrofit Cost </b> ($) — Default: 13. Cost to equip air conditioner to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled air conditioner control unit, typically about \$13. [[5]](#5)
-<li> <b> Thermal Capacitance </b> (kWh/°C) — Thermal capacitance of the water tank. Must be between 0.2 and 2.5 with exactly one decimal digit.  
-<li> <b> Thermal Resistance </b> (°C/kW) — Thermal resistance of the water tank. Must be between 1.5 and 140.  
-<li> <b> Coefficient of Performance </b> — Coefficient of performance for the water heater. Must be between 1 and 3.5 
-<li> <b> Temperature Setpoint </b> (°C) — Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
-<li> <b> Temperature Deadband </b> (°C) — Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
+<li> <b> Thermal Capacitance </b> (kWh/°C) — Default: 2. Thermal capacitance of the air conditioner unit. Must be between 0.2 and 2.5 with exactly one decimal digit.  
+<li> <b> Thermal Resistance </b> (°C/kW) — Default: 2. Thermal resistance of the air conditioner unit. Must be between 1.5 and 140.  
+<li> <b> Coefficient of Performance </b> — Default: 2.5. Coefficient of performance for the air conditioner unit. Must be between 1 and 3.5.
+<li> <b> Temperature Setpoint </b> (°C) — Default: 22.5. Target temperature for the unit, set at the thermostat. Must be between 1.7 and 54.  
+<li> <b> Temperature Deadband </b> (°C) — Default: 0.625. Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
 </ul> 
 
-#### Heat Pump
+### Home Heat Pump Device Inputs
 <ul> 
-<li> <b> Enable Water Heater? </b> (Yes/No) — If yes, model will run with a home water heater.  
-<li> <b> Rated Power </b> (kW) — Maximum input power of the water heater. Must be a positive rational number between 0.1 and 7.2.  
-<li> <b> Retrofit Cost </b> ($) — Cost to equip water heater to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled water heater control unit, typically about $175 (see [Aquanta Smart Electric Water Heater Controller](https://www.nysegsmartsolutions.com/Water-Fixtures/I-AQCAG100E-01-XXXX-XXXX-V1.html?srsltid=AfmBOoo--7Idu156g5c0j01oWowfjP4G50-wJW0ENwo3sZHoE7iQsvuL)). 
-<li> <b> Thermal Capacitance </b> (kWh/°C) — Thermal capacitance of the water tank. Must be between 0.2 and 2.5 with exactly one decimal digit.  
-<li> <b> Thermal Resistance </b> (°C/kW) — Thermal resistance of the water tank. Must be between 1.5 and 140.  
-<li> <b> Coefficient of Performance </b> — Coefficient of performance for the water heater. Must be between 1 and 3.5 
-<li> <b> Temperature Setpoint </b> (°C) — Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
-<li> <b> Temperature Deadband </b> (°C) — Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
+<li> <b> Enable Heat Pump? </b> (Yes/No) — Default: Yes. If Yes, the model will run with a home air-source heat pump.  
+<li> <b> Rated Power </b> (kW) — Default: 5.6. Maximum input power of the heat pump. Must be a positive rational number between 0.1 and 7.2.  
+<li> <b> Retrofit Cost </b> ($) — Default: 150. Cost to equip heat pump to respond to utility load control signals. 
+<li> <b> Thermal Capacitance </b> (kWh/°C) — Default: 2. Thermal capacitance of the heat pump. Must be between 0.2 and 2.5 with exactly one decimal digit. 
+<li> <b> Thermal Resistance </b> (°C/kW) — Default: 2. Thermal resistance of the heat pump. Must be between 1.5 and 140.  
+<li> <b> Coefficient of Performance </b> — Default: 3.5. Coefficient of performance for the heat pump. Must be between 1 and 3.5 
+<li> <b> Temperature Setpoint </b> (°C) — Default: 19.5. Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
+<li> <b> Temperature Deadband </b> (°C) — Default: 0.625. Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
 </ul> 
 
-#### Water Heater
+### Home Water Heater Device Inputs
 <ul> 
 <li> <b> Enable Water Heater? </b> (Yes/No) — If yes, model will run with a home water heater.  
-<li> <b> Rated Power </b> (kW) — Maximum input power of the water heater. Must be a positive rational number between 0.1 and 7.2.  
-<li> <b> Retrofit Cost </b> (\$) — Cost to equip water heater to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled water heater control unit, typically about \$175 (see [Aquanta Smart Electric Water Heater Controller](https://www.nysegsmartsolutions.com/Water-Fixtures/I-AQCAG100E-01-XXXX-XXXX-V1.html?srsltid=AfmBOoo--7Idu156g5c0j01oWowfjP4G50-wJW0ENwo3sZHoE7iQsvuL)). 
-<li> <b> Thermal Capacitance </b> (kWh/°C) — Thermal capacitance of the water tank. Must be between 0.2 and 2.5 with exactly one decimal digit.  
-<li> <b> Thermal Resistance </b> (°C/kW) — Thermal resistance of the water tank. Must be between 1.5 and 140.  
-<li> <b> Coefficient of Performance </b> — Coefficient of performance for the water heater. Must be between 1 and 3.5 
-<li> <b> Temperature Setpoint </b> (°C) — Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
-<li> <b> Temperature Deadband </b> (°C) — Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
+<li> <b> Rated Power </b> (kW) — Default: 4.5. Maximum input power of the water heater. Must be a positive rational number between 0.1 and 7.2.  
+<li> <b> Retrofit Cost </b> (\$) — Default: 175. Cost to equip water heater to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled water heater control unit, typically about \$175 (see [Aquanta Smart Electric Water Heater Controller](https://www.nysegsmartsolutions.com/Water-Fixtures/I-AQCAG100E-01-XXXX-XXXX-V1.html?srsltid=AfmBOoo--7Idu156g5c0j01oWowfjP4G50-wJW0ENwo3sZHoE7iQsvuL)). 
+<li> <b> Thermal Capacitance </b> (kWh/°C) — Default: 0.4. Thermal capacitance of the water tank. Must be between 0.2 and 2.5 with exactly one decimal digit.  
+<li> <b> Thermal Resistance </b> (°C/kW) — Default: 120. Thermal resistance of the water tank. Must be between 1.5 and 140.  
+<li> <b> Coefficient of Performance </b> — Default: 1. Coefficient of performance for the water heater. Must be between 1 and 3.5 
+<li> <b> Temperature Setpoint </b> (°C) — Default: 48.5. Target temperature for the tank, set at the thermostat. Must be between 1.7 and 54.  
+<li> <b> Temperature Deadband </b> (°C) — Default: 3. Deadband around the setpoint temperature to alleviate swings in temperature. Must be between 0.125 and 3.
 </ul> 
 
 ## Model Results
