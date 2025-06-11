@@ -17,7 +17,7 @@ The estimated runtime of the model (for the first time; including building and c
 ## Inputs
 ### General Model Inputs
 <ul>
-<li> <b> Demand Curve </b> (.csv file) — Default: residential_PV_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. The demand curve should be provided by your electric utility or cooperative. 
+<li> <b> Demand Curve </b> (.csv file) — Default: residential_PV_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year beginning on January 1. You may be able to obtain a demand curve from your electric utility or cooperative. 
 <li> <b> Temperature Curve </b> (.csv file) —  Default: residential_extended_temperatures.csv
 <li> <b> Energy Rate Curve </b> (.csv file) — Default: TOU_rate_schedule.csv. The energy rate curve should be formatted as a .csv file with a length of 8760 values representing the hourly energy rate for one entire year. This could be your Time of Use (TOU) rate schedule where the energy rate fluctuates depending on the hour of the day. The energy rate curve should be provided by your electric utility or cooperative.
 <li> <b> Latitude </b> (decimal) —  The latitude coordinate of the member-consumer’s house or meter.
