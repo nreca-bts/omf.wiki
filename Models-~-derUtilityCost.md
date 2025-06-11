@@ -15,7 +15,7 @@ The estimated runtime of the model (for the first time; including building and c
 
 ### General Model Inputs
 <ul>
-<li> <b> Demand Curve </b> (.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand for one entire year. Power generation from any existing photovoltaic installations and/or existing chemical battery storage systems owned by the utility should be removed such that only the remaining (net) demand is portrayed. An example of a valid .csv (shortened for brevity):
+<li> <b> Demand Curve </b> (.csv file) — Default: utility_2018_kW_load.csv. The demand curve should be formatted as a .csv file with a length of 8760 values representing the hourly demand (kW) for one entire year beginning on January 1. Power generation from any existing utility-owned photovoltaic installations and/or existing chemical battery storage systems should be removed such that only the remaining (net) demand is portrayed. An example of a valid .csv (shortened for brevity):
 </li>
 
 ```csv
