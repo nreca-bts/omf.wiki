@@ -184,14 +184,14 @@ The model assumes these default inputs when the specified Fuel Type is selected.
 
 ### Home Air Conditioner Device Inputs
 <ul> 
-<li> <b> Enable Air Conditioner? </b> (Yes/No) — Default: Yes. If Yes, the model will run with an in-window home air conditioner unit. If No, the model will not run with a home air conditioner. 
-<li> <b> Rated Power </b> (kW) — Default: 0.5. Maximum input power of the unit. Must be a positive rational number between 0.1 and 7.2.  
+<li> <b> Enable Air Conditioner? </b> (Yes/No) — Default: Yes. If Yes, the model will run with a home central air conditioner. If No, the model will not run with a home air conditioner. 
+<li> <b> Rated Power </b> (kW) — Default: 5.6. Maximum input power of the air conditioner. Must be a positive rational number between 0.1 and 7.2.  
 <li> <b> Retrofit Cost </b> ($) — Default: 13. Cost to equip air conditioner to respond to utility load control signals. E.g. for a virtual power plant program, this would be the cost of installing a Wi-Fi enabled air conditioner control unit, typically about \$13. [[5]](#5)
-<li> <b> Thermal Capacitance </b> (kWh/°C) — Default: 2. Thermal capacitance of the air conditioner unit. Must be between 0.2 and 2.5 with exactly one decimal digit.  
-<li> <b> Thermal Resistance </b> (°C/kW) — Default: 2. Thermal resistance of the air conditioner unit. Must be between 1.5 and 140.  
-<li> <b> Coefficient of Performance </b> — Default: 2.5. Coefficient of performance for the air conditioner unit. Must be between 1 and 3.5.
-<li> <b> Temperature Setpoint </b> (°C) — Default: 22.5. Target temperature for the unit, set at the thermostat. Must be between 1.7 and 54.  
-<li> <b> Temperature Deadband </b> (°C) — Default: 0.625. Deadband around the setpoint; avoids excessive cycling of heat pump. Must be between 0.125 and 2.  
+<li> <b> Thermal Capacitance </b> (kWh/°C) — Default: 2. Thermal capacitance of the air conditioner. Must be between 0.2 and 2.5 with exactly one decimal digit.  
+<li> <b> Thermal Resistance </b> (°C/kW) — Default: 2. Thermal resistance of the air conditioner. Must be between 1.5 and 140.  
+<li> <b> Coefficient of Performance </b> — Default: 2.5. Coefficient of performance for the air conditioner. Must be between 1 and 3.5.
+<li> <b> Temperature Setpoint </b> (°C) — Default: 22.5. Target temperature for the air conditioner, set at the thermostat. Must be between 1.7 and 54.  
+<li> <b> Temperature Deadband </b> (°C) — Default: 0.625. Deadband around the setpoint temperature to alleviate temperature swings. Must be between 0.125 and 2.  
 </ul> 
 
 ### Home Heat Pump Device Inputs
